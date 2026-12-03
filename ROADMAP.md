@@ -4,7 +4,7 @@ The garden's direction, in order of priority. Anything here is up for grabs — 
 
 ## v0.2 — breadth through community
 
-- [ ] **More style recipes** (target 30+): risograph, brutalist-web heritage, vaporwave-native, bento grids, maximalist editorial — each via the contribution protocol
+- [ ] **More style recipes** (target 30+): risograph and bento grids shipped 2026-12-04; next — brutalist-web heritage, vaporwave-native, maximalist editorial — each via the contribution protocol
 - [ ] **More real eval briefs** — especially ones harvested from First bloom reports (real life is the best test set)
 - [ ] **Domain deepening**: `data-viz` annotation grammar, `video-motion` gen-AI shot grammar, `ui-mobile` gesture catalog
 - [ ] Beginner guide translations (first candidates: Japanese, Korean, Spanish — see CONTRIBUTING → Translations)
@@ -20,7 +20,7 @@ The garden's direction, in order of priority. Anything here is up for grabs — 
 
 - [x] Plugin/marketplace packaging — done in v0.2.0 (`.claude-plugin/marketplace.json` + CI-synced `skills/design-garden/` mirror + npm installer)
 - [ ] Submission & listing in the agent-skill registries and awesome lists (copy ready in [docs/PROMOTION.md](docs/PROMOTION.md)). The [skills.sh](https://skills.sh) index picks up this repo automatically — `npx skills add iifzx/design-garden` verified working 2026-11-19 and now the headline install in the README; still to do: awesome-list PRs, Show HN, official marketplace application
-- [x] Per-style example galleries — all 18 shipped in examples/styles/ (gallery.mjs batch render, 2026-11-17); re-renders with new models welcome via the community flow. Benchmark notes for the next distribution steps: [docs/improvement-options2.md](docs/improvement-options2.md)
+- [x] Per-style example galleries — all 20 shipped in examples/styles/ (18 in the 2026-11-17 batch, 2 added 2026-12-04); re-renders with new models welcome via the community flow. Benchmark notes for the next distribution steps: [docs/improvement-options2.md](docs/improvement-options2.md)
 - [ ] A public "what the garden learned" dashboard generated from `learnings/` + CHANGELOG
 
 ## Non-goals

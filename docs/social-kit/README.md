@@ -15,7 +15,7 @@
 
 > 一句话：**一个会自己记笔记的设计 skill。**
 >
-> 展开：给 AI 编程助手用的通用设计能力，覆盖 9 个设计方向、18 套风格。动手前先出 2–3 个结构不同的方向，交付前只改最伤的 3 个问题，每次任务结束把这次什么管用写进笔记，下次先读。
+> 展开：给 AI 编程助手用的通用设计能力，覆盖 11 个设计方向、20 套风格。动手前先出 2–3 个结构不同的方向，交付前只改最伤的 3 个问题，每次任务结束把这次什么管用写进笔记，下次先读。
 >
 > 它不是什么：不是提示词包，不是素材库，不是一键出图工具。
 
@@ -23,7 +23,7 @@
 
 > One line: **A design skill that writes down what worked.**
 >
-> Expanded: A universal, self-improving design skill for AI coding agents — 11 domains, 18 style recipes. It deals 2–3 structurally different directions before drawing, runs a critique gate before shipping, and records a learning entry after every task.
+> Expanded: A universal, self-improving design skill for AI coding agents — 11 domains, 20 style recipes. It deals 2–3 structurally different directions before drawing, runs a critique gate before shipping, and records a learning entry after every task.
 >
 > Not: a prompt pack, an asset library, a one-click image generator.
 
@@ -163,7 +163,7 @@ https://github.com/iifzx/design-garden?utm_source=<platform>&utm_medium=social&u
 
 三条构图规则：
 1. **左纸右林**：纸色区放论点，深绿区放证据或流程，比例约 60/40。
-2. **一条数字带**：`9 个方向 · 18 套风格 · 4 个回路 · 0 依赖`，数字大、标签小。
+2. **一条数字带**：`9 个方向 · 20 套风格 · 4 个回路 · 0 依赖`，数字大、标签小。
 3. **只用一个强调色**：brass 只出现在一条分隔线和一个小圆点上，不做渐变、不做发光。
 
 尺寸表：
@@ -235,7 +235,7 @@ https://github.com/iifzx/design-garden?utm_source=<platform>&utm_medium=social&u
 - 不在 r/design、r/graphic_design 发 AI 生成的作品图——这两个社区对 AI 出图明确反感，发了会反噬到项目。
 - 国内平台不写"全网最强""第一""颠覆"。
 - 不编数据、不编用户评价、不伪造 star 截图。所有数字必须能在 repo 或 GitHub 页面上查到。
-- 承认局限是内容的一部分：风格配方缺成品图、评测集还小——写出来，比藏起来有用。
+- 承认局限是内容的一部分：2 套风格还是 experimental、评测集还小——写出来，比藏起来有用。
 
 ---
 
@@ -248,4 +248,4 @@ https://github.com/iifzx/design-garden?utm_source=<platform>&utm_medium=social&u
 - [ ] 首评/置顶已经准备好（放链接和 FAQ 第一条）
 - [ ] 发布后 2 小时有人守着回评论
 - [ ] 没有出现"最强""颠覆""赋能"这类词
-- [ ] 事实核对：9 个方向 / 18 套风格 / 4 个成长回路 / 0 依赖 / MIT
+- [ ] 事实核对：9 个方向 / 20 套风格 / 4 个成长回路 / 0 依赖 / MIT

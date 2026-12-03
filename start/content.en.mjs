@@ -404,7 +404,7 @@ export const content = {
       {
         path: "knowledge/",
         href: "https://github.com/iifzx/design-garden/tree/main/knowledge",
-        what: "The design manual: core principles, 11 domains, 18 styles, 3 case studies.",
+        what: "The design manual: core principles, 11 domains, 20 styles, 3 case studies.",
         action: "Find a specific technique; every file opens with when to load it.",
         count: "{knowledge} knowledge files",
       },
@@ -612,7 +612,7 @@ export const content = {
       button: "Spin a style",
       resultPrefix: "Try today:",
       linkLabel: "Open the style recipe",
-      note: "All 18 recipes live in knowledge/styles/. Spin again if you dislike it.",
+      note: "All 20 recipes live in knowledge/styles/. Spin again if you dislike it.",
       empty: "Press once to see what today brings.",
     },
     checklist: {

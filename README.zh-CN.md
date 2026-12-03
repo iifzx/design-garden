@@ -45,9 +45,9 @@
 ### 同一份 brief，十八种风格——风格样张馆
 
 <p align="center">
-  <img src="examples/styles/overview.png" width="100%" alt="同一份蕨类落地页 brief 的 18 张风格样张——同一副骨架，18 种皮肤">
+  <img src="examples/styles/overview.png" width="100%" alt="同一份蕨类落地页 brief 的 20 张风格样张——同一副骨架，20 种皮肤">
 </p>
-<p align="center"><sub>▲ <b>同一份 brief 的 18 张风格样张</b>——同一份文案、同一副排版骨架，18 种不同皮肤。本 README 里的每一张图都是 skill 自己做的。<a href="examples/styles/">逛样张</a></sub></p>
+<p align="center"><sub>▲ <b>同一份 brief 的 20 张风格样张</b>——同一份文案、同一副排版骨架，20 种不同皮肤。本 README 里的每一张图都是 skill 自己做的。<a href="examples/styles/">逛样张</a></sub></p>
 
 静帧全部是真实产出——每一件都走完完整工作流（含评审门）。*由 **GLM-5.3-Flash** 生成——逐件署名与评审门抓到的问题清单见 [examples/README.md](examples/README.md)。欢迎用别的模型跑同一 brief 并提 PR 对比。*
 
@@ -80,7 +80,7 @@ knowledge/
   core/                   通用模块：原则 · 色彩 · 字体排印 · 版式 · 动效 · 评审 · 事实核查 · anti-slop 黑名单
   domains/                11 个领域（9 个核心 + 2 个实验性*）：ui-web · ui-mobile · 海报横幅 · 图标 · logo 品牌 ·
                           幻灯片 · 数据图表 · 视频动效 · 插画艺术 · 社交轮播* · 长图信息流*（各带评审清单）
-  styles/                 18 个风格配方（瑞士、包豪斯、新粗野、玻璃拟态、暗黑科技、
+  styles/                 20 个风格配方（瑞士、包豪斯、新粗野、玻璃拟态、暗黑科技、
                           Y2K、日式侘寂、孟菲斯……）——每个都是一个小文件
   case-studies/          改造前后对比 + 推理过程
 learnings/                skill 的田野笔记——有种子起步，随每个任务生长
@@ -88,14 +88,14 @@ evals/                    带陷阱的基准任务 + 评分标准 + 盲评 A/B �
 scripts/                  validate_knowledge.mjs（CI 门禁）· eval_harness.mjs（plan/collect/tally）
                           trigger_test.mjs（路由器测试）· ab_harness.mjs（盲评页）
                           shoot.mjs · lint.mjs · ledger.mjs · directions.mjs（交付工具）
-                          gallery.mjs（18 风格样张构建器，仓库维护用）
+                          gallery.mjs（风格样张构建器，仓库维护用）
 ```
 
 每个知识文件都带 frontmatter（`id / kind / applies / status / source / updated`）。`experimental` 知识仅在显式匹配时加载；`proven` 默认加载。路由器读 `knowledge/INDEX.md`，每个任务**最多加载约 7 个文件**——**成长而不膨胀**。
 
 工作流本身蒸馏自 agent 设计实践中最强的过程模式：**三方向发牌**（执行前先出 2–3 个结构性差异的艺术方向，每个方向先给 1 张真实 1440×900 首屏）、**形式五问**、每轮只修最伤 3 个问题的**评审门**，以及三源独立收敛合并出的权威 **anti-slop 清单**。详见 [SOURCES.md](SOURCES.md)。
 
-四件交付工具在 `scripts/`：`shoot.mjs` 按精确尺寸截图并拼版；`lint.mjs` 跑 GATE 的机械半场（对比度、字号下限、`transition: all`、动效逃逸、Never list）；`ledger.mjs` 记住最近交付的外观，避免下一次重复；`directions.mjs` 把 2–3 个真实 1440×900 首屏拼成 DEAL 决策板，选定方向后才展开完整稿。它们都不阻塞：装了 Playwright 就用，否则走本机 Chrome/Edge 的 DevTools Protocol，两者都没有时 exit 2 并说明未能验证什么。`gallery.mjs` 是仓库维护工具：重渲 18 张风格样张并生成 `examples/styles/index.html` + `overview.png`。
+四件交付工具在 `scripts/`：`shoot.mjs` 按精确尺寸截图并拼版；`lint.mjs` 跑 GATE 的机械半场（对比度、字号下限、`transition: all`、动效逃逸、Never list）；`ledger.mjs` 记住最近交付的外观，避免下一次重复；`directions.mjs` 把 2–3 个真实 1440×900 首屏拼成 DEAL 决策板，选定方向后才展开完整稿。它们都不阻塞：装了 Playwright 就用，否则走本机 Chrome/Edge 的 DevTools Protocol，两者都没有时 exit 2 并说明未能验证什么。`gallery.mjs` 是仓库维护工具：重渲全部风格样张并生成 `examples/styles/index.html` + `overview.png`。
 
 ## 安装
 

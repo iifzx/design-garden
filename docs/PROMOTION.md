@@ -9,7 +9,7 @@ Social-platform copy lives separately: [social-kit/](social-kit/README.md) — 1
 ### 1. [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — suggested entry under Design/UI category
 
 ```markdown
-- [design-garden](https://github.com/iifzx/design-garden) — Universal self-improving design skill for AI agents: UI, posters, icons, logos, slides, data-viz, video, illustration. Learns from every task (structured learnings), community-fed knowledge with eval-gated promotion, 11 domains + 18 style recipes + anti-slop canon. EN/中文.
+- [design-garden](https://github.com/iifzx/design-garden) — Universal self-improving design skill for AI agents: UI, posters, icons, logos, slides, data-viz, video, illustration. Learns from every task (structured learnings), community-fed knowledge with eval-gated promotion, 11 domains + 20 style recipes + anti-slop canon. EN/中文.
 ```
 
 ### 2. [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
@@ -21,7 +21,7 @@ Social-platform copy lives separately: [social-kit/](social-kit/README.md) — 1
 ### 3. [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) — design-system skill registry
 
 ```markdown
-- [design-garden](https://github.com/iifzx/design-garden) — Self-growing universal design skill: 9 domain playbooks with critique checklists, 18 style recipes (unified schema), canonical anti-slop list merged from convergent sources, runtime self-learning (learnings/), eval harness with blind A/B promotion. Browsable knowledge base: https://iifzx.github.io/design-garden/
+- [design-garden](https://github.com/iifzx/design-garden) — Self-growing universal design skill: 11 domain playbooks with critique checklists, 20 style recipes (unified schema), canonical anti-slop list merged from convergent sources, runtime self-learning (learnings/), eval harness with blind A/B promotion. Browsable knowledge base: https://iifzx.github.io/design-garden/
 ```
 
 ## Show HN draft
@@ -66,12 +66,12 @@ Social-platform copy lives separately: [social-kit/](social-kit/README.md) — 1
 >
 > 3/ Community knowledge is eval-gated: new entries load as `experimental` (explicit match only) and promote to `proven` only after winning a blind A/B against baseline. Growth that's verified, not accumulated.
 >
-> 4/ Browsable knowledge base (11 domains, 18 style recipes, the merged anti-slop canon): iifzx.github.io/design-garden — MIT, zero deps. Plant something. 🌱
+> 4/ Browsable knowledge base (11 domains, 20 style recipes, the merged anti-slop canon): iifzx.github.io/design-garden — MIT, zero deps. Plant something. 🌱
 
 ### 4. [awesome-deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ecosystem (skills/plugins list; also add the `dsh` topic to the repo)
 
 ```markdown
-- [design-garden](https://github.com/iifzx/design-garden) — Universal self-improving **skill** (behavior-layer, not a tool plugin): 11 design domains + 18 style recipes + anti-slop canon, runtime learnings, eval-gated promotion. Agent Skills standard with `whenToUse` metadata — drop `skills/design-garden/` into `~/.dsh/skills/` or clone to `~/.agents/skills/design-garden`. Knowledge base: https://iifzx.github.io/design-garden/
+- [design-garden](https://github.com/iifzx/design-garden) — Universal self-improving **skill** (behavior-layer, not a tool plugin): 11 design domains + 20 style recipes + anti-slop canon, runtime learnings, eval-gated promotion. Agent Skills standard with `whenToUse` metadata — drop `skills/design-garden/` into `~/.dsh/skills/` or clone to `~/.agents/skills/design-garden`. Knowledge base: https://iifzx.github.io/design-garden/
 ```
 
 Also relevant: [dsh-skills-bridge](https://github.com/deepseek-ai/deepseek-harness/discussions/5213) mounts `~/.claude/skills` into dsh — design-garden installed the Claude way is auto-visible to dsh users with that bridge.

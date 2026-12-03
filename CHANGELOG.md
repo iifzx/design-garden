@@ -2,6 +2,14 @@
 
 Each entry records what design-garden *learned* in that version, not just what changed. Growth is the product.
 
+## Unreleased — two more ways to hold a page (2026-12-04)
+
+**Learned — about style recipes that earn their place**
+- Risograph is print logic, not a duotone filter: at most three inks, a visible halftone screen, and a 2–4px misregistration kept on purpose. The test is "could this be printed as two spot plates?" — smooth gradients and blur fail it.
+- Bento is unequal spans, not a card grid: at least three tile sizes, one hero carrying the only display headline, one accent, and every tile answering a different question. Six identical icon-title-copy tiles is the failure mode; the recipe names it.
+- Neither recipe ships without a specimen. Both were rendered at 1440×900 on the same Fern brief, passed `lint.mjs` 0 red / 0 yellow, and joined the wall as modes 19–20. `gallery.mjs` now derives its count and mode validation from `specimens.json` instead of hardcoding 18, so the next recipe is a data edit, not a script edit.
+- Index and marketing copy moved with them: INDEX marks both `experimental`, README says "20 styles (18 proven + 2 experimental)", and the translated READMEs, tour, beginner site and launch cards carry the same count. A stale count is a truth bug, not a typo.
+
 ## v0.3.0 — the rules became tools, and the works proved them (2026-12-04)
 
 **Learned — about coverage you can prove**

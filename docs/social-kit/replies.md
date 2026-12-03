@@ -188,7 +188,7 @@ git clone https://github.com/iifzx/design-garden.git ~/.agents/skills/design-gar
 
 不用命令行的话，新手站每一步都写了点哪里：iifzx.github.io/design-garden/start
 
-它现在不够好的地方，我先说：18 套风格里成品图还少；评测集刚起步；它自己不生成图，要靠宿主工具截图。
+它现在不够好的地方，我先说：20 套风格里还有 2 套 experimental；评测集刚起步；它自己不生成图，要靠宿主工具截图。
 
 想帮忙又不想写代码：跑一次你自己的任务，把"哪招管用"发个 issue 就行。
 ```

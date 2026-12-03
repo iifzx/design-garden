@@ -412,7 +412,7 @@ export const content = {
       {
         path: "knowledge/",
         href: "https://github.com/iifzx/design-garden/tree/main/knowledge",
-        what: "设计手册：核心原则、9 个领域、18 个风格、3 个案例。",
+        what: "设计手册：核心原则、11 个领域、20 个风格、3 个案例。",
         action: "找具体做法；每个文件开头都写着「什么时候加载」。",
         count: "{knowledge} 个知识文件",
       },
@@ -626,7 +626,7 @@ export const content = {
       button: "转一个风格",
       resultPrefix: "今天就试：",
       linkLabel: "看这个风格的配方",
-      note: "18 个配方都在 knowledge/styles/；转到不喜欢的就再转。",
+      note: "20 个配方都在 knowledge/styles/；转到不喜欢的就再转。",
       empty: "按一下，看看今天轮到什么。",
     },
     checklist: {

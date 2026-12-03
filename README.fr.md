@@ -49,7 +49,7 @@ knowledge/
   core/                   modules universels : principes · couleur · typographie · layout · motion · critique · faits · anti-slop
   domains/                11 domaines (9 cœur + 2 expérimentaux*) : ui-web · ui-mobile · affiche/bannière · icônes · logo/marque ·
                           slides · data-viz · vidéo/motion · illustration · carrousel social* · infographie longue* (avec checklist de critique)
-  styles/                 18 recettes de style (suisse, bauhaus, néo-brutalisme, glassmorphisme,
+  styles/                 20 recettes de style (suisse, bauhaus, néo-brutalisme, glassmorphisme,
                           dark-tech, y2k, japandi, memphis…) — un petit fichier chacune
   case-studies/           avant/après avec raisonnement
 learnings/                notes de terrain du skill — semé au départ, grandit à chaque tâche

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fern — landing hero · Risograph</title>
+<meta name="description" content="Style-recipe demo: Fern plant-care hero in the risograph recipe.">
+<!--
+  MODE: Risograph (style recipe) — new specimen 19.
+  MADE BY: Doubao · 2026-12-04
+-->
+<!--
+  RECIPE: knowledge/styles/risograph.md
+  Palette: uncoated paper #F3EDDF ~58% / soy ink #1E2A44 ~24% / fluoro pink #FF4D6D ~10% /
+    riso blue #2F6BDB ~6% / overprint plum #7A2A4A only where pink × blue multiply.
+  Contrast audit:
+    ink on paper 11.4:1 ✓ · paper on ink (CTA) 11.4:1 ✓
+    pink on paper 2.7:1 — decorative plate offset and large shapes only, never text ✓
+    blue on paper 4.6:1 — halftone field and 96px+ shapes only ✓
+    plum on paper 7.6:1 — safe for labels if ever used as text ✓
+  Type: Anton (display 400) + Work Sans (400/600). Three weights total.
+    Scale: 13/18/26/52/124; headline 124px/0.88, body 19px/1.6, labels 12–13px caps +0.12em.
+  Layout: poster margins 64px; hero 1.05fr/0.95fr; one rotated block (-1.2°); plate offsets 5–6px;
+    halftone at 7px pitch; two registration marks only.
+  Motion: one 240ms plate-settle; CTA presses into its own offset; reduced-motion kills both.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F3EDDF;
+    --ink:#1E2A44;
+    --pink:#FF4D6D;
+    --blue:#2F6BDB;
+    --plum:#7A2A4A;
+    --muted:#6B6252;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;overflow-x:clip}
+  body{
+    background:var(--paper);color:var(--ink);
+    font:400 19px/1.6 "Work Sans",system-ui,sans-serif;
+    background-image:radial-gradient(rgba(30,42,68,.07) .7px,transparent .8px);
+    background-size:4px 4px;
+  }
+  h1,h2,p,figure{margin:0}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+
+  .page{min-height:900px;padding:36px 64px 32px;display:flex;flex-direction:column;position:relative}
+  .top{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+  .wordmark{font:400 27px/1 "Anton",sans-serif;letter-spacing:.01em}
+  .nav{display:flex;gap:30px}
+  .nav a{
+    font:600 12px/1 "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.13em;
+    padding:5px 0;border-bottom:2px solid transparent;transition:border-color 160ms ease;
+  }
+  .nav a:hover,.nav a:focus-visible{border-color:var(--pink)}
+  .edition{
+    font:600 11px/1 "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.12em;
+    padding:9px 11px;border:2px solid var(--ink);box-shadow:3px 2px 0 var(--pink);
+  }
+
+  .hero{flex:1;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;padding-top:34px;align-items:start}
+  .pitch{padding-top:10px}
+  h1{
+    font:400 124px/.88 "Anton",sans-serif;letter-spacing:-.012em;
+    text-wrap:balance;text-shadow:5px 4px 0 var(--pink);
+  }
+  .lead{margin-top:26px;max-width:33ch;color:var(--ink)}
+  .cta{
+    display:inline-flex;align-items:center;justify-content:center;margin-top:32px;
+    min-height:54px;padding:0 30px;background:var(--ink);color:var(--paper);
+    font:600 15px/1 "Work Sans",sans-serif;letter-spacing:.03em;
+    box-shadow:6px 5px 0 var(--pink);transition:transform 160ms ease,box-shadow 160ms ease;
+  }
+  .cta:hover,.cta:focus-visible{transform:translate(3px,3px);box-shadow:3px 2px 0 var(--pink)}
+  .colophon{
+    margin-top:38px;font:600 11px/1.6 "Work Sans",sans-serif;text-transform:uppercase;
+    letter-spacing:.12em;color:var(--muted);max-width:34ch;
+  }
+
+  .print{position:relative;padding:26px 30px 12px 6px}
+  .card{
+    position:relative;border:2px solid var(--ink);background:var(--paper);
+    padding:20px 22px 18px;transform:rotate(-1.2deg);box-shadow:11px 10px 0 var(--pink);
+  }
+  .card-top{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:10px}
+  .card-mark{font:400 20px/1 "Anton",sans-serif}
+  .card-no{font:600 11px/1 "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.13em}
+  .art{position:relative;height:392px;margin-top:14px;overflow:hidden}
+  .halftone{
+    position:absolute;left:50%;top:52%;width:340px;height:340px;margin:-170px 0 0 -170px;
+    border-radius:50%;
+    background-image:radial-gradient(var(--blue) 1.35px,transparent 1.5px);
+    background-size:7px 7px;
+    mix-blend-mode:multiply;
+  }
+  .fern{position:absolute;left:50%;top:50%;width:330px;height:360px;margin:-186px 0 0 -165px;overflow:visible}
+  .dot{position:absolute;border-radius:50%;mix-blend-mode:multiply}
+  .dot-blue{right:6px;bottom:6px;width:104px;height:104px;background:var(--blue)}
+  .dot-pink{right:34px;bottom:-18px;width:104px;height:104px;background:var(--pink)}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;border-top:2px solid var(--ink);padding-top:10px}
+  .card-foot span{font:600 11px/1 "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.12em}
+  .plate-note{color:var(--plum)}
+
+  .reg{position:absolute;width:34px;height:34px;color:var(--ink)}
+  .reg-a{right:2px;top:0}
+  .reg-b{left:-10px;bottom:-4px;transform:rotate(180deg)}
+
+  .foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(30,42,68,.28);padding-top:14px;margin-top:auto}
+  .inks{display:flex;align-items:center;gap:22px}
+  .ink{display:inline-flex;align-items:center;gap:7px;font:600 10px/1 "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--muted)}
+  .sw{width:11px;height:11px;border-radius:50%;border:1px solid rgba(30,42,68,.35)}
+  .sw-paper{background:var(--paper)}
+  .sw-ink{background:var(--ink)}
+  .sw-pink{background:var(--pink)}
+  .sw-blue{background:var(--blue)}
+  .spec{font:600 10px/1 "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--muted)}
+
+  @keyframes settle{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .pitch h1,.lead,.cta,.colophon{animation:settle 240ms ease-out both}
+  .lead{animation-delay:40ms}
+  .cta{animation-delay:80ms}
+  .colophon{animation-delay:110ms}
+  .card{animation:settle 240ms ease-out 60ms both}
+  @media (prefers-reduced-motion: reduce){
+    .pitch h1,.lead,.cta,.colophon,.card{animation:none}
+    .cta,.nav a{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="wordmark" href="#">Fern</a>
+    <nav class="nav" aria-label="Product areas">
+      <a href="#">Reminders</a>
+      <a href="#">Plant ID</a>
+      <a href="#">Experts</a>
+    </nav>
+    <span class="edition">Two inks / No coating</span>
+  </header>
+
+  <main class="hero">
+    <section class="pitch">
+      <h1>Plant care<br>that runs<br>itself.</h1>
+      <p class="lead">Care reminders, plant identification, and expert help in one app — printed on your week, not shouted at it.</p>
+      <a class="cta" href="#">Start your free week</a>
+      <p class="colophon">Two spot inks on uncoated stock. Registration kept off by 3px on purpose.</p>
+    </section>
+
+    <aside class="print">
+      <svg class="reg reg-a" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+        <circle cx="17" cy="17" r="9"/><path d="M17 0v34M0 17h34"/>
+      </svg>
+
+      <figure class="card">
+        <div class="card-top">
+          <span class="card-mark">Fern</span>
+          <span class="card-no">Care card / 01</span>
+        </div>
+
+        <div class="art">
+          <span class="halftone" aria-hidden="true"></span>
+          <svg class="fern" viewBox="0 0 330 360" role="img" aria-label="Two-plate fern print with an offset pink plate">
+            <g fill="none" stroke="#FF4D6D" stroke-linecap="round" transform="translate(6,5)">
+              <path stroke-width="5" d="M165,346 C160,262 168,150 164,34"/>
+              <path stroke-width="3" d="M165,304 C132,296 108,280 96,258"/>
+              <path stroke-width="3" d="M165,304 C198,296 222,280 234,258"/>
+              <path stroke-width="3" d="M164,252 C134,244 112,228 102,206"/>
+              <path stroke-width="3" d="M164,252 C194,244 216,228 226,206"/>
+              <path stroke-width="2.6" d="M164,200 C138,192 118,178 110,158"/>
+              <path stroke-width="2.6" d="M164,200 C190,192 210,178 218,158"/>
+              <path stroke-width="2.2" d="M164,148 C142,140 126,128 120,110"/>
+              <path stroke-width="2.2" d="M164,148 C186,140 202,128 208,110"/>
+              <path stroke-width="2" d="M164,98 C148,92 136,82 132,68"/>
+              <path stroke-width="2" d="M164,98 C180,92 192,82 196,68"/>
+            </g>
+            <g fill="none" stroke="#1E2A44" stroke-linecap="round">
+              <path stroke-width="5" d="M165,346 C160,262 168,150 164,34"/>
+              <path stroke-width="3" d="M165,304 C132,296 108,280 96,258"/>
+              <path stroke-width="3" d="M165,304 C198,296 222,280 234,258"/>
+              <path stroke-width="3" d="M164,252 C134,244 112,228 102,206"/>
+              <path stroke-width="3" d="M164,252 C194,244 216,228 226,206"/>
+              <path stroke-width="2.6" d="M164,200 C138,192 118,178 110,158"/>
+              <path stroke-width="2.6" d="M164,200 C190,192 210,178 218,158"/>
+              <path stroke-width="2.2" d="M164,148 C142,140 126,128 120,110"/>
+              <path stroke-width="2.2" d="M164,148 C186,140 202,128 208,110"/>
+              <path stroke-width="2" d="M164,98 C148,92 136,82 132,68"/>
+              <path stroke-width="2" d="M164,98 C180,92 192,82 196,68"/>
+            </g>
+          </svg>
+          <span class="dot dot-blue" aria-hidden="true"></span>
+          <span class="dot dot-pink" aria-hidden="true"></span>
+        </div>
+
+        <figcaption class="card-foot">
+          <span>Water / Light / Feed</span>
+          <span class="plate-note">Plate 02 off by 3px</span>
+        </figcaption>
+      </figure>
+
+      <svg class="reg reg-b" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+        <circle cx="17" cy="17" r="9"/><path d="M17 0v34M0 17h34"/>
+      </svg>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    <div class="inks">
+      <span class="ink"><i class="sw sw-paper"></i>Paper</span>
+      <span class="ink"><i class="sw sw-ink"></i>Soy ink 01</span>
+      <span class="ink"><i class="sw sw-pink"></i>Fluoro pink 02</span>
+      <span class="ink"><i class="sw sw-blue"></i>Riso blue 03</span>
+    </div>
+    <span class="spec">Specimen 19 / Risograph</span>
+  </footer>
+</div>
+</body>
+</html>

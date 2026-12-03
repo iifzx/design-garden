@@ -31,7 +31,7 @@ That's not a model problem. It's a process problem.
 ```text
 2/
 I built design-garden: a skill file plus a modular knowledge base for AI coding agents.
-11 design domains, 18 style recipes, MIT, zero dependencies.
+11 design domains, 20 style recipes, MIT, zero dependencies.
 
 It doesn't make the model more creative. It gives it a workflow it has to follow.
 ```
@@ -83,7 +83,7 @@ Plant something. 🌱
 ```text
 Most AI design skills are frozen prompt packs: one person's taste, same on day 30 as day 1.
 
-design-garden gives the agent a process instead — 3 directions, a critique gate, one learning note per task. 11 domains, 18 styles, MIT.
+design-garden gives the agent a process instead — 3 directions, a critique gate, one learning note per task. 11 domains, 20 styles, MIT.
 
 github.com/iifzx/design-garden
 ```
@@ -94,7 +94,7 @@ github.com/iifzx/design-garden
 1/ 让 AI 做一张海报，你大概率会拿到同样的四样东西：紫色渐变、三张圆角卡片、居中大标题、每行前面一个小图标。
 这不是模型的问题，是流程的问题。
 
-2/ 所以做了 design-garden：一个 skill 文件 + 模块化知识库。9 个设计域，18 套风格，MIT，零依赖。
+2/ 所以做了 design-garden：一个 skill 文件 + 模块化知识库。11 个设计域，20 套风格，MIT，零依赖。
 它不让模型更有创意，它给模型一套必须走完的流程。
 
 3/ 动手前：2–3 个方向。版式、字体关系、构图必须不同。只换配色不算方向。
@@ -145,7 +145,7 @@ After every task: one learning entry — situation, move, pitfall — read befor
 
 The part I would point a design lead at is the eval gate. Community knowledge lands as experimental and becomes proven only after a blind A/B win against a baseline. Contributions are verified, not collected.
 
-11 domains. 18 style recipes. MIT. Zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
+11 domains. 20 style recipes. MIT. Zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
 
 Repo in the comments.
 
@@ -160,7 +160,7 @@ Which step does your team keep redoing by hand because the AI skips it?
 3. No critique: nothing gets rejected, so nothing gets fixed.
 4. No memory: yesterday's lesson dies with the context window.
 5. Three mechanics: deal directions → gate issues → write learnings.
-6. 11 domains, 18 styles, MIT. github.com/iifzx/design-garden
+6. 11 domains, 20 styles, MIT. github.com/iifzx/design-garden
 ```
 
 ### 中文对照
@@ -174,7 +174,7 @@ design-garden 把这三步写成必须执行的机制：先出 2–3 个结构�
 
 对设计负责人来说最值得看的是盲测门禁：社区知识默认 experimental，赢了 A/B 才转 proven。增长是被验证的，不是被堆出来的。
 
-9 个设计域 · 18 套风格 · MIT · 零依赖
+11 个设计域 · 20 套风格 · MIT · 零依赖
 github.com/iifzx/design-garden
 ```
 
@@ -198,7 +198,7 @@ github.com/iifzx/design-garden
 ### 主贴（r/ClaudeAI）
 
 ```text
-Title: I built a design skill for coding agents that writes down what worked after every task (11 domains, 18 styles, MIT)
+Title: I built a design skill for coding agents that writes down what worked after every task (11 domains, 20 styles, MIT)
 
 Body:
 
@@ -216,7 +216,7 @@ Runtime learning. After each task it appends situation / move / pitfall / confid
 
 Eval-gated contributions. New knowledge is experimental (loads only on explicit match) and promotes to proven after a blind A/B win.
 
-What it doesn't do: few visual examples per style, a small eval set, and no renderer of its own — it needs the host agent to screenshot.
+What it doesn't do: two experimental styles, a small eval set, and no renderer of its own — it needs the host agent to screenshot.
 
 Install: git clone https://github.com/iifzx/design-garden.git ~/.agents/skills/design-garden
 
@@ -236,7 +236,7 @@ Body: Most agent skills are static prompt packs. I wanted one that accumulates. 
 ### 变体（r/opensource，换重心）
 
 ```text
-Title: Open-sourced a design skill for AI agents — MIT, zero deps, 11 domains, 18 style recipes
+Title: Open-sourced a design skill for AI agents — MIT, zero deps, 11 domains, 20 style recipes
 
 Body: Markdown and two stdlib Node scripts. No build step. The interesting part is the growth model: contributions are eval-gated, so the knowledge base is verified rather than accumulated. Also a load budget (max 7 files per task) so it doesn't get slower as it grows. Feedback on repo structure welcome.
 ```
@@ -248,7 +248,7 @@ Body: Markdown and two stdlib Node scripts. No build step. The interesting part 
 
 核心是四条：路由与知识分离（单次最多 7 个知识文件，有行数上限）；评审门每轮只改最伤的 3 个问题；每次任务写一条 situation / move / pitfall 的经验笔记；社区知识要过盲测才转正。
 
-它不做什么：风格成品图少、评测集小、自己不渲染。
+它不做什么：2 套风格还是 experimental、评测集小、自己不渲染。
 
 github.com/iifzx/design-garden
 ```
@@ -291,7 +291,7 @@ Three steps are mandatory:
 
 Community knowledge is eval-gated: experimental by default, proven only after a blind A/B against the baseline. The harness builds blind pages; scoring is manual.
 
-Caveats: the 18 style recipes barely have visual examples yet, the eval set is small, and the skill can't render on its own. It's markdown plus two stdlib Node scripts, MIT, zero dependencies.
+Caveats: two of the 20 style recipes are still experimental, the eval set is small, and the skill can't render on its own. It's markdown plus two stdlib Node scripts, MIT, zero dependencies.
 
 https://github.com/iifzx/design-garden
 https://iifzx.github.io/design-garden/
@@ -308,7 +308,7 @@ I'd especially like criticism on the load-budget design — whether fixed file c
 
 三步强制：出方向、评审门、写笔记。社区知识默认 experimental，盲测赢了才 proven。
 
-短板：风格成品图少、评测集小、自身不渲染。MIT，零依赖。
+短板：2 套风格 experimental、评测集小、自身不渲染。MIT，零依赖。
 
 特别想要关于"加载预算"的批评：固定文件数是不是对的杠杆？
 ```
@@ -339,7 +339,7 @@ A design skill that writes down what worked
 ### Description
 
 ```text
-An open-source design skill for AI coding agents. It deals 2–3 structurally different directions before drawing, fixes only the 3 most damaging issues before shipping, and writes one learning note after every task. 11 domains, 18 style recipes, MIT, zero dependencies.
+An open-source design skill for AI coding agents. It deals 2–3 structurally different directions before drawing, fixes only the 3 most damaging issues before shipping, and writes one learning note after every task. 11 domains, 20 style recipes, MIT, zero dependencies.
 ```
 
 ### Maker's first comment
@@ -351,7 +351,7 @@ Every "design skill" I tried was a frozen prompt pack — one person's taste, un
 
 The part I'm proudest of is the eval gate: community knowledge stays experimental until it wins a blind A/B against the baseline. Growth that's checked.
 
-What's next: visual examples for all 18 style recipes, a bigger eval set, and a proper before/after gallery.
+What's next: promoting the two experimental recipes, a bigger eval set, and before/after case studies.
 
 If you try it, tell me which domain gave you the worst output — that's what I'll fix first.
 ```
@@ -365,7 +365,7 @@ Design Tools · Open Source · Artificial Intelligence · Developer Tools
 ### Gallery（3 张）
 
 ```text
-1. cards/ph-gallery.png — 主图：三个动作 + 9/18/0
+1. cards/ph-gallery.png — 主图：三个动作 + 11/20/0
 2. 工作流截图：PARSE → … → LEARN 八步
 3. 一张 before/after：同一 brief，冻结提示词 vs design-garden
 ```
@@ -375,7 +375,7 @@ Design Tools · Open Source · Artificial Intelligence · Developer Tools
 ```text
 标语：一个会写下"哪招管用"的设计 skill。
 
-简介：给 AI 编程助手用的开源设计 skill。动手前先出 2–3 个结构不同的方向，交付前只改最伤的 3 个问题，每次任务写一条经验笔记。9 个设计域，18 套风格，MIT，零依赖。
+简介：给 AI 编程助手用的开源设计 skill。动手前先出 2–3 个结构不同的方向，交付前只改最伤的 3 个问题，每次任务写一条经验笔记。11 个设计域，20 套风格，MIT，零依赖。
 
 Maker 留言：我把同一张海报改了七遍，然后决定不再怪提示词。
 ```
@@ -479,7 +479,7 @@ updated: 2026-11-16
 ```text
 Shipped design-garden: a design skill for AI coding agents that writes down what worked after each task.
 
-11 domains, 18 styles, a critique gate that fixes only the 3 most damaging issues per round. MIT, zero deps.
+11 domains, 20 styles, a critique gate that fixes only the 3 most damaging issues per round. MIT, zero deps.
 
 github.com/iifzx/design-garden
 ```
@@ -487,7 +487,7 @@ github.com/iifzx/design-garden
 ### 中文对照
 
 ```text
-开源了 design-garden：给 AI 编程助手用的设计 skill。每次任务后写一条经验笔记，下次先读。9 个设计域、18 套风格、评审门每轮只改最伤的 3 个问题。MIT，零依赖。
+开源了 design-garden：给 AI 编程助手用的设计 skill。每次任务后写一条经验笔记，下次先读。11 个设计域、20 套风格、评审门每轮只改最伤的 3 个问题。MIT，零依赖。
 ```
 
 ### 不要做
@@ -511,7 +511,7 @@ github.com/iifzx/design-garden
 ```text
 design-garden: a design skill for AI coding agents that writes down what worked.
 
-11 domains, 18 style recipes. Before drawing it deals 2–3 structurally different directions; before shipping it fixes the 3 most damaging issues; after every task it appends a learning note.
+11 domains, 20 style recipes. Before drawing it deals 2–3 structurally different directions; before shipping it fixes the 3 most damaging issues; after every task it appends a learning note.
 
 Community knowledge is eval-gated — experimental until it wins a blind A/B.
 
@@ -523,7 +523,7 @@ MIT, zero deps: github.com/iifzx/design-garden
 ### 中文对照
 
 ```text
-开源了一个会记笔记的设计 skill。9 个设计域、18 套风格；先出方向、再评审、最后写笔记。社区知识要过盲测才转正。MIT，零依赖。
+开源了一个会记笔记的设计 skill。11 个设计域、20 套风格；先出方向、再评审、最后写笔记。社区知识要过盲测才转正。MIT，零依赖。
 ```
 
 ### 不要做
@@ -600,7 +600,7 @@ Beginner site: iifzx.github.io/design-garden/start
 Description（≤350 字符）：
 
 ```text
-The design skill that grows — universal, self-improving design for AI agents: 11 domains, 18 style recipes, a critique gate, and learnings that accumulate. MIT, zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
+The design skill that grows — universal, self-improving design for AI agents: 11 domains, 20 style recipes, a critique gate, and learnings that accumulate. MIT, zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
 ```
 
 Topics：
@@ -616,7 +616,7 @@ Discussions 发一条 Announcement，把 X thread 的 7 条并成一段，置顶
 ```text
 Subject: A design skill that writes down what worked
 
-Hi — one thing that might fit your AI/design coverage: design-garden, an open-source skill for coding agents that treats design as a process rather than a prompt. It deals three directions before drawing, runs a critique gate that fixes only the three most damaging issues, and records a learning note after every task. Community knowledge is eval-gated (experimental → proven via blind A/B). 11 domains, 18 styles, MIT, zero deps.
+Hi — one thing that might fit your AI/design coverage: design-garden, an open-source skill for coding agents that treats design as a process rather than a prompt. It deals three directions before drawing, runs a critique gate that fixes only the three most damaging issues, and records a learning note after every task. Community knowledge is eval-gated (experimental → proven via blind A/B). 11 domains, 20 styles, MIT, zero deps.
 
 Repo: github.com/iifzx/design-garden
 Happy to send screenshots or answer questions.

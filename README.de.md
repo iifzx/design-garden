@@ -49,7 +49,7 @@ knowledge/
   core/                   universelle Module: Prinzipien · Farbe · Typografie · Layout · Motion · Kritik · Fakten · Anti-Slop
   domains/                11 Domänen (9 Kern + 2 experimentell*): ui-web · ui-mobile · Plakat/Banner · Icons · Logo/Brand ·
                           Slides · Data-Viz · Video/Motion · Illustration · Social-Carousel* · Infographic-Long* (je mit Kritik-Checkliste)
-  styles/                 18 Style-Rezepte (Swiss, Bauhaus, Neo-Brutalismus, Glassmorphismus,
+  styles/                 20 Style-Rezepte (Swiss, Bauhaus, Neo-Brutalismus, Glassmorphismus,
                           Dark-Tech, Y2K, Japandi, Memphis…) — je eine kleine Datei
   case-studies/           Vorher/Nachher mit Begründung
 learnings/                die Feldnotizen des Skills — startet gesät, wächst mit jeder Aufgabe

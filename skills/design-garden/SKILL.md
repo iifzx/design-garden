@@ -193,7 +193,7 @@ These read as AI-generated on sight. The full catalog with fixes lives in `knowl
 | `node scripts/lint.mjs <file> --domain <d>` | RED floor violations + YELLOW decoration, with line numbers; `--json`, `--strict` | none, always runs |
 | `node scripts/ledger.mjs add <file> --project <p>` · `check` · `quote` | local appearance ledger, repeat risk, verbatim taste notes | none, always runs |
 | `node scripts/directions.mjs <a> <b> [c] --labels "A,B,C"` | one labeled sheet of 2–3 real 1440×900 first screens for the DEAL gate | renderer via `shoot.mjs`; none → exit 2, degrade to code review |
-| `node scripts/gallery.mjs` | re-renders all 18 style specimens, then writes `examples/styles/index.html` + `overview.png`; `--skip-render`, `--only <file>` | renderer via `shoot.mjs`; maintainer tool, not per-task |
+| `node scripts/gallery.mjs` | re-renders all style specimens, then writes `examples/styles/index.html` + `overview.png`; `--skip-render`, `--only <file>` | renderer via `shoot.mjs`; maintainer tool, not per-task |
 
 `shoot`, `lint`, `ledger` and `directions` are non-blocking: a missing renderer or an empty ledger prints what it could not do and lets the task continue. `gallery` is repo maintenance and may fail hard — fix the specimen, not the gallery.
 

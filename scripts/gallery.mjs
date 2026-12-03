@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * design-garden gallery — render every style specimen at 1440×900 and build the
- * labeled 18-cell overview. Each tile names the MODE (style recipe) that produced
+ * labeled overview. Each tile names the MODE (style recipe) that produced
  * it and the batch/model that made the specimen, so the gallery is a record, not
  * a mood board.
  *
@@ -76,8 +76,8 @@ function indexHtml(items) {
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Design Garden — 18 style specimens, one brief</title>
-<meta name="description" content="Eighteen style recipes on the same Fern brief; every tile names its recipe and the model/batch that made it.">
+<title>Design Garden — ${items.length} style specimens, one brief</title>
+<meta name="description" content="Every style recipe on the same Fern brief; every tile names its recipe and the model/batch that made it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -112,7 +112,7 @@ function indexHtml(items) {
 <div class="page">
   <header>
     <div>
-      <h1>Eighteen styles, one brief.</h1>
+      <h1>Every style, one brief.</h1>
       <p class="sub">The same product, the same copy — only the style system changes. Each tile names the recipe that produced it, its key tokens, and the model or batch that made the specimen.</p>
     </div>
     <div class="stamp">Design Garden · Style Gallery<br><b>${items.length} specimens · 1440×900</b></div>
@@ -123,7 +123,7 @@ function indexHtml(items) {
 
   <footer>
     <span><b>Reading the labels:</b> “Mode” is the style recipe; the line under the tokens names the batch or model that made the specimen.</span>
-    <span>New twelve: Doubao · 2026-11-17. Original six: v0.2.0 gallery batch.</span>
+    <span>Newest: Doubao · 2026-12-04. Earlier batches: see each tile's producer line.</span>
   </footer>
 </div>
 </body>
@@ -132,15 +132,14 @@ function indexHtml(items) {
 
 function main() {
   const raw = JSON.parse(readFileSync(MANIFEST, "utf8"));
-  if (!Array.isArray(raw) || raw.length !== 18) fail(`specimens.json should hold 18 entries, found ${raw?.length}`);
+  if (!Array.isArray(raw) || raw.length < 1) fail(`specimens.json should hold at least one entry, found ${raw?.length}`);
   for (const item of raw) {
     if (!existsSync(path.join(STYLES, `${item.file}.html`))) fail(`missing specimen: ${item.file}.html`);
     if (!Array.isArray(item.palette) || item.palette.length < 3) fail(`palette missing for ${item.file}`);
-    if (!Number.isInteger(item.mode) || item.mode < 1 || item.mode > 18) fail(`invalid mode for ${item.file}`);
+    if (!Number.isInteger(item.mode) || item.mode < 1 || item.mode > raw.length) fail(`invalid mode for ${item.file}`);
   }
   const items = raw.slice().sort((a, b) => a.mode - b.mode);
-  const modes = new Set(items.map((i) => i.mode));
-  if (modes.size !== 18) fail("mode numbers must be unique 1–18");
+  if (!items.every((item, i) => item.mode === i + 1)) fail(`mode numbers must be contiguous 1–${items.length}`);
   const targets = only.length ? items.filter((i) => only.includes(i.file)) : items;
   if (!targets.length) fail(`--only matched nothing: ${only.join(", ")}`);
 

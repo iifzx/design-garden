@@ -27,13 +27,13 @@ The flower poster is the first output from a **fresh agent session running the i
 
 The three 2026-11-20 pieces push coverage into **ui-mobile, logo-brand and infographic-long** — the last three domains that had knowledge but no work. The Peso prototype is the first interactive example: five screens tap through in one 375×812 file, with a hash router so `capture.html` can pin each state (including the failed bank connection) for screenshots; the empty home carries the rhythm and goal chosen earlier so nothing is re-asked. The Percolate mark — a P whose bowl fills with rising bubbles, one escaped in cherry — is drawn in code from two shapes and circle anchors, and the board runs the survival tests the brief names: 16/24/48 favicon, silhouette, blur, one-color kraft, flat stainless emboss, chalkboard. The 睡债 longform is a **calculation piece**: instead of inventing statistics, every figure derives from three stated 口径 (8.0h baseline as the 7–9h midpoint, slept = wake − bed, 1:1 weekend repayment) over a labeled example week, so the arithmetic is checkable — cover −8.0h → Friday ledger → weekend test leaves −7.0h. Each kept its DEAL evidence: Peso dealt the income-rhythm screen three ways ([peso-onboarding/deal/](peso-onboarding/deal/), won: receipt drawer; rejected: a neo-brutalist sticker set on the removal test), Percolate dealt three mark concepts ([percolate-brand/deal/](percolate-brand/deal/), won: bubble P; the percolator pot thinned out at 16px, the mug ring failed the swap test), the longform dealt three covers ([sleep-debt-infographic/deal/](sleep-debt-infographic/deal/), won: the cool-blue stat plate; a glowing 02:00 clock lost to the repetition guard — this portfolio already has a dark acid-accent piece).
 
-## Style gallery — one brief, eighteen styles
+## Style gallery — one brief, twenty styles
 
-Same product ("Fern", plant-care subscription), same copy, eighteen style recipes — **the only variable is the style system**. Every specimen is labeled twice: **Mode** names the style recipe that produced it; **Made by** names the session/model that rendered the specimen. The twelve new ones were made in this repo on 2026-11-17 by a Doubao agent session; the original six are the v0.2.0 gallery batch, whose model was not recorded and is not guessed.
+Same product ("Fern", plant-care subscription), same copy, twenty style recipes — **the only variable is the style system**. Every specimen is labeled twice: **Mode** names the style recipe that produced it; **Made by** names the session/model that rendered the specimen. The twelve 2026-11-17 specimens were made in this repo by a Doubao agent session; modes 19–20 were added 2026-12-04; the original six are the v0.2.0 gallery batch, whose model was not recorded and is not guessed.
 
-![Eighteen styles, one brief](styles/overview.png)
+![Twenty styles, one brief](styles/overview.png)
 
-Open [styles/index.html](styles/index.html) for the labeled 18-tile wall (mode, palette, type, tokens, recipe path, producer), or open any specimen's `.html` to read its top-of-file `RECIPE / MODE / MADE BY` block.
+Open [styles/index.html](styles/index.html) for the labeled 20-tile wall (mode, palette, type, tokens, recipe path, producer), or open any specimen's `.html` to read its top-of-file `RECIPE / MODE / MADE BY` block.
 
 | Mode · Style | Mode · Style | Mode · Style |
 |---|---|---|
@@ -43,8 +43,9 @@ Open [styles/index.html](styles/index.html) for the labeled 18-tile wall (mode, 
 | **10 · Corporate Flat**<br>[png](styles/corporate-flat.png) · [html](styles/corporate-flat.html)<br><sub>Doubao · 2026-11-17</sub> | **11 · Editorial Magazine**<br>[png](styles/editorial-magazine.png) · [html](styles/editorial-magazine.html)<br><sub>Doubao · 2026-11-17</sub> | **12 · Handcrafted Organic**<br>[png](styles/handcrafted-organic.png) · [html](styles/handcrafted-organic.html)<br><sub>Doubao · 2026-11-17</sub> |
 | **13 · High-Contrast Editorial**<br>[png](styles/high-contrast-editorial.png) · [html](styles/high-contrast-editorial.html)<br><sub>Doubao · 2026-11-17</sub> | **14 · Luxury Serif**<br>[png](styles/luxury-serif.png) · [html](styles/luxury-serif.html)<br><sub>Doubao · 2026-11-17</sub> | **15 · Memphis**<br>[png](styles/memphis.png) · [html](styles/memphis.html)<br><sub>Doubao · 2026-11-17</sub> |
 | **16 · Minimal Clean**<br>[png](styles/minimal-clean.png) · [html](styles/minimal-clean.html)<br><sub>Doubao · 2026-11-17</sub> | **17 · Playful Toy**<br>[png](styles/playful-toy.png) · [html](styles/playful-toy.html)<br><sub>Doubao · 2026-11-17</sub> | **18 · Retro-Futurism**<br>[png](styles/retro-futurism.png) · [html](styles/retro-futurism.html)<br><sub>Doubao · 2026-11-17</sub> |
+| **19 · Risograph**<br>[png](styles/risograph.png) · [html](styles/risograph.html)<br><sub>Doubao · 2026-12-04</sub> | **20 · Bento Grid**<br>[png](styles/bento.png) · [html](styles/bento.html)<br><sub>Doubao · 2026-12-04</sub> | |
 
-All PNGs are 1440×900; every tile's Mode label is authoritative (the folio `NN / 18` inside most specimens matches it). Rebuild the wall with `node scripts/gallery.mjs` (renders all 18, then writes `styles/index.html` and `styles/overview.png`); `--skip-render` rebuilds the tiles and overview from existing PNGs.
+All PNGs are 1440×900; every tile's Mode label is authoritative (older specimens carry a folio `NN / 18` from their batch; modes 19–20 do not). Rebuild the wall with `node scripts/gallery.mjs` (renders all 20, then writes `styles/index.html` and `styles/overview.png`); `--skip-render` rebuilds the tiles and overview from existing PNGs.
 
 Honest caption: glassmorphism's vivid gradient is the style's own signature (opted in by choosing the recipe) — outside a glassmorphism brief, that gradient sits on our Never list.
 

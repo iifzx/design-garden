@@ -51,9 +51,9 @@ AI 做的图，为什么一眼假？
 git clone https://github.com/iifzx/design-garden.git ~/.agents/skills/design-garden
 不会命令行也没关系，有个新手站，每一步都写了点哪里。
 
-它现在还不够好：18 套风格里，有成品图的还不多；评测集也才刚起步。所以我更想要的是有人拿它做点真东西，再把"哪招管用"发回来。
+它现在还不够好：20 套风格里还有 2 套是 experimental；评测集也才刚起步。所以我更想要的是有人拿它做点真东西，再把"哪招管用"发回来。
 
-9 个设计方向 · 18 套风格 · MIT 开源 · 零依赖
+11 个设计方向 · 20 套风格 · MIT 开源 · 零依赖
 github.com/iifzx/design-garden
 ```
 
@@ -71,7 +71,7 @@ The model can draw. What it doesn't have is a process:
 
 design-garden is a skill that puts those three steps in. 2–3 structurally different directions first; fix the 3 most damaging issues before delivery; one note after every task, read before the next one.
 
-11 domains, 18 styles, MIT, zero dependencies.
+11 domains, 20 styles, MIT, zero dependencies.
 github.com/iifzx/design-garden
 ```
 
@@ -105,7 +105,7 @@ AI 做设计一眼假，不是不会画，是流程里没有改稿这一步。
 
 design-garden：动手前先出 3 个结构不同的方向；交付前只改最伤的 3 个问题；每次任务把经验写进笔记，下次先读。
 
-9 个设计域 · 18 套风格 · 零依赖 · MIT
+11 个设计域 · 20 套风格 · 零依赖 · MIT
 github.com/iifzx/design-garden
 
 #AI设计# #开源#
@@ -125,14 +125,14 @@ github.com/iifzx/design-garden
 
 design-garden 是个给 AI 编程助手用的设计 skill，把这三件事写进流程：先出方向、交付前评审、任务后记笔记。知识由社区贡献，但新内容要先过盲测才能转正。
 
-9 个设计方向、18 套风格、MIT 开源、零依赖。
+11 个设计方向、20 套风格、MIT 开源、零依赖。
 github.com/iifzx/design-garden
 ```
 
 ### English（配图说明 / 同步用）
 
 ```text
-AI design looks fake because the process has no revision step. design-garden adds three: structurally different directions before drawing, a critique gate that fixes only the 3 most damaging issues, and one learning note after every task. 11 domains, 18 styles, MIT, zero deps.
+AI design looks fake because the process has no revision step. design-garden adds three: structurally different directions before drawing, a critique gate that fixes only the 3 most damaging issues, and one learning note after every task. 11 domains, 20 styles, MIT, zero deps.
 ```
 
 ### 不要做
@@ -200,7 +200,7 @@ design-garden 有三层是动的：
 
 五、它解决不了什么
 
-- 18 套风格配方里，有成品图的还不多。想"照着抄"的人会失望。
+- 20 套风格配方都有成品图，但 2 套还是 experimental。想"照着抄"的人要看清状态。
 - 评测集还小，proven 条目不多，盲测结论只能算初步。
 - 它本身不生成图，需要宿主 agent 有渲染或截图能力，否则会退化成交付代码和规格。
 - 它不会让零基础的人直接出大师级作品。它补的是流程，不是判断力。
@@ -233,7 +233,7 @@ design-garden adds those three as mechanics, not advice:
 
 It also keeps a load budget: at most 7 knowledge files per task, with line caps per file, enforced by CI. That's why it can grow without getting slower.
 
-What it doesn't do: few visual examples per style yet; a young eval set; it can't render images by itself. It raises your floor, not your ceiling.
+What it doesn't do: two of the 20 styles are still experimental; a young eval set; it can't render images by itself. It raises your floor, not your ceiling.
 
 github.com/iifzx/design-garden
 ```
@@ -307,7 +307,7 @@ design-garden 想做的是花园，不是雕塑。三件事让它能长：
 
 四、它现在还不够好的地方
 
-18 套风格里，有成品图的还不多。评测集刚起步，转正的条目很少。它自己不生成图，要靠宿主工具有截图能力。
+20 套风格里，2 套还是 experimental。评测集刚起步，转正的条目很少。它自己不生成图，要靠宿主工具有截图能力。
 
 写这些不是谦虚，是想让你知道该期待什么。一个把局限写在明面上的工具，比一个自称全能的工具更值得试。
 
@@ -333,7 +333,7 @@ AI design goes wrong in three places: no directions before drawing, no critique 
 
 The part I care about most is the eval gate: community knowledge lands as `experimental` and becomes `proven` only after winning a blind A/B. Growth that is verified, not accumulated.
 
-It is not finished. Few visual examples per style, a young eval set, no renderer of its own. That's what the next version is for.
+It is not finished. Two experimental styles, a young eval set, no renderer of its own. That's what the next version is for.
 ```
 
 ### 不要做
@@ -361,7 +361,7 @@ It is not finished. Few visual examples per style, a young eval set, no renderer
 | 3–9s | 快速切三个特写：紫渐变、圆角卡片、居中标题 | "紫渐变、圆角卡片、居中大标题。" | 三个特征 |
 | 9–15s | 白板上画三个流程框，前两个打叉 | "不是它不会画。是它没有改稿的规矩。" | 没方向 / 没评审 / 没记忆 |
 | 15–27s | 屏幕录制：三个方向并排 → 评审清单 → 笔记文件 | "这个 skill 干的事很笨：先出三个方向；交付前只改最伤的三个问题；每次任务记一条笔记。" | 三个动作 |
-| 27–35s | GitHub 页面 + 数据条 9 / 18 / 0 | "9 个设计方向，18 套风格，MIT 开源。链接在主页。" | 去主页看 |
+| 27–35s | GitHub 页面 + 数据条 11 / 20 / 0 | "11 个设计方向，20 套风格，MIT 开源。链接在主页。" | 去主页看 |
 
 ### 口播完整稿
 
@@ -374,14 +374,14 @@ AI 做的设计，你一眼就能认出来，对吧？
 干的事很笨：动手前先出三个方向，结构必须不一样；
 交付前只改最伤的三个问题；
 每次任务记一条笔记，下次先读。
-9 个设计方向，18 套风格，MIT 开源，零依赖。
+11 个设计方向，20 套风格，MIT 开源，零依赖。
 链接在主页，自己拿。
 ```
 
 ### English（字幕版 / 同步到 Shorts、Reels）
 
 ```text
-Can you spot AI design from across the room? Purple gradient, three rounded cards, centered headline. Not a drawing problem — a process problem: no directions, no critique, no memory. design-garden adds all three. 11 domains, 18 styles, MIT. Link in bio.
+Can you spot AI design from across the room? Purple gradient, three rounded cards, centered headline. Not a drawing problem — a process problem: no directions, no critique, no memory. design-garden adds all three. 11 domains, 20 styles, MIT. Link in bio.
 ```
 
 ### 不要做
@@ -405,7 +405,7 @@ Can you spot AI design from across the room? Purple gradient, three rounded card
 
 ```text
 我给 AI 装了个会记笔记的设计师，它开始自己改稿了
-AI 设计为什么一眼假？我拆了 18 套风格找到原因
+AI 设计为什么一眼假？我拆了 20 套风格找到原因
 别再让 AI 直接出图了，先让它学会改稿
 ```
 
@@ -454,7 +454,7 @@ MIT 开源，零依赖。有问题评论区问，我会回。
 
 ```text
 Title: Why AI design looks fake — and the skill that fixes the process
-Description: A walkthrough of design-garden: three directions before drawing, a critique gate before shipping, and a learning note after every task. 11 domains, 18 styles, MIT.
+Description: A walkthrough of design-garden: three directions before drawing, a critique gate before shipping, and a learning note after every task. 11 domains, 20 styles, MIT.
 ```
 
 ### 不要做
@@ -487,7 +487,7 @@ Description: A walkthrough of design-garden: three directions before drawing, a 
 
 3. 有加载预算。单次任务最多 7 个知识文件，单文件有行数上限。长知识，但不臃肿。
 
-9 个设计域·18 套风格·MIT·零依赖
+11 个设计域·20 套风格·MIT·零依赖
 github.com/iifzx/design-garden
 ```
 
@@ -504,7 +504,7 @@ Three things worth a look:
 
 3. Load budget: max 7 knowledge files per task, line caps per file. It can grow without getting fat.
 
-11 domains · 18 styles · MIT · zero deps
+11 domains · 20 styles · MIT · zero deps
 github.com/iifzx/design-garden
 ```
 
@@ -527,7 +527,7 @@ github.com/iifzx/design-garden
 ### 标题
 
 ```text
-做了一个会自己写笔记的设计 skill（9 域 / 18 风格 / 单次加载 ≤7 文件）
+做了一个会自己写笔记的设计 skill（11 域 / 20 风格 / 单次加载 ≤7 文件）
 ```
 
 ### 中文
@@ -542,8 +542,8 @@ SKILL.md 只做路由，不塞知识：PARSE → ROUTE → BRIEF → DEAL → EX
 
 knowledge/
   core/       6 个通用模块（principles / color / typography / layout / motion / anti-slop）
-  domains/    9 个设计域，每个文件末尾有 critique checklist
-  styles/     18 套风格配方，统一 schema
+  domains/    11 个设计域，每个文件末尾有 critique checklist
+  styles/     20 套风格配方，统一 schema
 learnings/    运行时笔记，每次任务追加一条
 evals/        盲测任务 + rubric + A/B 脚本
 
@@ -559,7 +559,7 @@ evals/        盲测任务 + rubric + A/B 脚本
 
 校验脚本：node scripts/validate_knowledge.mjs（schema、行数预算、INDEX 同步、注入扫描），CI 里跑。
 
-它现在的问题：18 套风格里成品图很少；评测集刚起步；不生成图，要靠宿主有渲染能力。
+它现在的问题：20 套风格里还有 2 套 experimental；评测集刚起步；不生成图，要靠宿主有渲染能力。
 
 求骂。尤其是"加载预算"这条，有没有更好的做法。
 ```
@@ -619,8 +619,8 @@ A design skill for coding agents, structured as a router plus modular knowledge 
    3. GATE 列 10 条问题 → 改成只改最伤 3 条
 
 六、结果与边界
-   9 域 / 18 风格 / 0 依赖
-   不足：成品图少、评测集小、自身不渲染
+   11 域 / 20 风格 / 0 依赖
+   不足：2 套 experimental、评测集小、自身不渲染
 ```
 
 关键代码块（frontmatter schema）：

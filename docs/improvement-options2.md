@@ -11,7 +11,7 @@ huashu 教我们的是「把规则做成可执行工具」；这一批高星项�
 
 | 项目 | 星数（约） | 打法核心 | 对 garden 的启示 |
 |---|---|---|---|
-| [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 150k | CSV 知识库 + Python BM25 检索（80 风格 / 192 调色板 / 74 字体配对 / 13 技术栈）；独立官网 uupm.cc | **数字即卖点**：它 README 晒的是可检索条目数。garden 的 18→30+ 风格目标应被当作传播指标对待 |
+| [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 150k | CSV 知识库 + Python BM25 检索（80 风格 / 192 调色板 / 74 字体配对 / 13 技术栈）；独立官网 uupm.cc | **数字即卖点**：它 README 晒的是可检索条目数。garden 的 20→30+ 风格目标应被当作传播指标对待 |
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | 117k | `npx skills add` 一行装 + 独立文档站 tasteskill.dev + 伴生仓库 classics；技能内含真实浏览器检查 | 单命令分发 + 「用浏览器验货」叙事——后者 garden 已有（shoot/lint），前者当时缺 |
 | [obra/superpowers](https://github.com/obra/superpowers-marketplace) | 41k | 9 个 agent 兼容 + 进官方 `claude-plugins-official` 市场 + 伴生 marketplace 仓库；一篇博客引爆（2025-10） | 支持面宽度 = 触达面宽度；方法论文章是引爆点，不是 README |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 2,960+ 技能 | 聚合收录库 | 收录入口要主动送稿 |
@@ -41,7 +41,7 @@ huashu 教我们的是「把规则做成可执行工具」；这一批高星项�
 
 **5 · 导出链 `scripts/export.mjs`**（improvement-options #10，仍未做）
 - slides 是 9 域里唯一没有交付格式的。v1 只做 PDF + PNG，PPTX 单独立项。成本 L。
-- 对标：uupm 用「13 个技术栈支持」表达广覆盖——garden 的等价物是「9 域 × 18 风格 × 可交付 HTML/PDF/PNG」。
+- 对标：uupm 用「13 个技术栈支持」表达广覆盖——garden 的等价物是「11 域 × 20 风格 × 可交付 HTML/PDF/PNG」。
 
 **6 · 案例库升级**（improvement-options #11，仍未做）
 - 3 个完整 case（web / deck / carousel），每个含 brief → 三方向 → gate 抓到什么 → 最终图 + 六维评分。
@@ -61,7 +61,7 @@ huashu 教我们的是「把规则做成可执行工具」；这一批高星项�
 
 ## 3 · 不抄清单（边界不变）
 
-1. **CSV + BM25 的一次性大库**——与「模块化文件 + ≤6 文件加载上限」的架构直接冲突；garden 的检索层就是 INDEX.md + 路由，不引入第二套检索机制。
+1. **CSV + BM25 的一次性大库**——与「模块化文件 + ≤7 文件加载上限」的架构直接冲突；garden 的检索层就是 INDEX.md + 路由，不引入第二套检索机制。
 2. **体量竞赛**——uupm 的 150k 星不证明 CSV 是对的结构，只证明分发的重要性。数字上追赶用「30+ 风格 × 全部有样张」就够。
 3. **知识无门禁累积**——任何新内容仍走 experimental → 盲测 → proven。
 

@@ -1,6 +1,6 @@
 # Knowledge Index
 
-The router's catalog. Load **≤6 files per task**, in the priority order given in SKILL.md: learnings first (most specific), then domain file, then `core/anti-slop.md` (always), then supporting core modules, then 1–2 style recipes. `experimental` rows load only when the task explicitly matches.
+The router's catalog. Load **≤7 files per task**, in the priority order given in SKILL.md: learnings first (most specific), then domain file, then `core/anti-slop.md` (always), then supporting core modules, then 1–2 style recipes. `experimental` rows load only when the task explicitly matches.
 
 | File | Status | What it gives you | Load when |
 |---|---|---|---|
@@ -41,6 +41,8 @@ The router's catalog. Load **≤6 files per task**, in the priority order given 
 | styles/retro-futurism.md | proven | Space-age orbits, starbursts, optimistic scientism | Style match: retro-futurism |
 | styles/handcrafted-organic.md | proven | Paper grain, irregular edges, earthy palette | Style match: organic/handmade |
 | styles/high-contrast-editorial.md | proven | Extreme type scale jumps, stark crops, newsroom clarity | Style match: bold-editorial |
+| styles/risograph.md | experimental | Two or three spot inks, halftone screens, deliberate misregistration | Style match: risograph/print |
+| styles/bento.md | experimental | Unequal self-contained tiles, one hero, one accent | Style match: bento/modular |
 | case-studies/landing-page-defaults.md | proven | Derivation beats decoration — slop kit → designed page | Reference reading (outside the load cap): slop→designed |
 | case-studies/icon-set-optical.md | proven | Optics beat geometry in icon sets | Reference reading (outside the load cap): icon craft |
 | case-studies/poster-dealing.md | proven | How three-direction dealing produces systems | Reference reading (outside the load cap): DEAL study |

@@ -268,5 +268,35 @@
     "type": "Jost · Space Mono",
     "tokens": "Orbits · starburst · chrome badge",
     "producer": "Doubao · 2026-11-17"
+  },
+  {
+    "mode": 19,
+    "name": "Risograph",
+    "file": "risograph",
+    "recipe": "risograph",
+    "palette": [
+      "#F3EDDF",
+      "#1E2A44",
+      "#FF4D6D",
+      "#2F6BDB"
+    ],
+    "type": "Anton · Work Sans",
+    "tokens": "Halftone · misregistration · two spot inks",
+    "producer": "Doubao · 2026-12-04"
+  },
+  {
+    "mode": 20,
+    "name": "Bento Grid",
+    "file": "bento",
+    "recipe": "bento",
+    "palette": [
+      "#F5F2EA",
+      "#1B1A18",
+      "#FFFFFF",
+      "#D9481F"
+    ],
+    "type": "Sora · Inter",
+    "tokens": "Unequal tiles · one hero · one accent",
+    "producer": "Doubao · 2026-12-04"
   }
 ]
