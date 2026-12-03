@@ -46,7 +46,7 @@ Alles unten stammt aus dem Skill, der seine eigenen Eval-Briefs ausführt — je
 ```
 SKILL.md                  Router + 8-Schritte-Workflow (≤500 Zeilen — der stabile Kern)
 knowledge/
-  core/                   universelle Module: Prinzipien · Farbe · Typografie · Layout · Motion · Anti-Slop
+  core/                   universelle Module: Prinzipien · Farbe · Typografie · Layout · Motion · Kritik · Fakten · Anti-Slop
   domains/                11 Domänen (9 Kern + 2 experimentell*): ui-web · ui-mobile · Plakat/Banner · Icons · Logo/Brand ·
                           Slides · Data-Viz · Video/Motion · Illustration · Social-Carousel* · Infographic-Long* (je mit Kritik-Checkliste)
   styles/                 18 Style-Rezepte (Swiss, Bauhaus, Neo-Brutalismus, Glassmorphismus,

@@ -46,7 +46,7 @@ Tout ce qui suit a été produit par le skill exécutant ses propres briefs d'é
 ```
 SKILL.md                  routeur + flux de 8 étapes (≤500 lignes — le cœur stable)
 knowledge/
-  core/                   modules universels : principes · couleur · typographie · layout · motion · anti-slop
+  core/                   modules universels : principes · couleur · typographie · layout · motion · critique · faits · anti-slop
   domains/                11 domaines (9 cœur + 2 expérimentaux*) : ui-web · ui-mobile · affiche/bannière · icônes · logo/marque ·
                           slides · data-viz · vidéo/motion · illustration · carrousel social* · infographie longue* (avec checklist de critique)
   styles/                 18 recettes de style (suisse, bauhaus, néo-brutalisme, glassmorphisme,

@@ -46,7 +46,7 @@ Todo lo de abajo fue producido por el skill ejecutando sus propias tareas de eva
 ```
 SKILL.md                  router + flujo de 8 pasos (≤500 líneas — el núcleo estable)
 knowledge/
-  core/                   módulos universales: principios · color · tipografía · layout · motion · anti-slop
+  core/                   módulos universales: principios · color · tipografía · layout · motion · crítica · hechos · anti-slop
   domains/                11 dominios (9 núcleo + 2 experimentales*): ui-web · ui-mobile · póster/banner · iconos · logo/marca ·
                           slides · data-viz · vídeo/motion · ilustración · carrusel social* · infografía larga* (con checklist de crítica)
   styles/                 18 recetas de estilo (suizo, bauhaus, neo-brutalismo, glassmorfismo,

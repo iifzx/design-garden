@@ -63,7 +63,7 @@ Each entry records what design-garden *learned* in that version, not just what c
 - The GATE tools grew with the domains: `shoot.mjs` gained 1080×1440 and 750×1334 presets, `lint.mjs` gained the 28/24 and 24/18 body/label floors — `--domain social-carousel` now flags a 20px body that ui-web would pass.
 **Learned — housekeeping at release time**
 - v0.3.0 aligns `package.json`, both mirror `VERSION` files, the zcode manifest and the marketplace entry at 0.3.0; the nested mirror was resynced after four learnings files had drifted behind the last `[skip ci]` sync.
-- README truth pass: the load cap says **≤7** (v0.1.4 fixed it; the docs still said 6), the domain inventory now lists all 11 (9 core + 2 experimental) and the scripts block names `eval_harness.mjs` + `trigger_test.mjs`; eight translated READMEs gained the one-command `npx skills add`.
+- README truth pass: the load cap says **≤7** (v0.1.4 fixed it; the docs still said 6), the inventories now name all 11 domains (9 core + 2 experimental) and all 8 core modules (critique and facts were missing), the scripts block lists `eval_harness.mjs` + `trigger_test.mjs`, and eight translated READMEs gained the one-command `npx skills add`.
 - CI left the EOL Node 20 runtime: workflows now pin Node 22 and current action majors (`checkout`/`setup-node` v7, `upload-pages-artifact`/`deploy-pages` v5, `labeler` v7, `first-interaction` v3 with its underscore input names, `action-gh-release` v3).
 - Previous alignment, kept for the record: package.json, both mirror VERSION files, and the plugin manifests aligned at 0.2.1 with the latest tag (three spots had drifted); the router description now states its boundary — not for production web apps or backend systems.
 

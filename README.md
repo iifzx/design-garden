@@ -84,7 +84,7 @@ flowchart TB
 ```
 SKILL.md                  router + 8-step workflow (≤500 lines — the stable core)
 knowledge/
-  core/                   universal modules: principles · color · typography · layout · motion · anti-slop
+  core/                   universal modules: principles · color · typography · layout · motion · critique · facts · anti-slop
   domains/                11 domains (9 core + 2 experimental*): ui-web · ui-mobile · poster-banner · icon · logo-brand · slides · data-viz · video-motion · illustration-art · social-carousel* · infographic-long*
   styles/                 18 style recipes (swiss, bauhaus, neo-brutalism, glassmorphism, dark-tech, y2k, japandi, memphis…) — one small file each
   case-studies/           before/after with reasoning

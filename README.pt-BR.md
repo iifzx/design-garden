@@ -46,7 +46,7 @@ Tudo abaixo foi produzido pelo skill executando as próprias tarefas de avaliaç
 ```
 SKILL.md                  router + fluxo de 8 passos (≤500 linhas — o núcleo estável)
 knowledge/
-  core/                   módulos universais: princípios · cor · tipografia · layout · motion · anti-slop
+  core/                   módulos universais: princípios · cor · tipografia · layout · motion · crítica · fatos · anti-slop
   domains/                11 domínios (9 núcleo + 2 experimentais*): ui-web · ui-mobile · pôster/banner · ícones · logo/marca ·
                           slides · data-viz · vídeo/motion · ilustração · carrossel social* · infográfico longo* (com checklist de crítica)
   styles/                 18 receitas de estilo (suíço, bauhaus, neo-brutalismo, glassmorfismo,
