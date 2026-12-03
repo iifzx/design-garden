@@ -9,7 +9,7 @@ The garden's direction, in order of priority. Anything here is up for grabs — 
 - [ ] **Domain deepening**: `data-viz` annotation grammar, `video-motion` gen-AI shot grammar, `ui-mobile` gesture catalog
 - [ ] Beginner guide translations (first candidates: Japanese, Korean, Spanish — see CONTRIBUTING → Translations)
 
-## v0.3 — verification machinery
+## v0.3 — verification machinery (shipped as v0.3.0)
 
 - [x] **Eval automation harness**: script that runs A/B variants through a local agent CLI and produces the blind page + rubric form automatically — shipped as [scripts/eval_harness.mjs](scripts/eval_harness.mjs) (`plan` declares the hypothesis + dev/holdout split and builds the s0/s1 variant skill dirs and briefs; `collect` runs each variant × task cell, renders deliverables, and builds per-judge blind kits with judge-invisible keys; `tally` applies the README verdict rules and prints the `evals/results.tsv` row)
 - [ ] LLM-as-judge calibration study (judge scores vs human scores on 20+ pairs) — decide if automated judging can gate promotions

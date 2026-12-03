@@ -47,8 +47,8 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [�
 SKILL.md                  라우터 + 8단계 워크플로(≤500줄 — 안정적인 핵)
 knowledge/
   core/                   공용 모듈: 원칙 · 색채 · 타이포그래피 · 레이아웃 · 모션 · anti-slop
-  domains/                9개 도메인: ui-web · ui-mobile · 포스터/배너 · 아이콘 · 로고/브랜드 ·
-                          슬라이드 · 데이터 비즈 · 영상/모션 · 일러스트(각 크리틱 체크리스트 포함)
+  domains/                11개 도메인(9개 핵심 + 2개 실험적*): ui-web · ui-mobile · 포스터/배너 · 아이콘 · 로고/브랜드 ·
+                          슬라이드 · 데이터 비즈 · 영상/모션 · 일러스트 · 소셜 캐러셀* · 롱 인포그래픽*(각 크리틱 체크리스트 포함)
   styles/                 18개 스타일 레시피(스위스, 바우하우스, 네오 브루탈리즘, 글래스모피즘,
                           다크 테크, Y2K, 자판디, 멤피스…) — 각각 한 파일
   case-studies/           전/후 비교와 그 추론
@@ -61,7 +61,16 @@ scripts/                  validate_knowledge.mjs(CI 게이트) · ab_harness.mjs
 
 ## 설치
 
-SKILL.md 규약을 지원하는 모든 에이전트에서 작동합니다(ZCode, Claude Code 등):
+SKILL.md 규약을 지원하는 모든 에이전트에서 작동합니다(ZCode, Claude Code 등).
+
+**한 줄 설치, 20+ 에이전트.** [skills CLI](https://skills.sh)가 설치된 에이전트를 감지해 선택한 곳에 설치합니다:
+
+```bash
+npx skills add iifzx/design-garden      # 에이전트 선택
+npx skills add iifzx/design-garden -g   # 사용자 수준(모든 프로젝트)
+```
+
+또는 직접 clone:
 
 ```bash
 # 사용자 수준(모든 프로젝트)

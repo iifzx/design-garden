@@ -23,7 +23,7 @@
 
 > One line: **A design skill that writes down what worked.**
 >
-> Expanded: A universal, self-improving design skill for AI coding agents — 9 domains, 18 style recipes. It deals 2–3 structurally different directions before drawing, runs a critique gate before shipping, and records a learning entry after every task.
+> Expanded: A universal, self-improving design skill for AI coding agents — 11 domains, 18 style recipes. It deals 2–3 structurally different directions before drawing, runs a critique gate before shipping, and records a learning entry after every task.
 >
 > Not: a prompt pack, an asset library, a one-click image generator.
 

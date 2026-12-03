@@ -31,7 +31,7 @@ That's not a model problem. It's a process problem.
 ```text
 2/
 I built design-garden: a skill file plus a modular knowledge base for AI coding agents.
-9 design domains, 18 style recipes, MIT, zero dependencies.
+11 design domains, 18 style recipes, MIT, zero dependencies.
 
 It doesn't make the model more creative. It gives it a workflow it has to follow.
 ```
@@ -83,7 +83,7 @@ Plant something. 🌱
 ```text
 Most AI design skills are frozen prompt packs: one person's taste, same on day 30 as day 1.
 
-design-garden gives the agent a process instead — 3 directions, a critique gate, one learning note per task. 9 domains, 18 styles, MIT.
+design-garden gives the agent a process instead — 3 directions, a critique gate, one learning note per task. 11 domains, 18 styles, MIT.
 
 github.com/iifzx/design-garden
 ```
@@ -145,7 +145,7 @@ After every task: one learning entry — situation, move, pitfall — read befor
 
 The part I would point a design lead at is the eval gate. Community knowledge lands as experimental and becomes proven only after a blind A/B win against a baseline. Contributions are verified, not collected.
 
-9 domains. 18 style recipes. MIT. Zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
+11 domains. 18 style recipes. MIT. Zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
 
 Repo in the comments.
 
@@ -160,7 +160,7 @@ Which step does your team keep redoing by hand because the AI skips it?
 3. No critique: nothing gets rejected, so nothing gets fixed.
 4. No memory: yesterday's lesson dies with the context window.
 5. Three mechanics: deal directions → gate issues → write learnings.
-6. 9 domains, 18 styles, MIT. github.com/iifzx/design-garden
+6. 11 domains, 18 styles, MIT. github.com/iifzx/design-garden
 ```
 
 ### 中文对照
@@ -198,7 +198,7 @@ github.com/iifzx/design-garden
 ### 主贴（r/ClaudeAI）
 
 ```text
-Title: I built a design skill for coding agents that writes down what worked after every task (9 domains, 18 styles, MIT)
+Title: I built a design skill for coding agents that writes down what worked after every task (11 domains, 18 styles, MIT)
 
 Body:
 
@@ -236,7 +236,7 @@ Body: Most agent skills are static prompt packs. I wanted one that accumulates. 
 ### 变体（r/opensource，换重心）
 
 ```text
-Title: Open-sourced a design skill for AI agents — MIT, zero deps, 9 domains, 18 style recipes
+Title: Open-sourced a design skill for AI agents — MIT, zero deps, 11 domains, 18 style recipes
 
 Body: Markdown and two stdlib Node scripts. No build step. The interesting part is the growth model: contributions are eval-gated, so the knowledge base is verified rather than accumulated. Also a load budget (max 7 files per task) so it doesn't get slower as it grows. Feedback on repo structure welcome.
 ```
@@ -339,7 +339,7 @@ A design skill that writes down what worked
 ### Description
 
 ```text
-An open-source design skill for AI coding agents. It deals 2–3 structurally different directions before drawing, fixes only the 3 most damaging issues before shipping, and writes one learning note after every task. 9 domains, 18 style recipes, MIT, zero dependencies.
+An open-source design skill for AI coding agents. It deals 2–3 structurally different directions before drawing, fixes only the 3 most damaging issues before shipping, and writes one learning note after every task. 11 domains, 18 style recipes, MIT, zero dependencies.
 ```
 
 ### Maker's first comment
@@ -479,7 +479,7 @@ updated: 2026-11-16
 ```text
 Shipped design-garden: a design skill for AI coding agents that writes down what worked after each task.
 
-9 domains, 18 styles, a critique gate that fixes only the 3 most damaging issues per round. MIT, zero deps.
+11 domains, 18 styles, a critique gate that fixes only the 3 most damaging issues per round. MIT, zero deps.
 
 github.com/iifzx/design-garden
 ```
@@ -511,7 +511,7 @@ github.com/iifzx/design-garden
 ```text
 design-garden: a design skill for AI coding agents that writes down what worked.
 
-9 domains, 18 style recipes. Before drawing it deals 2–3 structurally different directions; before shipping it fixes the 3 most damaging issues; after every task it appends a learning note.
+11 domains, 18 style recipes. Before drawing it deals 2–3 structurally different directions; before shipping it fixes the 3 most damaging issues; after every task it appends a learning note.
 
 Community knowledge is eval-gated — experimental until it wins a blind A/B.
 
@@ -600,7 +600,7 @@ Beginner site: iifzx.github.io/design-garden/start
 Description（≤350 字符）：
 
 ```text
-The design skill that grows — universal, self-improving design for AI agents: 9 domains, 18 style recipes, a critique gate, and learnings that accumulate. MIT, zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
+The design skill that grows — universal, self-improving design for AI agents: 11 domains, 18 style recipes, a critique gate, and learnings that accumulate. MIT, zero dependencies. Works with Claude Code, ZCode and DeepSeek Harness.
 ```
 
 Topics：
@@ -616,7 +616,7 @@ Discussions 发一条 Announcement，把 X thread 的 7 条并成一段，置顶
 ```text
 Subject: A design skill that writes down what worked
 
-Hi — one thing that might fit your AI/design coverage: design-garden, an open-source skill for coding agents that treats design as a process rather than a prompt. It deals three directions before drawing, runs a critique gate that fixes only the three most damaging issues, and records a learning note after every task. Community knowledge is eval-gated (experimental → proven via blind A/B). 9 domains, 18 styles, MIT, zero deps.
+Hi — one thing that might fit your AI/design coverage: design-garden, an open-source skill for coding agents that treats design as a process rather than a prompt. It deals three directions before drawing, runs a critique gate that fixes only the three most damaging issues, and records a learning note after every task. Community knowledge is eval-gated (experimental → proven via blind A/B). 11 domains, 18 styles, MIT, zero deps.
 
 Repo: github.com/iifzx/design-garden
 Happy to send screenshots or answer questions.

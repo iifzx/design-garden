@@ -47,8 +47,8 @@ Tout ce qui suit a été produit par le skill exécutant ses propres briefs d'é
 SKILL.md                  routeur + flux de 8 étapes (≤500 lignes — le cœur stable)
 knowledge/
   core/                   modules universels : principes · couleur · typographie · layout · motion · anti-slop
-  domains/                9 domaines : ui-web · ui-mobile · affiche/bannière · icônes · logo/marque ·
-                          slides · data-viz · vidéo/motion · illustration (avec checklist de critique)
+  domains/                11 domaines (9 cœur + 2 expérimentaux*) : ui-web · ui-mobile · affiche/bannière · icônes · logo/marque ·
+                          slides · data-viz · vidéo/motion · illustration · carrousel social* · infographie longue* (avec checklist de critique)
   styles/                 18 recettes de style (suisse, bauhaus, néo-brutalisme, glassmorphisme,
                           dark-tech, y2k, japandi, memphis…) — un petit fichier chacune
   case-studies/           avant/après avec raisonnement
@@ -61,7 +61,16 @@ Le routeur lit `knowledge/INDEX.md` et ne charge jamais plus de ~7 fichiers par 
 
 ## Installation
 
-Fonctionne avec tout agent qui suit la convention SKILL.md (ZCode, Claude Code et CLIs compatibles) :
+Fonctionne avec tout agent qui suit la convention SKILL.md (ZCode, Claude Code et CLIs compatibles).
+
+**Une commande, 20+ agents.** Le [skills CLI](https://skills.sh) détecte vos agents installés et installe dans celui que vous choisissez :
+
+```bash
+npx skills add iifzx/design-garden      # choisir votre agent
+npx skills add iifzx/design-garden -g   # niveau utilisateur (tous les projets)
+```
+
+Ou clonez manuellement :
 
 ```bash
 # niveau utilisateur (tous les projets)

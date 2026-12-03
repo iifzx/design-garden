@@ -59,11 +59,11 @@ Most agent "design skills" are frozen prompt packs: strong on day one, stale on 
 
 | | **design-garden** | Frozen prompt packs | Single-domain skills |
 |---|---|---|---|
-| Coverage | All 9 design domains + 18 styles | Varies | One domain, deep |
+| Coverage | All 11 design domains (9 core + 2 experimental) + 18 styles | Varies | One domain, deep |
 | Growth | Learns from every task + community PRs | Never changes | Manual forks |
 | Quality control | Eval-gated promotion + CI injection scan | None | Rarely |
 | Beginner paths | Designed-in (vote, report, translate) | None | None |
-| Bloat control | ≤6 files loaded per task, line budgets | Grows forever | N/A |
+| Bloat control | ≤7 files loaded per task, line budgets | Grows forever | N/A |
 
 ### The four growth loops
 
@@ -85,17 +85,18 @@ flowchart TB
 SKILL.md                  router + 8-step workflow (≤500 lines — the stable core)
 knowledge/
   core/                   universal modules: principles · color · typography · layout · motion · anti-slop
-  domains/                9 domains: ui-web · ui-mobile · poster-banner · icon · logo-brand · slides · data-viz · video-motion · illustration-art
+  domains/                11 domains (9 core + 2 experimental*): ui-web · ui-mobile · poster-banner · icon · logo-brand · slides · data-viz · video-motion · illustration-art · social-carousel* · infographic-long*
   styles/                 18 style recipes (swiss, bauhaus, neo-brutalism, glassmorphism, dark-tech, y2k, japandi, memphis…) — one small file each
   case-studies/           before/after with reasoning
 learnings/                the skill's field notes — starts seeded, grows with every task
 evals/                    benchmark briefs with deliberate traps + rubric + blind A/B harness
-scripts/                  validate_knowledge.mjs (CI gate) · ab_harness.mjs (blind eval pages)
+scripts/                  validate_knowledge.mjs (CI gate) · eval_harness.mjs (plan/collect/tally)
+                          trigger_test.mjs (router suite) · ab_harness.mjs (blind eval pages)
                           shoot.mjs · lint.mjs · ledger.mjs · directions.mjs (delivery tools)
                           gallery.mjs (18-style gallery builder, repo maintenance)
 ```
 
-Every knowledge file carries frontmatter (`id / kind / applies / status / source / updated`). `experimental` knowledge loads only on explicit match; `proven` loads by default. The router reads `knowledge/INDEX.md` and never loads more than ~6 files per task — **growing without bloating**.
+Every knowledge file carries frontmatter (`id / kind / applies / status / source / updated`). `experimental` knowledge loads only on explicit match; `proven` loads by default. The router reads `knowledge/INDEX.md` and never loads more than ~7 files per task — **growing without bloating**.
 
 Four delivery tools ship in `scripts/`: `shoot.mjs` renders at exact sizes and builds a contact sheet, `lint.mjs` runs the mechanical half of the GATE (contrast, floors, `transition: all`, motion escapes, the Never list), `ledger.mjs` remembers the look of your last deliveries so the next one does not repeat it, and `directions.mjs` renders 2–3 real 1440×900 first screens and composes the DEAL sheet. None of them blocks: Playwright is used when installed, a local Chrome/Edge over the DevTools Protocol otherwise, and when neither exists the script exits 2 and says what it could not verify. `gallery.mjs` is repo maintenance — it re-renders the 18 style specimens and writes `examples/styles/index.html` + `overview.png`.
 

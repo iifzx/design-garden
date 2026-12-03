@@ -71,7 +71,7 @@ The model can draw. What it doesn't have is a process:
 
 design-garden is a skill that puts those three steps in. 2–3 structurally different directions first; fix the 3 most damaging issues before delivery; one note after every task, read before the next one.
 
-9 domains, 18 styles, MIT, zero dependencies.
+11 domains, 18 styles, MIT, zero dependencies.
 github.com/iifzx/design-garden
 ```
 
@@ -132,7 +132,7 @@ github.com/iifzx/design-garden
 ### English（配图说明 / 同步用）
 
 ```text
-AI design looks fake because the process has no revision step. design-garden adds three: structurally different directions before drawing, a critique gate that fixes only the 3 most damaging issues, and one learning note after every task. 9 domains, 18 styles, MIT, zero deps.
+AI design looks fake because the process has no revision step. design-garden adds three: structurally different directions before drawing, a critique gate that fixes only the 3 most damaging issues, and one learning note after every task. 11 domains, 18 styles, MIT, zero deps.
 ```
 
 ### 不要做
@@ -381,7 +381,7 @@ AI 做的设计，你一眼就能认出来，对吧？
 ### English（字幕版 / 同步到 Shorts、Reels）
 
 ```text
-Can you spot AI design from across the room? Purple gradient, three rounded cards, centered headline. Not a drawing problem — a process problem: no directions, no critique, no memory. design-garden adds all three. 9 domains, 18 styles, MIT. Link in bio.
+Can you spot AI design from across the room? Purple gradient, three rounded cards, centered headline. Not a drawing problem — a process problem: no directions, no critique, no memory. design-garden adds all three. 11 domains, 18 styles, MIT. Link in bio.
 ```
 
 ### 不要做
@@ -454,7 +454,7 @@ MIT 开源，零依赖。有问题评论区问，我会回。
 
 ```text
 Title: Why AI design looks fake — and the skill that fixes the process
-Description: A walkthrough of design-garden: three directions before drawing, a critique gate before shipping, and a learning note after every task. 9 domains, 18 styles, MIT.
+Description: A walkthrough of design-garden: three directions before drawing, a critique gate before shipping, and a learning note after every task. 11 domains, 18 styles, MIT.
 ```
 
 ### 不要做
@@ -504,7 +504,7 @@ Three things worth a look:
 
 3. Load budget: max 7 knowledge files per task, line caps per file. It can grow without getting fat.
 
-9 domains · 18 styles · MIT · zero deps
+11 domains · 18 styles · MIT · zero deps
 github.com/iifzx/design-garden
 ```
 

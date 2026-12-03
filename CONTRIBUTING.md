@@ -51,7 +51,7 @@ Every knowledge file starts with:
 ---
 id: <filename-without-.md>     # must equal the filename stem
 kind: style                    # core | domain | style | case
-applies: [ui-web, poster-banner]  # subset of the 9 domains, or [any]
+applies: [ui-web, poster-banner]  # subset of the 11 domains, or [any]
 status: experimental           # new contributions always start here
 source: "distilled: <where this knowledge comes from>"
 updated: 2026-11-16

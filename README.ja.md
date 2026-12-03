@@ -47,8 +47,8 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | **
 SKILL.md                  ルーター + 8 ステップのワークフロー（≤500 行 — 安定した核）
 knowledge/
   core/                   汎用モジュール：原則 · 色 · タイポグラフィ · レイアウト · モーション · anti-slop
-  domains/                9 ドメイン：ui-web · ui-mobile · ポスター/バナー · アイコン · ロゴ/ブランド ·
-                          スライド · データビズ · 動画/モーション · イラスト（各クリティークチェックリスト付き）
+  domains/                11 ドメイン（9 コア + 2 実験的*）：ui-web · ui-mobile · ポスター/バナー · アイコン · ロゴ/ブランド ·
+                          スライド · データビズ · 動画/モーション · イラスト · ソーシャルカルーセル* · ロングインフォグラフィック*（各クリティークチェックリスト付き）
   styles/                 18 スタイルレシピ（スイス、バウハウス、ネオ・ブルータリズム、グラスモーフィズム、
                           ダークテック、Y2K、ジャパンディ、メンフィス…）— 各 1 ファイル
   case-studies/           ビフォー/アフターとその推理
@@ -61,7 +61,16 @@ scripts/                  validate_knowledge.mjs（CI ゲート）· ab_harness.
 
 ## インストール
 
-SKILL.md 規約をサポートするあらゆるエージェントで動作します（ZCode、Claude Code など）：
+SKILL.md 規約をサポートするあらゆるエージェントで動作します（ZCode、Claude Code など）。
+
+**1 コマンドで 20+ のエージェントに対応。** [skills CLI](https://skills.sh) がインストール済みのエージェントを検出し、選んだものに入れます：
+
+```bash
+npx skills add iifzx/design-garden      # エージェントを選択
+npx skills add iifzx/design-garden -g   # ユーザーレベル（全プロジェクト）
+```
+
+または手動で clone：
 
 ```bash
 # ユーザーレベル（全プロジェクト）

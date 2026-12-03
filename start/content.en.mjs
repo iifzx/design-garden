@@ -404,7 +404,7 @@ export const content = {
       {
         path: "knowledge/",
         href: "https://github.com/iifzx/design-garden/tree/main/knowledge",
-        what: "The design manual: core principles, 9 domains, 18 styles, 3 case studies.",
+        what: "The design manual: core principles, 11 domains, 18 styles, 3 case studies.",
         action: "Find a specific technique; every file opens with when to load it.",
         count: "{knowledge} knowledge files",
       },

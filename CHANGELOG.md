@@ -2,7 +2,28 @@
 
 Each entry records what design-garden *learned* in that version, not just what changed. Growth is the product.
 
-## Unreleased — the rules became tools (2026-11-17)
+## v0.3.0 — the rules became tools, and the works proved them (2026-12-04)
+
+**Learned — about coverage you can prove**
+- Six works in two days closed gaps the INDEX could not show: a 7-slide member-report deck (slides), the night-run carousel (social-carousel), the rider report (data-viz), the Peso onboarding prototype (ui-mobile), the Percolate brand board (logo-brand), and the 睡债 long-scroll (infographic-long). Nine of the eleven domains now carry a shipped work; video-motion and illustration-art stay knowledge-only until a real brief asks for them — saying so beats faking coverage.
+- A domain's knowledge is unproven until it survives a real brief. Each of the six ran DEAL evidence, `lint.mjs`, a rendered GATE and a learning note; the gate's actual catches are listed in `examples/README.md` instead of implied.
+- The Perlume store exhibit earns a different test from an eval output: its content area is the real 2979×2016 device capture. Resizing to 1900×1286 is allowed; redrawing the bezel would be forging evidence. Every 132px CJK headline is composited in code — one wrong stroke ruins a 2048×2732 page, so no text went through a generative model.
+
+**Learned — about knowing when to stop**
+- The Dunhuang game was rejected twice ("太丑了，我要的是动漫古风") and unlisted from the portfolio at the owner's request; it stays playable at `examples/feitian-game/`. Procedural canvas anime faces have a craft ceiling: when the reference is real donghua art, settle the art source (generated / stock / reference) before building — "the code can draw it" is not "it looks good".
+- Two "ugly" verdicts on one work are a stop signal, not a polishing brief. Withdrawal is a delivery decision; grinding is not a strategy.
+
+**Learned — about state you can photograph**
+- Mobile: a tap-through prototype needs a hash router (`#s1…#s5`, `#s4f` pre-opens the failure card) plus a `capture.html` that stacks six iframes pinned by hash, because `shoot.mjs` cannot click; one full-page shot then slices into per-state images. Fixed-height action buttons clip two-line labels — min-height + padding on anything that can wrap, and a welcome screen's empty flex region reads as a bug.
+
+**Learned — about marks and long scrolls**
+- Logo: a geometric P whose bowl closed the stem read as "D" at heavy weights. Shrink the bowl ring (r15/stroke 12 on a 100 grid) so the descender shows — a P is read by the descender, not the bowl — and back-port the fix into the DEAL evidence file so the kept direction teaches the shape that shipped.
+- Longform: content-height sections orphaned every signature at a 1334px window edge. Meter each section to exactly one window (min-height + seam margin = 1334) with the signature at top +88px, and walk the seams from `--screens` slices of the real render, never the DOM. Chart geometry eyeballed at draft time lied (an 8h baseline at 12.5% of a 10h track); recompute from the stated 口径.
+
+**Learned — about decks, carousels, charts**
+- Slides: a shared `tokens.css` one directory above the slide files 404s silently on the render server — folio, accent dot and paper ground vanish. Keep tokens beside the slides; reserve fixed SVG text slots (unit top-left, legend right of the headline, annotations `text-anchor:end` at the plot edge); re-read the deck's dates and totals in order, because per-slide gates miss cross-slide drift (a September slide praised an August batch).
+- Carousel: the CTA plate must sit above the 200px footer zone or the folio prints on top of it; CJK copy uses 「」, not ASCII quotes; judge the cover at 200px, where a rotated band steals hierarchy from the title stack.
+- Report: deal the lead figure by relationship — one annotated line vs weekly small multiples is a structural deal, not a style preference; right-edge annotations grow leftward; one claim per axis caption ("zero omitted, scale starts at 0" contradicts itself).
 
 **Learned — about proving the garden actually grows** (ideas distilled from darwin-skill, see [docs/darwin-benchmark.md](docs/darwin-benchmark.md))
 - Verdicts are tallies, not averages: a candidate wins a task by taking strictly more rubric dimensions than it loses with no dimension dropping >0.5 — and a tie fails unless the candidate file is shorter (equal output for fewer loaded tokens). Average scores swing ±8 across judges; win counts do not.
@@ -40,7 +61,10 @@ Each entry records what design-garden *learned* in that version, not just what c
 - Both land as `experimental` per the state machine: they load only when the task explicitly matches, and promotion to proven waits for eval scores, not enthusiasm.
 - `core/facts.md` (core): verify before you design — every real product, version, price, date, or quote a design will state gets verified and logged to `product-facts.md` (one line per fact: fact + source + date checked); anything unverified becomes a visible `[PLACEHOLDER: …]` at real size in the real hierarchy. Plausible-looking invented values get shipped; placeholders cannot be.
 - The GATE tools grew with the domains: `shoot.mjs` gained 1080×1440 and 750×1334 presets, `lint.mjs` gained the 28/24 and 24/18 body/label floors — `--domain social-carousel` now flags a 20px body that ui-web would pass.
-- Housekeeping: package.json, both mirror VERSION files, and the plugin manifests aligned at 0.2.1 with the latest tag (three spots had drifted); the router description now states its boundary — not for production web apps or backend systems.
+**Learned — housekeeping at release time**
+- v0.3.0 aligns `package.json`, both mirror `VERSION` files, the zcode manifest and the marketplace entry at 0.3.0; the nested mirror was resynced after four learnings files had drifted behind the last `[skip ci]` sync.
+- README truth pass: the load cap says **≤7** (v0.1.4 fixed it; the docs still said 6), the domain inventory now lists all 11 (9 core + 2 experimental) and the scripts block names `eval_harness.mjs` + `trigger_test.mjs`; eight translated READMEs gained the one-command `npx skills add`.
+- Previous alignment, kept for the record: package.json, both mirror VERSION files, and the plugin manifests aligned at 0.2.1 with the latest tag (three spots had drifted); the router description now states its boundary — not for production web apps or backend systems.
 
 ## v0.2.1 — DeepSeek Harness support (2026-11-17)
 

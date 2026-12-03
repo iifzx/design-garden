@@ -47,8 +47,8 @@ English | [简体中文](README.zh-CN.md) | **繁體中文** | [日本語](READM
 SKILL.md                  路由器 + 8 步工作流（≤500 行——穩定的核心）
 knowledge/
   core/                   通用模組：原則 · 色彩 · 字型排印 · 版式 · 動效 · anti-slop 黑名單
-  domains/                9 大領域：ui-web · ui-mobile · 海報橫幅 · 圖示 · logo 品牌 ·
-                          簡報 · 資料視覺化 · 影片動態 · 插畫藝術（各帶評審清單）
+  domains/                11 個領域（9 個核心 + 2 個實驗性*）：ui-web · ui-mobile · 海報橫幅 · 圖示 · logo 品牌 ·
+                          簡報 · 資料視覺化 · 影片動態 · 插畫藝術 · 社群輪播* · 長圖資訊流*（各帶評審清單）
   styles/                 18 個風格配方（瑞士、包浩斯、新粗野、玻璃擬態、暗黑科技、
                           Y2K、日式侘寂、孟菲斯……）——每個都是一個小檔案
   case-studies/           改造前後對比 + 推理過程
@@ -61,7 +61,16 @@ scripts/                  validate_knowledge.mjs（CI 門禁）· ab_harness.mjs
 
 ## 安裝
 
-適用於任何支援 SKILL.md 約定的 agent（ZCode、Claude Code 及相容 CLI）：
+適用於任何支援 SKILL.md 約定的 agent（ZCode、Claude Code 及相容 CLI）。
+
+**一行指令，20+ 個 agent。** [skills CLI](https://skills.sh) 會偵測你已安裝的 agent，讓你挑一個裝進去：
+
+```bash
+npx skills add iifzx/design-garden      # 互動式選擇 agent
+npx skills add iifzx/design-garden -g   # 使用者層級，所有專案生效
+```
+
+或手動 clone：
 
 ```bash
 # 使用者層級（所有專案生效）

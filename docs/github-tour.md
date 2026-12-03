@@ -61,7 +61,7 @@ Clicking a file opens the code view. Markdown files (`.md`) render as readable p
 | Path | What it is | What you do there |
 |---|---|---|
 | `SKILL.md` | The skill router: the AI reads it first, then loads knowledge for the task | Read it to understand how the skill chooses knowledge |
-| `knowledge/` | The design manual: core principles, 9 domains, 18 styles, 3 cases | Find concrete guidance; each file says when to load it |
+| `knowledge/` | The design manual: core principles, 11 domains, 18 styles, 3 cases | Find concrete guidance; each file says when to load it |
 | `learnings/` | Field notes: what worked and what failed after real tasks | Read real-world lessons; you can contribute one |
 | `evals/` | Self-test tasks and rubrics | See why a rule is considered good |
 | `examples/` | Real outputs: posters, pages, icons, social images, with model credit | Find inspiration or see what the workflow can produce |

@@ -78,19 +78,20 @@
 SKILL.md                  路由器 + 8 步工作流（≤500 行——稳定的核心）
 knowledge/
   core/                   通用模块：原则 · 色彩 · 字体排印 · 版式 · 动效 · anti-slop 黑名单
-  domains/                9 大领域：ui-web · ui-mobile · 海报横幅 · 图标 · logo 品牌 ·
-                          幻灯片 · 数据图表 · 视频动效 · 插画艺术（各带评审清单）
+  domains/                11 个领域（9 个核心 + 2 个实验性*）：ui-web · ui-mobile · 海报横幅 · 图标 · logo 品牌 ·
+                          幻灯片 · 数据图表 · 视频动效 · 插画艺术 · 社交轮播* · 长图信息流*（各带评审清单）
   styles/                 18 个风格配方（瑞士、包豪斯、新粗野、玻璃拟态、暗黑科技、
                           Y2K、日式侘寂、孟菲斯……）——每个都是一个小文件
   case-studies/          改造前后对比 + 推理过程
 learnings/                skill 的田野笔记——有种子起步，随每个任务生长
 evals/                    带陷阱的基准任务 + 评分标准 + 盲评 A/B 工具
-scripts/                  validate_knowledge.mjs（CI 门禁）· ab_harness.mjs（盲评页）
+scripts/                  validate_knowledge.mjs（CI 门禁）· eval_harness.mjs（plan/collect/tally）
+                          trigger_test.mjs（路由器测试）· ab_harness.mjs（盲评页）
                           shoot.mjs · lint.mjs · ledger.mjs · directions.mjs（交付工具）
                           gallery.mjs（18 风格样张构建器，仓库维护用）
 ```
 
-每个知识文件都带 frontmatter（`id / kind / applies / status / source / updated`）。`experimental` 知识仅在显式匹配时加载；`proven` 默认加载。路由器读 `knowledge/INDEX.md`，每个任务**最多加载约 6 个文件**——**成长而不膨胀**。
+每个知识文件都带 frontmatter（`id / kind / applies / status / source / updated`）。`experimental` 知识仅在显式匹配时加载；`proven` 默认加载。路由器读 `knowledge/INDEX.md`，每个任务**最多加载约 7 个文件**——**成长而不膨胀**。
 
 工作流本身蒸馏自 agent 设计实践中最强的过程模式：**三方向发牌**（执行前先出 2–3 个结构性差异的艺术方向，每个方向先给 1 张真实 1440×900 首屏）、**形式五问**、每轮只修最伤 3 个问题的**评审门**，以及三源独立收敛合并出的权威 **anti-slop 清单**。详见 [SOURCES.md](SOURCES.md)。
 

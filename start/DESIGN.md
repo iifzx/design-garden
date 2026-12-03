@@ -117,7 +117,7 @@ pass the eye test and fail 4.5:1. Small accent text uses `--brass-ink`.
 │  H1 先看懂，                    ┌ seed packet ┐                   │
 │  再种下你的                    │ DESIGN       │                   │
 │  第一朵花。                    │ GARDEN       │                   │
-│  intro + 下载 / 先逛            │ 9 domains    │                   │
+│  intro + 下载 / 先逛            │ 11 domains    │                   │
 │                                └──────────────┘                   │
 │  ┌ 01 我想用 ┐ ┌ 02 我想逛 ┐ ┌ 03 我想帮 ┐                        │
 ├ 01 ─ 装上 ────────────────────────────────────────────────────────┤

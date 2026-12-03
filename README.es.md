@@ -47,8 +47,8 @@ Todo lo de abajo fue producido por el skill ejecutando sus propias tareas de eva
 SKILL.md                  router + flujo de 8 pasos (≤500 líneas — el núcleo estable)
 knowledge/
   core/                   módulos universales: principios · color · tipografía · layout · motion · anti-slop
-  domains/                9 dominios: ui-web · ui-mobile · póster/banner · iconos · logo/marca ·
-                          slides · data-viz · vídeo/motion · ilustración (con checklist de crítica)
+  domains/                11 dominios (9 núcleo + 2 experimentales*): ui-web · ui-mobile · póster/banner · iconos · logo/marca ·
+                          slides · data-viz · vídeo/motion · ilustración · carrusel social* · infografía larga* (con checklist de crítica)
   styles/                 18 recetas de estilo (suizo, bauhaus, neo-brutalismo, glassmorfismo,
                           dark-tech, y2k, japandi, memphis…) — un archivo pequeño cada una
   case-studies/           antes/después con razonamiento
@@ -61,7 +61,16 @@ El router lee `knowledge/INDEX.md` y nunca carga más de ~7 archivos por tarea �
 
 ## Instalación
 
-Funciona con cualquier agente que soporte la convención SKILL.md (ZCode, Claude Code y CLIs compatibles):
+Funciona con cualquier agente que soporte la convención SKILL.md (ZCode, Claude Code y CLIs compatibles).
+
+**Un comando, 20+ agentes.** La [skills CLI](https://skills.sh) detecta tus agentes instalados e instala en el que elijas:
+
+```bash
+npx skills add iifzx/design-garden      # elige tu agente
+npx skills add iifzx/design-garden -g   # nivel de usuario (todos los proyectos)
+```
+
+O clona manualmente:
 
 ```bash
 # a nivel de usuario (todos los proyectos)
