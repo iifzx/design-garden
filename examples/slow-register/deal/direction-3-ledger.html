@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slow Register — III · Student Session</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E2E2D8; --ink:#1A211F; --tide:#0E5A57; --ochre:#B9892F;
+    --paper-dim:rgba(226,226,216,.58); --rule:rgba(226,226,216,.2);
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{background:var(--ink);color:var(--paper);font:400 18px/1.45 "Bricolage Grotesque",system-ui,sans-serif}
+  .page{position:relative;width:1080px;height:1350px;padding:76px}
+
+  .mast{display:flex;justify-content:space-between;align-items:flex-start;
+    font:500 14px/1.6 "DM Mono",monospace;letter-spacing:.01em;color:var(--paper-dim)}
+  .mast b{display:block;color:var(--paper);font-weight:500}
+  .mast .right{text-align:right}
+
+  #ledger{position:absolute;left:76px;top:188px;width:928px;height:700px}
+
+  .readout{position:absolute;left:76px;top:922px;right:76px;display:flex;justify-content:space-between;
+    align-items:baseline;font:400 13.5px/1.5 "DM Mono",monospace;color:var(--paper-dim)}
+  .readout b{color:var(--paper);font-weight:500}
+
+  h1{position:absolute;left:74px;top:982px;font:600 92px/1.04 "Bricolage Grotesque",sans-serif;
+    letter-spacing:-.035em}
+  h1 em{font-style:normal;color:var(--ochre)}
+  .sub{position:absolute;left:78px;top:1094px;max-width:720px;
+    font:400 24px/1.35 "Bricolage Grotesque",sans-serif;letter-spacing:-.008em;color:var(--paper)}
+
+  .foot{position:absolute;left:76px;right:76px;top:1200px;height:1px;background:var(--rule)}
+  .footline{position:absolute;left:76px;right:76px;top:1222px;display:flex;justify-content:space-between;
+    align-items:baseline;font:400 15px/1.4 "DM Mono",monospace;color:var(--paper-dim)}
+  .footline .folio{color:var(--paper);font-weight:500;letter-spacing:.05em}
+  .footline .folio i{color:var(--ochre);font-style:normal}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast">
+    <div><b>Continuity 2026</b>Department of Mathematics</div>
+    <div class="right">Third morning<br>14 March</div>
+  </div>
+
+  <div id="ledger"></div>
+
+  <div class="readout">
+    <span>Three banks, twenty-four hours each. <b>Seed <span data-seed>07</span></b></span>
+    <span>one hour per column</span>
+  </div>
+
+  <h1>Student <em>Session</em></h1>
+  <p class="sub">Fourteen students, four unfinished problems, one morning to make them count.</p>
+
+  <div class="foot"></div>
+  <div class="footline">
+    <span>10:00 — 13:00, Atrium Hall</span>
+    <span class="folio">III <i>/</i> III</span>
+  </div>
+</div>
+
+<script src="../system.js"></script>
+<script>
+  const seed = (new URLSearchParams(location.hash.slice(1))).get("seed") || "07";
+  document.querySelectorAll("[data-seed]").forEach((n) => (n.textContent = seed));
+  const draw = () => window.SlowRegister.ledger(document.querySelector("#ledger"), {
+    width: 928, height: 700,
+    seed: "student-" + seed,
+    days: 3, perDay: 24, accent: "#B9892F", ink: "#E2E2D8", dim: 0.42, datum: 0.56,
+    pad: { l: 58, r: 10, t: 10, b: 44 },
+    label: "Three day banks of hourly water levels"
+  });
+  document.fonts.ready.then(draw);
+</script>
+</body>
+</html>

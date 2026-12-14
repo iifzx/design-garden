@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slow Register — II · Workshops</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E2E2D8; --ink:#1A211F; --tide:#0E5A57; --ochre:#B9892F;
+    --ink-dim:rgba(26,33,31,.6); --rule:rgba(26,33,31,.22);
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{background:var(--paper);color:var(--ink);font:400 18px/1.45 "Bricolage Grotesque",system-ui,sans-serif}
+  .page{position:relative;width:1080px;height:1350px;padding:76px}
+
+  .mast{display:flex;justify-content:space-between;align-items:flex-start;
+    font:500 15px/1.5 "DM Mono",monospace;letter-spacing:.01em}
+  .mast b{display:block;font-weight:500}
+  .mast span{display:block;color:var(--ink-dim);font-size:13.5px}
+  .mast .right{text-align:right;color:var(--ink-dim);font-size:13.5px}
+
+  .rule{position:absolute;left:76px;right:76px;top:132px;height:1px;background:var(--rule)}
+
+  h1{position:absolute;left:74px;top:196px;font:600 96px/1.02 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em}
+  .sub{position:absolute;left:78px;top:300px;max-width:820px;
+    font:400 27px/1.32 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
+  .sub em{font-style:normal;color:var(--tide)}
+
+  .rooms{position:absolute;left:76px;top:390px;width:928px;
+    display:grid;grid-template-columns:repeat(3,292px);grid-template-rows:repeat(2,336px);
+    column-gap:26px;row-gap:24px}
+  .room{position:relative}
+  .room .tag{display:flex;justify-content:space-between;align-items:baseline;
+    font:400 12.5px/1.2 "DM Mono",monospace;letter-spacing:.02em;color:var(--ink-dim);padding-bottom:9px}
+  .room .tag b{font-weight:500;color:var(--ink)}
+  .room .tag .no{color:var(--ochre);font-weight:500}
+
+  .caption{position:absolute;left:76px;top:1116px;font:400 13.5px/1.5 "DM Mono",monospace;color:var(--ink-dim)}
+  .caption b{color:var(--ink);font-weight:500}
+  .caption i{font-style:normal;color:var(--tide)}
+
+  .foot{position:absolute;left:76px;right:76px;top:1196px;height:1px;background:var(--rule)}
+  .footline{position:absolute;left:76px;right:76px;top:1218px;display:flex;justify-content:space-between;
+    align-items:baseline;font:400 15px/1.4 "DM Mono",monospace;color:var(--ink-dim)}
+  .footline .folio{color:var(--ink);font-weight:500;letter-spacing:.04em}
+  .footline .folio i{color:var(--ochre);font-style:normal}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast">
+    <div><b>Continuity 2026</b><span>Department of Mathematics</span></div>
+    <div class="right">Annual symposium<br>12–14 March 2026</div>
+  </div>
+  <div class="rule"></div>
+
+  <h1>Workshops</h1>
+  <p class="sub">Six rooms, one afternoon. Each room keeps <em>its own register</em> of the same water.</p>
+
+  <div class="rooms" id="rooms"></div>
+
+  <p class="caption">Six rooms, six datums, one water. <b>Seed <span data-seed>07</span></b>. <i>13:30 — 17:00, Atrium Hall</i></p>
+
+  <div class="foot"></div>
+  <div class="footline">
+    <span>Continuity 2026, Department of Mathematics</span>
+    <span class="folio">II <i>/</i> III</span>
+  </div>
+</div>
+
+<script src="system.js"></script>
+<script>
+  const seed = (new URLSearchParams(location.hash.slice(1))).get("seed") || "07";
+  document.querySelectorAll("[data-seed]").forEach((n) => (n.textContent = seed));
+  const rooms = [
+    ["01", "Harmonic drawing", 0.12, 6, 0.12, 0.3, 0.02, 0.62],
+    ["02", "Tide tables", 0.46, 5, 0.07, 0.38, 0.1, 0.48],
+    ["03", "The long line", 0.86, 7, 0.16, 0.26, 0.06, 0.7],
+    ["04", "Counting water", 0.3, 4, 0.04, 0.34, 0.0, 0.54],
+    ["05", "Shore sections", 0.68, 6, 0.1, 0.42, 0.14, 0.66],
+    ["06", "What the datum hides", 0.04, 8, 0.18, 0.24, 0.04, 0.44],
+  ];
+  const draw = () => {
+    const host = document.querySelector("#rooms");
+    rooms.forEach(([no, name, phase, count, spread, amp, drift, datum], i) => {
+      const room = document.createElement("div");
+      room.className = "room";
+      room.innerHTML = `<div class="tag"><span><b>${no}</b>&nbsp; ${name}</span><span class="no">R${i + 1}</span></div><div class="plot"></div>`;
+      host.appendChild(room);
+      window.SlowRegister.field(room.querySelector(".plot"), {
+        width: 292, height: 300,
+        seed: `room-${no}-${seed}`,
+        count, amp, spread, jitter: 0.04, drift, phase,
+        accent: "#B9892F", ink: "#1A211F",
+        datum, bands: 4, fontScale: 0.76, labelEvery: 8, levels: false,
+        pad: { l: 36, r: 5, t: 6, b: 30 },
+        label: `Room ${no} register, six passes`
+      });
+    });
+  };
+  document.fonts.ready.then(draw);
+</script>
+</body>
+</html>

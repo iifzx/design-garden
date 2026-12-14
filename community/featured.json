@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-14",
   "note": "Curated project outputs. These are real examples produced by design-garden's own workflow; they are gallery exhibits, not community submissions and not votes.",
   "items": [
     {
@@ -91,6 +91,36 @@
       "credit": "GLM-5.3-Flash",
       "note": "一张图说清“会生长的设计技能”，没有堆功能列表。",
       "noteEn": "One image says “a design skill that grows”, without a feature list."
+    },
+    {
+      "id": "slow-register",
+      "title": "Slow Register 种子海报系列",
+      "titleEn": "The Slow Register, seeded poster series",
+      "type": "生成海报",
+      "typeEn": "Generative posters",
+      "tags": ["illustration", "seeded", "1080×1350"],
+      "image": "examples/images/slow-register-01.png",
+      "width": 1080,
+      "height": 1350,
+      "source": "examples/slow-register/index.html",
+      "credit": "Doubao",
+      "note": "三张海报共用一个种子系统；同一个 seed 重画同一张，种子墙可前后切换。",
+      "noteEn": "Three posters from one seeded system: the same seed redraws the same plate, and the wall steps through values."
+    },
+    {
+      "id": "halo-storyboard",
+      "title": "Halo 30 秒预告故事板",
+      "titleEn": "Halo 30-second teaser board",
+      "type": "故事板",
+      "typeEn": "Storyboard",
+      "tags": ["video", "storyboard", "30s"],
+      "image": "examples/images/halo-storyboard.png",
+      "width": 1440,
+      "height": 900,
+      "source": "examples/halo-storyboard/storyboard.html",
+      "credit": "Doubao",
+      "note": "10 镜正好 30.0 秒，单一 match cut on light，附 9:16 静帧兜底。",
+      "noteEn": "Ten shots totalling 30.0s, one match-cut grammar, with a 9:16 reduced-motion still."
     }
   ]
 }

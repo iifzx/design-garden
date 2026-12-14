@@ -24,7 +24,7 @@
 
 ## What it makes
 
-**The portfolio — 10 works across 9 craft domains.** Every piece was made by the skill running its own workflow: a three-direction DEAL before the build (evidence kept), `lint.mjs` + rendered GATE before delivery, and a learning note written back afterwards. Each work below is labeled with its domain, format, and the model that produced it.
+**The portfolio — 12 works across 11 craft domains, all of them.** Every piece was made by the skill running its own workflow: a three-direction DEAL before the build (evidence kept), `lint.mjs` + rendered GATE before delivery, and a learning note written back afterwards. Each work below is labeled with its domain, format, and the model that produced it. The last two domains — illustration-art and video-motion — closed on 2026-12-14.
 
 | | | |
 |---|---|---|
@@ -34,6 +34,8 @@
 | **Opening-night poster** · poster-banner · 1080×1350<br>**GLM-5.3-Flash** · [source](examples/jazz-cafe-poster/late-set-1080x1350.html) · [direction 2](examples/images/jazz-poster-cut-record.png) | **Night-run carousel** · social-carousel · 7 × 1080×1440, 中文<br>**GLM-5.3-Flash** · [source](examples/night-run-carousel/carousel.html) · [route page](examples/images/night-run-03.png) · [closing CTA](examples/images/night-run-07.png) | **Plant-care icon set** · icon · 8 glyphs, 16/24/48 ladder<br>**GLM-5.3-Flash** · [source](examples/plant-icons/icon-sheet.html) · [SVGs](examples/plant-icons/svg/) |
 | <img src="examples/images/peso-welcome.png" width="270" alt="Peso budgeting onboarding prototype, welcome screen"> | <img src="examples/images/percolate-guide-top.png" width="270" alt="Percolate coffee-cart logo system and mini brand guide board"> | <img src="examples/images/sleep-cover.png" width="270" alt="Sleep-debt long-scroll infographic cover, Chinese"> |
 | **Onboarding prototype** · ui-mobile · tap-through, 6 states, 375×812<br>**GLM-5.3-Flash** · [source](examples/peso-onboarding/onboarding.html) · [failed state](examples/images/peso-connect-failed.png) · [empty home](examples/images/peso-home-empty.png) · [landscape](examples/images/peso-landscape.png) | **Logo system + guide** · logo-brand · 4 variants × 4 colorways<br>**GLM-5.3-Flash** · [board](examples/percolate-brand/brand-guide.html) · [full board](examples/images/percolate-guide-full.png) · [DEAL sheet](examples/percolate-brand/deal/deal-sheet.png) | **Sleep-debt longform** · infographic-long · 750×9054, 中文<br>**GLM-5.3-Flash** · [source](examples/sleep-debt-infographic/infographic.html) · [week bars](examples/images/sleep-bars.png) · [cumulative](examples/images/sleep-curve.png) |
+| <img src="examples/images/slow-register-01.png" width="270" alt="Slow Register keynote poster — thin harmonic passes over a 24-hour ruler, one ochre pass marked"> | <img src="examples/images/halo-storyboard.png" width="270" alt="Halo teaser storyboard — ten shots, one moving light, on one sheet"> | <img src="examples/images/social-preview.png" width="270" alt="design-garden repository social preview, 1280×640"> |
+| **Slow Register** · illustration-art · 3 × 1080×1350 + seed wall<br>**Doubao** · [seed wall](examples/slow-register/index.html) · [plate II](examples/images/slow-register-02.png) · [plate III](examples/images/slow-register-03.png) · [DEAL](examples/slow-register/deal/sheet.html) | **Halo teaser board** · video-motion · 10 shots / 30s, 16:9 + 9:16<br>**Doubao** · [storyboard](examples/halo-storyboard/storyboard.html) · [9:16 still](examples/halo-storyboard/still-9x16.html) · [still image](examples/images/halo-still.png) · [DEAL](examples/halo-storyboard/deal/sheet.html) | **Repository preview** · brand · 1280×640<br>**GLM-5.3-Flash** · [source](examples/social-preview/preview-1280x640.html) |
 
 <p align="center">
   <img src="examples/images/deck-directions.png" width="100%" alt="DEAL sheet — three structurally different first screens for the deck brief, side by side">
@@ -49,7 +51,7 @@
 </p>
 <p align="center"><sub>▲ <b>20 style specimens on one brief</b> — same copy, same layout skeleton, 20 different skins. Every image in this README was made by the skill itself. <a href="examples/styles/">Browse the specimens</a></sub></p>
 
-The stills are real outputs — every piece went through the full workflow, critique gate included. *Generated with **GLM-5.3-Flash** — per-example model attribution in [examples/README.md](examples/README.md). Run the same brief on another model and PR your result.*
+The stills are real outputs — every piece went through the full workflow, critique gate included. *Generated across models — **GLM-5.3-Flash** for the 2026-11 eval-set batch, **Doubao** for the 2026-12 pieces; per-example model attribution in [examples/README.md](examples/README.md). Run the same brief on another model and PR your result.*
 
 Most agent "design skills" are frozen prompt packs: strong on day one, stale on day thirty, and always one author's taste. **design-garden is built to be fed** — by your daily design work, and by the community. It doesn't just execute design tasks; it *learns from every task it runs*.
 

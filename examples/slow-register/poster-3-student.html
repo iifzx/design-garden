@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slow Register — III · Student Session</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E2E2D8; --ink:#1A211F; --tide:#0E5A57; --ochre:#B9892F;
+    --paper-dim:rgba(226,226,216,.58); --rule:rgba(226,226,216,.2);
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{background:var(--ink);color:var(--paper);font:400 18px/1.45 "Bricolage Grotesque",system-ui,sans-serif}
+  .page{position:relative;width:1080px;height:1350px;padding:76px}
+
+  .mast{display:flex;justify-content:space-between;align-items:flex-start;
+    font:500 15px/1.5 "DM Mono",monospace;letter-spacing:.01em;color:var(--paper-dim)}
+  .mast b{display:block;font-weight:500;color:var(--paper)}
+  .mast span{display:block;font-size:13.5px}
+  .mast .right{text-align:right;font-size:13.5px}
+
+  .rule{position:absolute;left:76px;right:76px;top:132px;height:1px;background:var(--rule)}
+
+  h1{position:absolute;left:74px;top:206px;font:600 92px/1.02 "Bricolage Grotesque",sans-serif;
+    letter-spacing:-.035em}
+  h1 em{font-style:normal;color:var(--ochre)}
+  .sub{position:absolute;left:78px;top:312px;max-width:800px;
+    font:400 27px/1.32 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;color:var(--paper)}
+
+  #field{position:absolute;left:76px;top:428px;width:928px;height:676px}
+
+  .caption{position:absolute;left:76px;top:1120px;font:400 13.5px/1.5 "DM Mono",monospace;color:var(--paper-dim)}
+  .caption b{color:var(--paper);font-weight:500}
+
+  .foot{position:absolute;left:76px;right:76px;top:1200px;height:1px;background:var(--rule)}
+  .footline{position:absolute;left:76px;right:76px;top:1222px;display:flex;justify-content:space-between;
+    align-items:baseline;font:400 15px/1.4 "DM Mono",monospace;color:var(--paper-dim)}
+  .footline .folio{color:var(--paper);font-weight:500;letter-spacing:.04em}
+  .footline .folio i{color:var(--ochre);font-style:normal}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast">
+    <div><b>Continuity 2026</b><span>Department of Mathematics</span></div>
+    <div class="right">Third morning<br>14 March 2026</div>
+  </div>
+  <div class="rule"></div>
+
+  <h1>Student <em>Session</em></h1>
+  <p class="sub">Fourteen passes at the same water, four of them still unfinished.</p>
+
+  <div id="field"></div>
+
+  <p class="caption">Fourteen students, one datum, one hour each. <b>Seed <span data-seed>07</span></b>. 10:00 — 13:00, Atrium Hall</p>
+
+  <div class="foot"></div>
+  <div class="footline">
+    <span>Continuity 2026, Department of Mathematics</span>
+    <span class="folio">III <i>/</i> III</span>
+  </div>
+</div>
+
+<script src="system.js"></script>
+<script>
+  const seed = (new URLSearchParams(location.hash.slice(1))).get("seed") || "07";
+  document.querySelectorAll("[data-seed]").forEach((n) => (n.textContent = seed));
+  const draw = () => window.SlowRegister.field(document.querySelector("#field"), {
+    width: 928, height: 676,
+    seed: "student-" + seed,
+    count: 14, amp: 0.34, spread: 0.11, jitter: 0.03, drift: 0.05,
+    accentIndex: 3, accent: "#B9892F", ink: "#E2E2D8", datum: 0.55,
+    washColor: "#E2E2D8", washOpacity: 0.085,
+    pad: { l: 56, r: 10, t: 10, b: 42 },
+    label: "Fourteen passes at one datum"
+  });
+  document.fonts.ready.then(draw);
+</script>
+</body>
+</html>

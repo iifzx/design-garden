@@ -2,6 +2,26 @@
 
 Each entry records what design-garden *learned* in that version, not just what changed. Growth is the product.
 
+## Unreleased — the last two domains, and a count that stopped lying (2026-12-14)
+
+**Learned — about coverage you can finish**
+- `video-motion` and `illustration-art` were the two domains the v0.3.0 notes called "knowledge-only until a real brief asks for them". Two real briefs already sat in `evals/tasks/`; running them closes the set at **11 of 11**, and the portfolio count moves 10 → 12 (the social preview finally enters the grid it had been missing from).
+- A coverage claim is only worth what a rendered work proves: each new piece ran its DEAL (three directions, evidence kept), `lint.mjs` 0 red / 0 yellow, a render at delivery size, and a learning note. Both DEAL sheets ship as artifacts, not process footnotes.
+
+**Learned — about seeded illustration**
+- Thin generative marks vanish at feed size long before they vanish at delivery size. Judge the plate at 270px: an envelope wash between the extreme passes (8–13% ink) plus a 2px accent keeps the mass, while the 0.9px passes stay fragile on purpose.
+- A seed is a parameter object, not a filename: `#seed=` → params → draw. `Math.random` in the draw path is a reproducibility bug; the one legitimate use is the "random seed" button.
+- Six mini-registers built from one tuple are six copies. Give each instance its own phase/count/spread/amp/drift/datum, and expose `fontScale` / `labelEvery` so small registers keep their hierarchy.
+
+**Learned — about boarding motion**
+- A board reads as a film when exactly one thing moves. Ten frames built from flat planes plus a single light band can carry a match cut; ten "cinematic" stills cannot.
+- A hard-edged polygon standing in for dawn reads as cardboard. Blur the fill, keep one crisp edge as the only sharp stroke.
+- Production metadata ("shot 10 · 9:16 master") inside a delivered frame is a contamination bug; it belongs on the board. The reduced-motion still is the end card, not a screenshot of the board.
+
+**Learned — about stale state as a truth bug**
+- `community/themes.json` still advertised the November theme with `status: "open"` two weeks past its deadline. Monthly state needs a close-on-deadline step: November now sits in `archive` as `closed`, and December opens with "One line, three meanings".
+- The examples table had a prose paragraph wedged between rows — fine as Markdown source, broken on GitHub. Prose goes after the table; the table stays contiguous.
+
 ## Unreleased — two more ways to hold a page (2026-12-04)
 
 **Learned — about style recipes that earn their place**

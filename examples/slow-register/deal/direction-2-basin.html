@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slow Register — II · Workshops</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E2E2D8; --ink:#1A211F; --tide:#0E5A57; --ochre:#B9892F;
+    --ink-dim:rgba(26,33,31,.62); --rule:rgba(26,33,31,.2);
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1080px;height:1350px;overflow:hidden}
+  body{background:var(--paper);color:var(--ink);font:400 18px/1.45 "Bricolage Grotesque",system-ui,sans-serif}
+  .page{position:relative;width:1080px;height:1350px}
+
+  .mast{position:absolute;left:76px;top:76px;font:500 14px/1.6 "DM Mono",monospace;
+    letter-spacing:.01em;color:var(--ink-dim)}
+  .mast b{display:block;color:var(--ink);font-weight:500}
+  .folio{position:absolute;right:76px;top:80px;font:500 15px/1 "DM Mono",monospace;
+    letter-spacing:.05em;color:var(--ink)}
+  .folio i{color:var(--ochre);font-style:normal}
+
+  .title{position:absolute;left:60px;bottom:74px;width:150px;height:820px;
+    writing-mode:vertical-rl;transform:rotate(180deg);
+    font:600 118px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;
+    text-align:left;display:flex;align-items:flex-start}
+  .title span{display:block}
+
+  #basin{position:absolute;left:320px;top:76px;width:684px;height:1134px}
+
+  .note{position:absolute;left:320px;top:1218px;width:684px}
+  .note .line{font:600 26px/1.25 "Bricolage Grotesque",sans-serif;letter-spacing:-.015em}
+  .note .meta{margin-top:10px;font:400 15px/1.5 "DM Mono",monospace;color:var(--ink-dim)}
+  .note .meta b{color:var(--ink);font-weight:500}
+
+  .deposit{position:absolute;left:76px;top:1206px;font:400 13px/1.4 "DM Mono",monospace;color:var(--ink-dim)}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast"><b>Continuity 2026</b>Department of Mathematics · Annual symposium</div>
+  <div class="folio">II <i>/</i> III</div>
+
+  <div class="title"><span>Workshops</span></div>
+
+  <div id="basin"></div>
+
+  <div class="note">
+    <p class="line">Six rooms, one afternoon.</p>
+    <p class="meta">13:30 — 17:00, Atrium Hall · <b>Seed <span data-seed>07</span></b></p>
+  </div>
+
+  <div class="deposit">Basin surveyed at eleven depths.<br>Twelve kilometres of shoreline, no scale.</div>
+</div>
+
+<script src="../system.js"></script>
+<script>
+  const seed = (new URLSearchParams(location.hash.slice(1))).get("seed") || "07";
+  document.querySelectorAll("[data-seed]").forEach((n) => (n.textContent = seed));
+  const draw = () => window.SlowRegister.contours(document.querySelector("#basin"), {
+    width: 684, height: 1134,
+    seed: "workshops-" + seed,
+    rings: 13,
+    pad: { l: 18, r: 18, t: 24, b: 24 },
+    label: "Basin surveyed at thirteen depths"
+  });
+  document.fonts.ready.then(draw);
+</script>
+</body>
+</html>

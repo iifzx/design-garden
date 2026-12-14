@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halo — static fallback frame, 9:16</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0B1013; --ring:#E9F1EF; --band:#C4DAD8; --amber:#C88743; --dim:rgba(233,241,239,.55);
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1080px;height:1920px;overflow:hidden}
+  body{background:var(--night);color:var(--ring);font:400 20px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
+  .still{position:relative;width:1080px;height:1920px;overflow:hidden}
+  .light{
+    position:absolute;left:50%;top:42%;width:1500px;height:1500px;transform:translate(-50%,-50%);
+    background:radial-gradient(circle at center,rgba(196,218,216,.13) 0%,rgba(196,218,216,.05) 36%,rgba(11,16,19,0) 64%);
+  }
+  .ring{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%)}
+  .word{position:absolute;left:84px;bottom:236px}
+  .word h1{font:600 118px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em}
+  .word p{margin-top:20px;font:400 35px/1.35 "Bricolage Grotesque",sans-serif;color:var(--dim);letter-spacing:-.01em}
+  .rule{position:absolute;left:84px;bottom:190px;width:120px;height:2px;background:var(--amber)}
+</style>
+</head>
+<body>
+<div class="still">
+  <div class="light"></div>
+
+  <svg class="ring" width="780" height="660" viewBox="0 0 780 660" role="img" aria-label="A pale ceramic ring seen at a slight angle, one edge catching dawn light">
+    <defs>
+      <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F4FAF8"/>
+        <stop offset=".45" stop-color="#DCE9E7"/>
+        <stop offset=".72" stop-color="#AFC7C6"/>
+        <stop offset="1" stop-color="#E9F1EF"/>
+      </linearGradient>
+      <radialGradient id="shade" cx=".5" cy=".5" r=".5">
+        <stop offset=".7" stop-color="#000" stop-opacity="0"/>
+        <stop offset=".95" stop-color="#000" stop-opacity=".28"/>
+        <stop offset="1" stop-color="#000" stop-opacity=".42"/>
+      </radialGradient>
+      <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="14"/>
+      </filter>
+    </defs>
+
+    <ellipse cx="392" cy="392" rx="286" ry="176" fill="#04090B" opacity=".55" filter="url(#soft)"/>
+
+    <ellipse cx="390" cy="330" rx="318" ry="248" fill="none" stroke="url(#band)" stroke-width="46"/>
+    <ellipse cx="390" cy="330" rx="318" ry="248" fill="none" stroke="#0B1013" stroke-width="46" opacity=".14"/>
+    <ellipse cx="390" cy="330" rx="318" ry="248" fill="url(#shade)" opacity=".5"/>
+    <ellipse cx="390" cy="330" rx="292" ry="222" fill="none" stroke="#C4DAD8" stroke-width="11" opacity=".9"/>
+
+    <path d="M 610 143 A 318 248 0 0 1 697 352" fill="none" stroke="#C88743" stroke-width="14" opacity=".8" stroke-linecap="round"/>
+    <path d="M 118 452 A 318 248 0 0 0 246 560" fill="none" stroke="#F4FAF8" stroke-width="7" opacity=".5" stroke-linecap="round"/>
+    <path d="M 96 306 A 318 248 0 0 1 300 92" fill="none" stroke="#FFFFFF" stroke-width="8" opacity=".28" stroke-linecap="round"/>
+  </svg>
+
+  <div class="word">
+    <h1>Halo</h1>
+    <p>Sleep, measured quietly.</p>
+  </div>
+  <div class="rule"></div>
+</div>
+</body>
+</html>

@@ -5,6 +5,7 @@ The garden's direction, in order of priority. Anything here is up for grabs — 
 ## v0.2 — breadth through community
 
 - [ ] **More style recipes** (target 30+): risograph and bento grids shipped 2026-12-04; next — brutalist-web heritage, vaporwave-native, maximalist editorial — each via the contribution protocol
+- [x] **All 11 domains carry a shipped work** — illustration-art (The Slow Register, seeded poster series) and video-motion (Halo, 30s teaser board) closed the last two knowledge-only domains on 2026-12-14; coverage is now provable per domain, not counted by hand
 - [ ] **More real eval briefs** — especially ones harvested from First bloom reports (real life is the best test set)
 - [ ] **Domain deepening**: `data-viz` annotation grammar, `video-motion` gen-AI shot grammar, `ui-mobile` gesture catalog
 - [ ] Beginner guide translations (first candidates: Japanese, Korean, Spanish — see CONTRIBUTING → Translations)

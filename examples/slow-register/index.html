@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slow Register — three plates and the seed sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E2E2D8; --ink:#1A211F; --tide:#0E5A57; --ochre:#B9892F;
+    --dim:rgba(26,33,31,.6); --line:rgba(26,33,31,.24);
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{background:var(--paper);color:var(--ink);font:400 14px/1.55 "Bricolage Grotesque",system-ui,sans-serif;padding:44px 56px}
+  .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:10px}
+  h1{font:600 36px/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em}
+  h1 span{color:var(--ochre)}
+  .head .meta{font:400 12px/1.5 "DM Mono",monospace;color:var(--dim);text-align:right}
+
+  .body{display:grid;grid-template-columns:300px minmax(0,1fr);gap:38px;margin-top:22px}
+  .manifest .kicker{font:500 10.5px/1 "DM Mono",monospace;letter-spacing:.09em;color:var(--dim);text-transform:uppercase;margin-bottom:10px}
+  .manifest h2{font:600 21px/1.15 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin-bottom:9px}
+  .manifest p{font-size:13.8px;line-height:1.52;margin-bottom:9px}
+  .manifest p b{font-weight:600}
+
+  .seednav{margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
+  .seednav .label{font:500 10.5px/1 "DM Mono",monospace;letter-spacing:.09em;color:var(--dim);text-transform:uppercase}
+  #chips{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:9px 0}
+  .chip{all:unset;cursor:pointer;min-height:34px;display:flex;align-items:center;justify-content:center;
+    font:400 12.5px/1 "DM Mono",monospace;border:1px solid var(--line);border-radius:2px}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .chip:focus-visible,.nav-btn:focus-visible{outline:2px solid var(--tide);outline-offset:2px}
+  .navrow{display:flex;gap:6px}
+  .nav-btn{all:unset;cursor:pointer;min-height:34px;flex:1;text-align:center;border:1px solid var(--line);border-radius:2px;
+    font:400 12px/1 "DM Mono",monospace}
+  .nav-btn:hover{border-color:var(--ink)}
+  .readout{margin-top:9px;font:400 11.5px/1.5 "DM Mono",monospace;color:var(--dim)}
+  .readout b{color:var(--ink);font-weight:500}
+
+  .plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  figure{margin:0}
+  .frame{position:relative;width:100%;aspect-ratio:1080/1350;overflow:hidden;border:1px solid var(--line);background:#fff}
+  .frame iframe{position:absolute;left:0;top:0;width:1080px;height:1350px;border:0;transform:scale(.28);transform-origin:0 0;pointer-events:none}
+  figcaption{margin-top:7px;font:400 11.5px/1.4 "DM Mono",monospace;color:var(--dim)}
+  figcaption b{display:block;font:500 14.5px/1.3 "Bricolage Grotesque",sans-serif;color:var(--ink);margin-bottom:2px}
+
+  .strip{margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
+  .strip .headline{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:9px}
+  .strip .headline .label{font:500 10.5px/1 "DM Mono",monospace;letter-spacing:.09em;color:var(--dim);text-transform:uppercase}
+  .strip .headline span{font:400 11px/1.4 "DM Mono",monospace;color:var(--dim)}
+  .strip .row{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+  .mini .plot{width:100%;aspect-ratio:1.2;background:transparent}
+  .mini .tag{margin-top:4px;font:400 10.5px/1.2 "DM Mono",monospace;color:var(--dim);display:flex;justify-content:space-between}
+  .mini .tag b{color:var(--ink);font-weight:500}
+  .mini .tag span.on{color:var(--ochre)}
+
+  .foot{position:absolute;left:56px;right:56px;bottom:26px;display:flex;justify-content:space-between;
+    font:400 11px/1.4 "DM Mono",monospace;color:var(--dim)}
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1>Slow <span>Register</span></h1>
+    <div class="meta">Continuity 2026 · Department of Mathematics<br>Three posters, 1080 × 1350, one seeded system</div>
+  </div>
+
+  <div class="body">
+    <div>
+      <div class="manifest">
+        <div class="kicker">Movement · four parts</div>
+        <h2>What the plates obey.</h2>
+        <p><b>Space and form.</b> A plate is a measured section: one datum, one ruler, and the passes accumulating above it. The form is what a day of watching leaves behind.</p>
+        <p><b>Colour and material.</b> Four inks, the way a survey printer keeps them — mineral paper, register ink, tide green, ochre. Colour marks the one pass chosen to be read, never a category.</p>
+        <p><b>Scale and rhythm.</b> One hour is a tick; one tide is a phrase. Twenty-eight passes or fourteen — the rhythm belongs to the returning hand.</p>
+        <p><b>Composition and hierarchy.</b> The mass sits where the crossings are densest; the empty field above is the unmeasured part of the day. Plate first, session second, measure last.</p>
+      </div>
+
+      <div class="seednav">
+        <span class="label">Seed sheet</span>
+        <div id="chips"></div>
+        <div class="navrow">
+          <button class="nav-btn" id="prev" aria-label="Previous seed">previous seed</button>
+          <button class="nav-btn" id="next" aria-label="Next seed">next seed</button>
+          <button class="nav-btn" id="random">random</button>
+        </div>
+        <p class="readout">seed <b id="seedValue">07</b> · same seed, same plate<br>navigation values 01–08</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="plates">
+        <figure>
+          <div class="frame"><iframe title="Plate I, keynote" src="poster-1-keynote.html#seed=07" data-poster="poster-1-keynote.html"></iframe></div>
+          <figcaption><b>Plate I — Keynote</b>28 passes, one spring tide</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><iframe title="Plate II, workshops" src="poster-2-workshops.html#seed=07" data-poster="poster-2-workshops.html"></iframe></div>
+          <figcaption><b>Plate II — Workshops</b>six rooms, six datums</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><iframe title="Plate III, student session" src="poster-3-student.html#seed=07" data-poster="poster-3-student.html"></iframe></div>
+          <figcaption><b>Plate III — Student session</b>fourteen passes, reversed ground</figcaption>
+        </figure>
+      </div>
+
+      <div class="strip">
+        <div class="headline">
+          <span class="label">Seed → plate</span>
+          <span>each value redraws the keynote register; the other two follow the same seed</span>
+        </div>
+        <div class="row" id="miniRow"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>design-garden · examples/slow-register/</span>
+    <span>Every pass is one harmonic cycle; the ochre pass is the one measured.</span>
+  </div>
+
+<script src="system.js"></script>
+<script>
+  const SEEDS = ["01", "02", "03", "04", "05", "06", "07", "08"];
+  const chips = document.querySelector("#chips");
+  const value = document.querySelector("#seedValue");
+  const miniRow = document.querySelector("#miniRow");
+  let current = "07";
+
+  SEEDS.forEach((seed) => {
+    const b = document.createElement("button");
+    b.className = "chip";
+    b.type = "button";
+    b.dataset.seed = seed;
+    b.textContent = seed;
+    b.setAttribute("aria-pressed", String(seed === current));
+    b.addEventListener("click", () => setSeed(seed, true));
+    chips.appendChild(b);
+
+    const m = document.createElement("div");
+    m.className = "mini";
+    m.innerHTML = `<div class="plot"></div><div class="tag"><b>${seed}</b><span></span></div>`;
+    miniRow.appendChild(m);
+    window.SlowRegister.field(m.querySelector(".plot"), {
+      width: 106, height: 88,
+      seed: "mini-" + seed,
+      count: 9, amp: 0.26, spread: 0.06, jitter: 0.03, drift: 0.05, phase: (Number(seed) - 1) * 0.11,
+      accent: "#B9892F", ink: "#1A211F", datum: 0.58,
+      bands: 2, fontScale: 0.62, labelEvery: 12, levels: false,
+      pad: { l: 4, r: 4, t: 4, b: 16 },
+      label: `Keynote register at seed ${seed}`
+    });
+  });
+
+  function setSeed(seed, reload) {
+    current = seed;
+    value.textContent = seed;
+    chips.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.seed === seed)));
+    miniRow.querySelectorAll(".tag span").forEach((s) => s.classList.toggle("on", s.parentElement.querySelector("b").textContent === seed));
+    if (reload) {
+      document.querySelectorAll("iframe[data-poster]").forEach((f) => {
+        f.src = `${f.dataset.poster}?v=${Date.now()}#seed=${seed}`;
+      });
+    }
+  }
+
+  document.querySelector("#prev").addEventListener("click", () => {
+    const i = SEEDS.indexOf(current);
+    setSeed(SEEDS[(i - 1 + SEEDS.length) % SEEDS.length], true);
+  });
+  document.querySelector("#next").addEventListener("click", () => {
+    const i = SEEDS.indexOf(current);
+    setSeed(SEEDS[(i + 1) % SEEDS.length], true);
+  });
+  document.querySelector("#random").addEventListener("click", () => {
+    const others = SEEDS.filter((s) => s !== current);
+    setSeed(others[Math.floor(Math.random() * others.length)], true);
+  });
+
+  function fit() {
+    document.querySelectorAll(".frame").forEach((f) => {
+      f.querySelector("iframe").style.transform = `scale(${f.clientWidth / 1080})`;
+    });
+  }
+  fit();
+  setSeed(current, false);
+</script>
+</body>
+</html>

@@ -1,13 +1,24 @@
 {
   "current": {
-    "id": "2026-11",
-    "title": "给日常生活做一张设计",
-    "titleEn": "One design for everyday life",
-    "prompt": "菜市场、社区活动、家庭小店——选一个你身边的真实场景，做一张海报、图标或一页界面。",
-    "promptEn": "A market stall, a community event, a family shop — pick a real scene near you and make a poster, an icon, or a page.",
-    "deadline": "2026-11-30",
+    "id": "2026-12",
+    "title": "同一条线，三种意思",
+    "titleEn": "One line, three meanings",
+    "prompt": "选一条线——地平线、光线、标尺线、折痕——让它在你的一张海报或三帧短片里出现三次，每次含义不同。",
+    "promptEn": "Pick one line — horizon, light, ruler, fold — and let it appear three times across a poster or three frames, meaning something different each time.",
+    "deadline": "2026-12-31",
     "status": "open"
   },
+  "archive": [
+    {
+      "id": "2026-11",
+      "title": "给日常生活做一张设计",
+      "titleEn": "One design for everyday life",
+      "prompt": "菜市场、社区活动、家庭小店——选一个你身边的真实场景，做一张海报、图标或一页界面。",
+      "promptEn": "A market stall, a community event, a family shop — pick a real scene near you and make a poster, an icon, or a page.",
+      "deadline": "2026-11-30",
+      "status": "closed"
+    }
+  ],
   "rules": [
     "一人一票：用 GitHub 账号在作品 issue 上点 👍；一个账号只算一票，可改票。",
     "网站只展示结果，不直接写票；票数由 GitHub Actions 定时同步。",
