@@ -24,7 +24,7 @@
 
 ## 它能做出什么
 
-**作品集——15 件作品，11 个工艺域，全部覆盖。** 每一件都由 skill 跑自己的完整工作流产出：动工前先出三方向 DEAL（证据留档），交付前过 `lint.mjs` + 渲染评审门，交付后写回学习笔记。每件作品都标注了所属域、尺寸规格与产出模型。最后两个只有知识、没有作品的域——illustration-art 与 video-motion——已于 2026-12-14 补齐；2026-12-16 又添三件（把知情同意摆到首屏的研究招募页、一套三尺寸马拉松横幅、一套六枚仪表盘图标）。
+**作品集——16 件作品，11 个工艺域，全部覆盖。** 每一件都由 skill 跑自己的完整工作流产出：动工前先出三方向 DEAL（证据留档），交付前过 `lint.mjs` + 渲染评审门，交付后写回学习笔记。每件作品都标注了所属域、尺寸规格与产出模型。最后两个只有知识、没有作品的域——illustration-art 与 video-motion——已于 2026-12-14 补齐；2026-12-16 又添四件（把知情同意摆到首屏的研究招募页、一套三尺寸马拉松横幅、一套六枚仪表盘图标，以及单文件 WebGL2 的果冻海）。
 
 | | | |
 |---|---|---|
@@ -38,6 +38,8 @@
 | **Slow Register** · illustration-art · 3 × 1080×1350 + 种子墙<br>**Doubao** · [种子墙](examples/slow-register/index.html) · [海报 II](examples/images/slow-register-02.png) · [海报 III](examples/images/slow-register-03.png) · [DEAL](examples/slow-register/deal/sheet.html) | **Halo 预告故事板** · video-motion · 10 镜 / 30 秒，16:9 + 9:16<br>**Doubao** · [故事板](examples/halo-storyboard/storyboard.html) · [9:16 静帧](examples/halo-storyboard/still-9x16.html) · [静帧图](examples/images/halo-still.png) · [DEAL](examples/halo-storyboard/deal/sheet.html) | **仓库预览图** · brand · 1280×640<br>**GLM-5.3-Flash** · [源码](examples/social-preview/preview-1280x640.html) |
 | <img src="examples/images/sleep-study-hero.png" width="270" alt="睡眠研究招募页首屏——五格等权的知情事实带"> | <img src="examples/images/run-the-river-hero.png" width="270" alt="Run the River 马拉松网页首屏——白底上的青绿河道与日出圆盘"> | <img src="examples/images/ledgerline-icons-sheet.png" width="270" alt="Ledgerline 仪表盘图标校验页——六枚描边图标放大展示，附 16px 成对测试"> |
 | **睡眠研究招募页** · ui-web · 1440 + 375，可用的自检表单<br>**Doubao** · [源码](examples/sleep-study/index.html) · [表单错误态](examples/images/sleep-study-form-error.png) · [全页](examples/images/sleep-study-full.png) · [DEAL](examples/sleep-study/deal/sheet.html) | **Run the River** · poster-banner · 300×250 + 160×600 + 1920×700<br>**Doubao** · [300×250](examples/images/run-the-river-300x250.png) · [竖幅](examples/images/run-the-river-160x600.png) · [展示墙](examples/run-the-river/index.html) · [DEAL](examples/run-the-river/deal/sheet.html) | **Ledgerline 图标集** · icon · 6 枚，24px 网格，16px 成对测试<br>**Doubao** · [校验页](examples/ledgerline-icons/icon-sheet.html) · [SVG](examples/ledgerline-icons/svg/) · [DEAL](examples/ledgerline-icons/deal/sheet.html) |
+| <img src="examples/images/jelly-sea-hero.png" width="270" alt="果冻海 Jelly Tide——纸台上半透明的果冻海方块，内有小岛、灯塔与小船"> | <img src="examples/images/jelly-sea-dusk.png" width="270" alt="果冻海·晚霞潮色——杏色海面与蜜桃色果冻"> | <img src="examples/images/jelly-sea-mobile.png" width="270" alt="果冻海 375px 移动端——标题、方块与参数卡纵向堆叠"> |
+| **果冻海 Jelly Tide** · illustration-art · 单文件 WebGL2，1440 + 375<br>**Doubao** · [源码](examples/jelly-sea/index.html) · [薄荷潮色](examples/images/jelly-sea-mint.png) · [晚霞潮色](examples/images/jelly-sea-dusk.png) · [DEAL](examples/jelly-sea/deal/directions.png) | **果冻海 · 晚霞潮色** · 1440×900<br>**Doubao** · [源码](examples/jelly-sea/index.html) · [README](examples/jelly-sea/README.md) | **果冻海 · 375×812** · 一个 HTML、无库、151 KB<br>**Doubao** · [移动端渲染](examples/images/jelly-sea-mobile.png) · [源码](examples/jelly-sea/index.html) |
 
 <p align="center">
   <img src="examples/images/deck-directions.png" width="100%" alt="DEAL 决策板——deck brief 的三个结构不同的首屏并排">

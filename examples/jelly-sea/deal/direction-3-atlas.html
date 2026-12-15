@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>果冻海 — 方向 C · 标本图鉴</title>
+<style>
+  :root{
+    --paper:#ECEFE9;
+    --ink:#17231F;
+    --dim:rgba(23,35,31,.62);
+    --rule:rgba(23,35,31,.2);
+    --teal:#0D6C7C;
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{background:var(--paper);color:var(--ink);position:relative;
+    font:400 17px/1.6 "PingFang SC","Noto Sans SC",system-ui,sans-serif}
+  .mast{position:absolute;left:84px;right:84px;top:48px;display:flex;justify-content:space-between;
+    font:500 13px/1.5 "PingFang SC","Noto Sans SC",system-ui,sans-serif;letter-spacing:.14em;color:var(--dim)}
+  .mast b{color:var(--ink);font-weight:600}
+  .hr{position:absolute;left:84px;right:84px;top:88px;height:1px;background:var(--rule)}
+  h1{position:absolute;left:84px;top:118px;font:900 86px/1.06 "Songti SC","Noto Serif SC","Source Han Serif SC",serif;letter-spacing:-.01em}
+  .lede{position:absolute;left:88px;top:236px;width:520px;color:var(--dim);font-size:18px}
+  .plate{position:absolute;left:84px;top:322px;width:820px;height:480px}
+  .plate svg{display:block;width:100%;height:100%}
+  .atlas{position:absolute;left:986px;top:126px;width:370px}
+  .atlas h2{font:600 15px/1.4 "PingFang SC","Noto Sans SC",system-ui,sans-serif;letter-spacing:.16em;color:var(--dim);margin-bottom:14px}
+  .row{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--rule)}
+  .sw{width:64px;height:64px;border-radius:14px;flex:none}
+  .row b{display:block;font-size:19px;font-weight:600}
+  .row span{display:block;font-size:14.5px;color:var(--dim);line-height:1.55}
+  .row.on .sw{box-shadow:0 0 0 2px var(--ink)}
+  .foot{position:absolute;left:84px;right:84px;bottom:44px;display:flex;justify-content:space-between;
+    font:500 13px/1.5 "PingFang SC","Noto Sans SC",system-ui,sans-serif;letter-spacing:.1em;color:var(--dim)}
+  .cap{font:500 15px/1.5 "PingFang SC","Noto Sans SC",system-ui,sans-serif;fill:var(--ink)}
+  .cap.dim{fill:var(--dim);font-weight:400;font-size:13.5px}
+</style>
+</head>
+<body>
+  <div class="mast"><span><b>潮汐标本图鉴</b> · ATLAS OF TIDAL SPECIMENS</span><span>Vol. 04 · 方向 C · 标本图鉴</span></div>
+  <div class="hr"></div>
+  <h1>标本图鉴</h1>
+  <p class="lede">一页三标本的图版式排法：每个方块像一枚压制的切片，标注层位、比例与采样的潮色，翻页即换一片海。</p>
+
+  <div class="plate">
+    <svg viewBox="0 0 820 480" role="img" aria-label="果冻海方块切面图版：水面、小岛、灯塔、沙层与基座的分层标注">
+      <defs>
+        <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#BDF1E4"/><stop offset=".55" stop-color="#37C3C6"/><stop offset="1" stop-color="#128EA8"/>
+        </linearGradient>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#F2FDF8"/><stop offset="1" stop-color="#C8E6E0"/>
+        </linearGradient>
+      </defs>
+      <rect x="60" y="6" width="700" height="466" rx="10" fill="none" stroke="#17231F" stroke-opacity=".12"/>
+      <!-- block -->
+      <rect x="118" y="72" width="470" height="330" rx="34" fill="url(#sky)"/>
+      <rect x="118" y="206" width="470" height="196" rx="30" fill="url(#w)"/>
+      <!-- sand strata -->
+      <g>
+        <rect x="122" y="394" width="462" height="26" rx="12" fill="#CBAD78"/>
+        <rect x="122" y="370" width="462" height="26" fill="#E3CD9C"/>
+        <rect x="122" y="344" width="462" height="28" fill="#F0E2BE"/>
+        <rect x="122" y="318" width="462" height="28" fill="#B2935F" opacity=".85"/>
+      </g>
+      <!-- island + lighthouse + palm -->
+      <path d="M170,318 C182,246 246,214 296,214 C350,214 400,246 410,318 Z" fill="#F4E8C8"/>
+      <path d="M170,318 C182,246 246,214 296,214 C350,214 400,246 410,318 Z" fill="none" stroke="#B2935F" stroke-opacity=".5"/>
+      <rect x="268" y="120" width="24" height="96" rx="6" fill="#FCFAF1"/>
+      <rect x="266" y="140" width="28" height="12" fill="#E85D3D"/>
+      <rect x="266" y="172" width="28" height="12" fill="#E85D3D"/>
+      <rect x="262" y="112" width="36" height="12" rx="4" fill="#17231F"/>
+      <path d="M214,214 C210,178 204,156 196,140" fill="none" stroke="#8A6A44" stroke-width="6" stroke-linecap="round"/>
+      <path d="M196,140 C158,132 142,148 132,166 M196,140 C166,112 140,116 126,126 M196,140 C214,110 236,108 252,114" fill="none" stroke="#2E7F5C" stroke-width="9" stroke-linecap="round"/>
+      <!-- waterline -->
+      <line x1="118" y1="206" x2="588" y2="206" stroke="#FCFAF1" stroke-width="3" stroke-dasharray="1 0"/>
+      <!-- callouts -->
+      <g fill="none" stroke="#17231F" stroke-opacity=".45" stroke-width="1.2">
+        <path d="M588,206 L640,206"/><path d="M588,100 L640,100"/>
+        <path d="M588,340 L640,340"/><path d="M588,420 L640,420"/>
+        <path d="M300,112 L300,54 L420,54"/>
+      </g>
+      <text class="cap" x="648" y="200">水面 ±0.00</text><text class="cap dim" x="648" y="218">波高 0.017 · 三列正弦</text>
+      <text class="cap" x="648" y="94">果冻壳 9.5mm</text><text class="cap dim" x="648" y="112">圆角方盒 · 菲涅尔 + 折射</text>
+      <text class="cap" x="648" y="336">沙层年轮 · 四层</text><text class="cap dim" x="648" y="354">#F0E2BE → #B2935F</text>
+      <text class="cap" x="648" y="416">基座 3.14 方块</text><text class="cap dim" x="648" y="434">纸面影棚 · 单侧投影</text>
+      <text class="cap" x="428" y="48">灯塔 · 守护小岛</text>
+    </svg>
+  </div>
+
+  <aside class="atlas">
+    <h2>收录 · 三个潮色</h2>
+    <div class="row on"><div class="sw" style="background:linear-gradient(180deg,#8CE8DA 0%,#16A3B4 55%,#0E6F8E 100%)"></div>
+      <div><b>0417 · 琉璃</b><span>清晨光位；薄荷色高光，深青切面</span></div></div>
+    <div class="row"><div class="sw" style="background:linear-gradient(180deg,#AFF0CF 0%,#33BE9B 55%,#117461 100%)"></div>
+      <div><b>0421 · 薄荷</b><span>正午光位；奶绿泡沫环</span></div></div>
+    <div class="row"><div class="sw" style="background:linear-gradient(180deg,#FFB98C 0%,#E8735A 55%,#A2465B 100%)"></div>
+      <div><b>0433 · 晚霞</b><span>黄昏光位；蜜桃色海面</span></div></div>
+  </aside>
+
+  <div class="foot"><span>图版 III · 切面 A—A′ · 比例 1:24</span><span>同一种子，重画同一片海</span></div>
+</body>
+</html>

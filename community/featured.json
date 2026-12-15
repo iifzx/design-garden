@@ -166,6 +166,21 @@
       "credit": "Doubao",
       "note": "六枚 1.5px 描边图标，齿轮按简报保留，附全部 15 组 16px 成对测试。",
       "noteEn": "Six 1.5px outline glyphs, the cog kept as the brief names it, with all 15 pairs tested at 16px."
+    },
+    {
+      "id": "jelly-sea",
+      "title": "果冻海 · Jelly Tide",
+      "titleEn": "Jelly Tide — single-file WebGL2 jelly diorama",
+      "type": "交互插画",
+      "typeEn": "Interactive illustration",
+      "tags": ["webgl2", "diorama", "seeded", "1440×900"],
+      "image": "examples/images/jelly-sea-hero.png",
+      "width": 1440,
+      "height": 900,
+      "source": "examples/jelly-sea/index.html",
+      "credit": "Doubao",
+      "note": "一个 151 KB 的 HTML，原生 WebGL2 两遍管线：果冻壳折射水下的沙层、小岛与鱼群；拖动旋转，点海面会 Q 弹，三种潮色、种子可换。",
+      "noteEn": "One 151 KB HTML, raw WebGL2 in two passes: a refracting jelly shell over sand strata, island and fish — drag to orbit, click the sea to make it wobble, three tides and seeded redraws."
     }
   ]
 }

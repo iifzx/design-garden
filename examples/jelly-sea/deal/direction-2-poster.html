@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>果冻海 — 方向 B · 满幅海报</title>
+<style>
+  :root{
+    --paper:#ECEFE9;
+    --ink:#17231F;
+    --foam:#FCFAF1;
+    --deep:#0E6F8E;
+    --mid:#16A3B4;
+    --light:#8CE8DA;
+    --sky:#F2FDF8;
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{
+    background:
+      radial-gradient(1200px 520px at 78% 18%, var(--sky) 0%, rgba(242,253,248,0) 62%),
+      linear-gradient(180deg, #DDF4EF 0%, var(--light) 30%, var(--mid) 60%, var(--deep) 86%, #0A5065 100%);
+    color:var(--ink);
+    font:400 18px/1.6 "Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif;
+    position:relative;
+  }
+  .sun{position:absolute;right:170px;top:96px;width:150px;height:150px;border-radius:50%;
+    background:radial-gradient(circle at 38% 34%, #FFFEF4 0%, #FDF3D2 58%, #F6DFA8 100%)}
+  .wave{position:absolute;left:0;right:0;height:86px;opacity:.5}
+  .wave.a{top:392px}
+  .wave.b{top:520px;opacity:.34}
+  .mast{position:absolute;left:84px;top:64px;font:600 15px/1.4 "PingFang SC","Noto Sans SC",system-ui,sans-serif;
+    letter-spacing:.22em;text-transform:uppercase}
+  .mast span{display:block;margin-top:6px;font-weight:400;letter-spacing:.08em;opacity:.72}
+  h1{position:absolute;left:78px;top:488px;font:900 196px/0.92 "Songti SC","Noto Serif SC","Source Han Serif SC",serif;
+    letter-spacing:-.02em;color:var(--foam);text-shadow:0 2px 0 rgba(10,80,101,.18)}
+  .en{position:absolute;left:86px;top:690px;font:italic 400 64px/1 Georgia,"Times New Roman",serif;color:var(--foam);opacity:.92}
+  .note{position:absolute;right:84px;bottom:92px;width:360px;text-align:left;color:var(--foam);
+    font:400 19px/1.7 "PingFang SC","Noto Sans SC",system-ui,sans-serif;opacity:.94}
+  .foot{position:absolute;left:84px;right:84px;bottom:46px;display:flex;justify-content:space-between;align-items:baseline;
+    font:500 14px/1.4 "PingFang SC","Noto Sans SC",system-ui,sans-serif;letter-spacing:.1em;color:var(--foam);opacity:.8}
+  .tile{position:absolute;right:180px;bottom:212px;width:250px;height:170px;border-radius:26px;
+    background:linear-gradient(180deg, rgba(252,250,241,.68) 0%, rgba(140,232,218,.46) 52%, rgba(14,111,142,.34) 100%);
+    box-shadow:0 24px 48px rgba(10,60,78,.28), inset 0 2px 0 rgba(255,255,255,.75);
+    backdrop-filter:blur(2px)}
+  .tile::after{content:"";position:absolute;left:18px;right:18px;bottom:16px;height:52px;border-radius:16px;
+    background:repeating-linear-gradient(180deg,#F0E2BE 0 12px,#E3CD9C 12px 24px,#CBAD78 24px 34px,#B2935F 34px 42px);opacity:.9}
+  .tile::before{content:"";position:absolute;left:26px;top:30px;width:54px;height:54px;border-radius:50% 50% 46% 46%;
+    background:linear-gradient(180deg,#F4E8C8 0%,#E3CD9C 100%);box-shadow:34px -26px 0 -30px #E85D3D}
+</style>
+</head>
+<body>
+  <div class="sun"></div>
+  <div class="mast">潮汐标本 01<span>Jelly Tide — 方向 B · 满幅海报</span></div>
+  <svg class="wave a" viewBox="0 0 1440 86" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,44 C180,10 320,76 520,44 C720,12 880,74 1080,42 C1240,18 1360,58 1440,40 L1440,86 L0,86 Z" fill="#FCFAF1"/>
+  </svg>
+  <svg class="wave b" viewBox="0 0 1440 86" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,52 C200,20 360,80 560,50 C760,20 900,78 1120,48 C1280,26 1380,60 1440,46 L1440,86 L0,86 Z" fill="#8CE8DA"/>
+  </svg>
+  <h1>果冻海</h1>
+  <div class="en">Jelly Tide.</div>
+  <p class="note">把一片海切成方块，托在纸台上。<br>切面是沙层与水的年轮。</p>
+  <div class="tile" aria-hidden="true"></div>
+  <div class="foot"><span>标本号 0417 · 琉璃</span><span>拖动旋转 · 点击海面</span></div>
+</body>
+</html>

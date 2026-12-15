@@ -2,7 +2,7 @@
 id: illustration-art
 kind: learning
 status: local
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Learnings — illustration-art
@@ -16,6 +16,12 @@ Field notes recorded by design-garden while working on `illustration-art` tasks.
 - When 3+ entries repeat the same Move, promote it into `knowledge/domains/<domain>.md` via PR (see CONTRIBUTING.md).
 
 ## Entries
+
+### 2026-12-16 | single-file WebGL2 diorama, community "果冻海" baseline
+- Situation: the trending jelly-diorama brief as a baseline test — one self-contained HTML, no three.js/textures, paper studio stage, seeded island + lighthouse + boat, three tides, spring wobble on click
+- Move: two passes — interior scene into an FBO, blit, then a jelly shell with screen-space refraction + Fresnel + foam ring; clear depth and redraw above-water props so they sit cleanly over the surface
+- Pitfall: a `lookAt` written row-major but uploaded column-major flips the sign of the y term in `w` — the sand block's top face loses the depth test to its own bottom face and the scene reads from a mirrored orbit; transpose the rotation block and every "missing" element returns at once
+- Confidence: one-off
 
 ### 2026-12-14 | seeded series, judged at thumbnail size
 - Situation: three 1080×1350 generative plates + a seed wall for a mathematics symposium; thin 0.9px passes on mineral paper
