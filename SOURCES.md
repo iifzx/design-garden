@@ -6,10 +6,11 @@ design-garden v0.1 was seeded by distilling knowledge from existing design skill
 |---|---|
 | huashu-design | Three-direction gate, form five questions, polish loop, learning-loop concept, color derivation protocol, typography decision order, CJK rules, readability floors, style-library methodology, verify-first fact step (product-facts.md), social-carousel domain scope, long-infographic domain scope |
 | hallmark | Layered gate governance (Floor/Reflex/Finish), slop-gate catalog, craft numbers (spacing/type scales, OKLCH layers), surface ladder, imagery priority, dark-mode parity recipe |
-| design-taste-frontend | Deal-don't-choose philosophy, copy-tells catalog, one-section-per-screen metrics, equal-edges grid grammar, gate-as-process thinking |
+| design-taste-frontend | Deal-don't-choose philosophy, copy-tells catalog, one-section-per-screen metrics, equal-edges grid grammar, gate-as-process thinking; v2.5.1 added: material budget by page type, no-caption rule, hover micro-interaction values, one-object-per-page cap |
 | frontend-design (Anthropic) | AI-default cluster calibration, two-pass self-review, brief-wins rule, restraint principles |
 | ui-ux-pro-max | Priority audit ladder, design dials (variance/motion/density), pro-rules for app UI, state priority model, WCAG 2.2 coverage |
-| emil-design-eng | Animation decision framework, easing/duration tables, component recipes, performance rules |
+| emil-design-eng | Animation decision framework, easing/duration tables, component recipes, performance rules; hover gating, reduced-motion nuance ("softer, not zero"), hold-to-confirm asymmetry, >5s loop pause, SVG transform-box notes |
+| web-design-guidelines (Vercel) | Interaction compliance (semantics, form autofill/paste, error summary, sticky-header focus, URL state, `Intl`, image sizing, overscroll/tap), typography punctuation, hover/reduced-motion/loop control |
 | apple-design | Spring parameterization, interruptibility, velocity handoff, materials & typography from WWDC fluid-interfaces thinking |
 | canvas-design | Philosophy-first two-phase creation, text budget as art rule, subtle-reference principle, refinement move |
 | ui-styling (Anthropic) | Canvas design system craft, stack best practices, open-license font library approach |

@@ -8,12 +8,12 @@ The router's catalog. Load **≤7 files per task**, in the priority order given 
 | core/color.md | core | Palette derivation protocol, OKLCH budgets, dark-mode parity, psychology matrix | Palette not fully fixed |
 | core/typography.md | core | Type decision order, scales, pairing logic, CJK rules, readability floors | Type not fully fixed |
 | core/layout.md | core | Grid grammar, spacing rhythm, screen windows, responsive rules | Any screen/canvas composition |
-| core/motion.md | core | Motion decision framework, easing/duration/spring tables, choreography | Anything moves or responds |
+| core/motion.md | core | Motion decision framework, easing/duration/spring tables, hover gating, reduced-motion nuance, choreography | Anything moves or responds |
 | core/anti-slop.md | core | The canonical AI-tell catalog with fixes | Always, every task |
 | core/critique.md | core | Reviewing others' work: damage-ranked, evidence-based critique protocol | Review or improve tasks |
 | core/facts.md | core | Fact-verification pre-step: `product-facts.md` log, visible `[PLACEHOLDER: …]` convention | Brief states real products, brands, versions, numbers, dates, or events — before BRIEF |
-| domains/ui-web.md | core | Web UI craft: floors, tokens, 708px screen map, audit ladder + checklist | ui-web |
-| domains/ui-mobile.md | core | Mobile app craft: touch physics, safe areas, Dynamic Type + checklist | ui-mobile |
+| domains/ui-web.md | core | Web UI craft: floors, tokens, 708px screen map, material budget by page type, interaction compliance, audit ladder + checklist | ui-web |
+| domains/ui-mobile.md | core | Mobile app craft: touch physics, safe areas, Dynamic Type + 200% text pass, 3–5 tab destinations + checklist | ui-mobile |
 | domains/poster-banner.md | core | Platform sizes, safe zones, 3-zone hierarchy, print specs + checklist | poster-banner |
 | domains/icon.md | core | Keyline grids, optical corrections, icon tests, SVG craft + checklist | icon |
 | domains/logo-brand.md | core | Logo types matrix, scalability tests, brand voice/color/messaging + checklist | logo-brand |

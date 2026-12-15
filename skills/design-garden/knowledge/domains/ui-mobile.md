@@ -4,7 +4,7 @@ kind: domain
 applies: [ui-mobile]
 status: core
 source: "distilled: apple-design, emil-design-eng, ui-ux-pro-max, design-taste-frontend"
-updated: 2026-11-16
+updated: 2026-12-16
 ---
 
 # Mobile app UI
@@ -36,8 +36,11 @@ updated: 2026-11-16
 
 ## Typography
 - Support Dynamic Type / larger text: set spacing in rem/em so scaled text never clips or overlaps.
+- Stress-test at 200% text: a "large text" state uses `min-height` + padding instead of fixed heights, lets labels wrap to two lines, and never truncates safety-critical copy (dosage, warnings, consent).
+- Hit areas ≥48dp (not just 44pt) in dense layouts.
 - Body ≥16px. Build hierarchy from weight + size + leading together, as a set.
 - Tracking ~0 on body; negative tracking only on large display sizes.
+- Do not assume dark-first for low light or older users: a light, high-contrast theme can be the better default; ship dark only if both can be tested.
 
 ## Dark mode & comfort
 - Design dark separately and re-derive tokens — elevation by lightness steps, accent chroma trimmed with hue unmoved, images never inverted (parity rules in ui-web.md).
@@ -51,6 +54,7 @@ updated: 2026-11-16
 
 ## Platform grammar
 - Respect each OS's navigation model: back gestures, sheets, and tab bars behave as that platform's users expect.
+- Bottom tab bars carry 3–5 destinations; a sixth destination goes behind "More".
 - Wayfinding test at every screen: where am I, where can I go, how do I get out?
 - Label destinations specifically — "Progress", not "Home".
 
@@ -75,6 +79,8 @@ updated: 2026-11-16
 - [ ] Primary actions sit in the bottom half; the keyboard never covers focused inputs
 - [ ] Verified at 375px and in landscape
 - [ ] Dynamic Type survives: spacing in rem/em, body ≥16px, no clipped labels
+- [ ] 200% text pass: min-height + padding, two-line labels allowed, safety copy never truncated; hit areas ≥48dp in dense rows
+- [ ] Bottom navigation holds 3–5 destinations
 - [ ] Dark theme re-derived, not inverted; state contrast holds in both themes
 - [ ] Auto-rotating content pauses on focus; reduced motion honored
 - [ ] Error summary takes focus after failed submit; paste and password managers allowed

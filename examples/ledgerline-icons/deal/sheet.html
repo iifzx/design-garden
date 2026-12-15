@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ledgerline icons — DEAL sheet</title>
+<style>
+  :root{--paper:#F5F6F4;--ink:#121A19;--dim:#55625F;--line:#CBD2CF;--accent:#0B6B66}
+  *{box-sizing:border-box;margin:0}
+  body{width:1440px;height:900px;background:var(--paper);color:var(--ink);overflow:hidden;
+    font:400 15px/1.5 "Archivo",system-ui,sans-serif;padding:46px 60px}
+  .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px}
+  h1{font:700 34px/1.05 "Archivo",sans-serif;letter-spacing:-.01em}
+  .head .meta{font:500 13px/1.5 ui-monospace,monospace;color:var(--dim);text-align:right}
+  .main{display:grid;grid-template-columns:340px 1fr;gap:40px;margin-top:22px}
+  .brief .label{font:600 12px/1 ui-monospace,monospace;letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-bottom:8px}
+  .brief p{font-size:14.5px;line-height:1.55;margin-bottom:11px}
+  .brief .pick{font-size:14px;line-height:1.5;border-left:2px solid var(--accent);padding-left:12px;margin-top:14px}
+  .dir{display:grid;grid-template-columns:296px 1fr;gap:22px;align-items:start;padding:13px 0;border-bottom:1px solid var(--line)}
+  .dir:first-child{padding-top:0}
+  .dir:last-child{border-bottom:0}
+  .dir img{display:block;width:296px;height:185px;border:1px solid var(--line);background:#fff}
+  .dir h3{font:700 19px/1.25 "Archivo",sans-serif;margin-bottom:5px}
+  .dir h3 span{display:inline-block;margin-left:8px;vertical-align:2px;font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;padding:4px 7px;border-radius:2px}
+  .dir.ok h3 span{background:var(--accent);color:#fff}
+  .dir.no h3 span{background:#E1E5E2;color:var(--dim)}
+  .dir p{font-size:14px;line-height:1.5;color:#22302F;max-width:520px}
+  .dir p b{font-weight:600}
+  .foot{position:absolute;left:60px;right:60px;bottom:30px;display:flex;justify-content:space-between;
+    font:500 12.5px/1.4 ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1>Ledgerline icons — three metaphor deals</h1>
+    <div class="meta">DEAL · icon-02 · six outlined glyphs, 24px grid, 1.5px stroke<br>1440 × 900 · the four certain glyphs stay fixed, the two contested ones are dealt</div>
+  </div>
+
+  <div class="main">
+    <div class="brief">
+      <div class="label">The brief</div>
+      <p>Ledgerline, a fintech analytics dashboard, needs six outlined icons: portfolio, transactions, invoices, forecasts, alerts, settings — run at 24px in a sidebar and 16px in dense table rows, 1.5px stroke, minimal interior detail, conventional metaphors, distinguishable when adjacent.</p>
+      <p>Four of the six have one obvious conventional form. The deal is spent where the metaphor is genuinely open: what <em>forecasts</em> and <em>alerts</em> look like next to them.</p>
+      <div class="pick"><b>Chosen: A · Line &amp; bell.</b> A rising trend line with an arrowhead, and a bell. Both are single-stroke, orthogonal-free but diagonal-distinct, and survive a 1px stroke at 16px. B's bars close up; C's gauge and badge name a state, not the concept.</div>
+    </div>
+
+    <div>
+      <div class="dir ok">
+        <img src="direction-1-line-and-bell-1440x900.png" alt="Deal A: six icons at 72px, forecasts as a rising trend line and alerts as a bell, with the two shown at 150px">
+        <div>
+          <h3>A · Line &amp; bell <span>chosen</span></h3>
+          <p>Forecasts = a rising trend line with an arrowhead; alerts = a bell with a clapper arc. <b>Why it wins:</b> the diagonal separates forecasts from the horizontal swap of transactions at 16px, the dome separates alerts from the cog of settings, and neither needs a second stroke weight or a filled accent to stay legible.</p>
+        </div>
+      </div>
+      <div class="dir no">
+        <img src="direction-2-bars-and-triangle-1440x900.png" alt="Deal B: forecasts as a three-column bar chart with a dashed projected bar and alerts as a triangle with exclamation mark">
+        <div>
+          <h3>B · Bars &amp; triangle <span>rejected</span></h3>
+          <p>Forecasts = a three-column chart with a dashed projected bar; alerts = a triangle with an exclamation. <b>Why not:</b> three bars plus gaps need more than 20px of live area to stay open at 16px, and a triangle is the dashboard's existing “warning state” shape — reusing it for navigation overloading.</p>
+        </div>
+      </div>
+      <div class="dir no">
+        <img src="direction-3-gauge-and-badge-1440x900.png" alt="Deal C: forecasts as a gauge arc with a needle and alerts as a circle with a notification dot">
+        <div>
+          <h3>C · Gauge &amp; badge <span>rejected</span></h3>
+          <p>Forecasts = a gauge arc with a needle; alerts = a circle with a badge dot. <b>Why not:</b> a gauge implies a target or limit the product does not have, and a badge dot is the state you draw <i>when</i> there is an alert — it names the event, not the destination. Both add curved mass the set's keyline language does not use.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>design-garden · examples/ledgerline-icons/deal/</span>
+    <span>Direction A promoted: the six SVGs in ../svg/ are exactly the glyphs shown in deal A.</span>
+  </div>
+</body>
+</html>

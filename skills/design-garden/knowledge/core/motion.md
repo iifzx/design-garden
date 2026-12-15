@@ -3,8 +3,8 @@ id: motion
 kind: core
 applies: [ui-web, ui-mobile, video-motion, slides, any]
 status: core
-source: "distilled: emil-design-eng, apple-design, ui-ux-pro-max, design-taste-frontend"
-updated: 2026-11-16
+source: "distilled: emil-design-eng, apple-design, ui-ux-pro-max, design-taste-frontend, web-design-guidelines (Vercel)"
+updated: 2026-12-16
 ---
 
 # Motion — decisions, values, and physics
@@ -52,6 +52,8 @@ Exits run at 60–75% of enter duration. Stagger siblings 30–80ms. One duratio
 
 ## Component recipes
 
+- Gate hover-only styling: wrap it in `@media (hover: hover) and (pointer: fine)` so a touch tap never leaves a stuck hover state.
+- Hover micro-interactions, kept small: a linked card lifts 2px; a photo zooms 1.02–1.03 inside its clipped frame (`overflow: hidden`); a button changes fill/ink in one step; an underline draws in from the left (`scaleX`, `transform-origin: left`).
 - `:active` → `scale(0.97)` (0.95–0.98). Never animate from `scale(0)` — start at 0.9–0.95 + opacity fade.
 - Popovers scale from their trigger via `transform-origin` (set from trigger position); modals stay centered.
 - Crossfade two objects with `filter: blur(2px)` on the outgoing layer (≤20px, expensive in Safari) — masks the overlap seam.
@@ -59,6 +61,13 @@ Exits run at 60–75% of enter duration. Stagger siblings 30–80ms. One duratio
 - Interruptible always: use transitions (not one-shot keyframes) for dynamic UI; cancellable transitions never depend on `animationend`.
 - Tab color morph: duplicate the content and clip the active copy — cheaper than animating gradient text.
 - `@starting-style` for entry states instead of mount-effects; `transition-behavior: allow-discrete` for display toggles.
+
+## Reduced motion & control
+
+- `prefers-reduced-motion` means *less and softer*, not zero: drop translate, scale and parallax, keep the opacity or colour transition that explains what changed.
+- Hold-to-confirm is asymmetric: the fill runs slow and linear (~2s) so it can be released mid-way; release runs fast (~200ms ease-out).
+- Any autoplay loop longer than 5s ships a visible pause control, and pauses on focus.
+- Animate an SVG child through a `<g>` wrapper with `transform-box: fill-box; transform-origin: center` — rotating the `<svg>` root pivots around the canvas corner instead.
 
 ## Choreography
 

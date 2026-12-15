@@ -2,6 +2,31 @@
 
 Each entry records what design-garden *learned* in that version, not just what changed. Growth is the product.
 
+## Unreleased — three works, and knowledge fused from five sibling skills (2026-12-16)
+
+**Learned — about consent as a layout problem**
+- When an ethics board says commitment, compensation and withdrawal must weigh as much as the benefit, equal weight has to be the *layout*: in the sleep-study page five facts sit in one ruled band of five equal cells directly under the hero, with "Any time" set at the same size as "Up to €600". A dark night-chart direction read as a sleep-gadget ad; a form-first screener pushed the facts into a footnote.
+- An ineligible answer is not a verdict: it lists its reasons one by one, says "not a judgment about your health", and hands the reader a next step. Validation never moves layout — recolour the legend and choice borders, never pad the fieldset.
+
+**Learned — about measuring the text budget**
+- "Text under 20% of the canvas" is a measurement, not a feeling. Summing text-run rectangles (inline-span `getClientRects`) against the 300×250 area put the first draft at 24.6%; headline 52→42px, subline 15→14px, CTA label 17→16px brought it to 17.4% (160×600: 20.5% → 14.9%). The ribbon's stroke was widened afterwards so the shape kept its weight.
+- A parametric motif is what lets one art direction survive three ratios without stretching: the same ribbon is redrawn as a corner, an S and a rising arc, and the white "start line" tick only exists where the ribbon meets an edge.
+
+**Learned — about brief-named metaphors**
+- The brief names the gear for settings — so the gear stays and gets legible: 8 teeth, tip radius 10, root 6.9, 15° gaps, 32 path points. The 2026-11-16 sliders substitution applies only when the brief leaves the metaphor open.
+- The glyphs worth dealing were the ones without a single obvious form: forecasts and alerts, each tried as line/bell, bars/triangle, gauge/badge. The 15-pair 16px sheet is what turns "distinguishable" from a claim into evidence.
+
+**Fused from sibling skills**
+- `knowledge/core/motion.md` (+10%): hover styling only behind `@media (hover: hover) and (pointer: fine)`; hover micro-interaction values (card lift 2px, photo zoom 1.02–1.03 inside a clipped frame, underline draw-in); `prefers-reduced-motion` means *less and softer*, not zero (drop movement, keep the explanatory fade); hold-to-confirm 2s linear down / 200ms ease-out back; loops >5s need a pause control; animate SVG children through a `<g>` with `transform-box: fill-box`.
+- `knowledge/domains/ui-web.md` (+20%): material budget by page type (software/gaming/hardware may run a shader, loop or scene; café, shop, clinic and studio pages run on photography, flat colour, type and real icons with one photo- or type-led moment); one object never carries the whole page; a palette option must change the product image; interaction compliance distilled from Vercel's Web Interface Guidelines (semantics, autofill/paste, errors beside fields + summary focus, sticky-header `scroll-padding-top`, URL state, destructive confirm/undo, `color-scheme` + theme-color, `Intl` formatting, `min-width: 0`/line-clamp, image dimensions + lazy loading, `touch-action`, `overscroll-behavior`, tap highlight, typeset punctuation).
+- `knowledge/domains/ui-mobile.md` (+6%): a 200% text pass (rem/em, min-height + padding, two-line labels, safety copy never truncated, ≥48dp in dense rows), 3–5 bottom-tab destinations, and "don't assume dark-first for low light or older users".
+- `knowledge/core/anti-slop.md`: tell #20 — a caption under every image; copy fix — the first screen carries one falsifiable fact, not an adjective. `knowledge/core/typography.md`: typeset punctuation (real ellipsis, curly quotes, number–unit no-break space). `SKILL.md` gains the matching GATE line, an EXECUTE material-budget line, and Never-list #17. `SOURCES.md` credits `web-design-guidelines (Vercel)` and records the design-taste-frontend 2.5.1 / emil additions.
+- Growth citations (CONTRIBUTING rule 6): `ui-web.md` +20% cites `learnings/ui-web.md` 2026-12-16 and `learnings/poster-banner.md` 2026-12-16; `motion.md` +10% cites `learnings/poster-banner.md` 2026-12-16 and the Vercel Web Interface Guidelines source.
+- Three new learnings: `learnings/ui-web.md` (consent ledger), `learnings/poster-banner.md` (measured text budget), `learnings/icon.md` (brief-named gear).
+
+**Portfolio and bookkeeping**
+- 12 → 15 works: `examples/sleep-study/`, `examples/run-the-river/` and `examples/ledgerline-icons/` each ship a README, three DEAL directions + deal sheet, and renders at delivery size; examples/README.md, both main READMEs, `community/featured.json` and ROADMAP carry the new count.
+
 ## Unreleased — the last two domains, and a count that stopped lying (2026-12-14)
 
 **Learned — about coverage you can finish**

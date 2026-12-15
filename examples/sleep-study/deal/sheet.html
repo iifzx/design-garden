@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sleep study — DEAL sheet</title>
+<style>
+  :root{--paper:#EEF2EE;--ink:#15211F;--dim:#4C5D58;--line:#C3CEC8;--teal:#1B5E58;--warm:#8F5518}
+  *{box-sizing:border-box;margin:0}
+  body{width:1440px;height:900px;background:var(--paper);color:var(--ink);overflow:hidden;
+    font:400 15px/1.5 "Public Sans",system-ui,sans-serif;padding:52px 64px}
+  .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px}
+  h1{font:500 32px/1.1 "Newsreader",Georgia,serif;letter-spacing:-.01em}
+  .head .meta{font:400 13px/1.5 ui-monospace,monospace;color:var(--dim);text-align:right}
+  .grid{display:grid;grid-template-columns:300px 320px 320px 320px;gap:24px;margin-top:28px}
+  .brief p{font-size:15px;line-height:1.55;margin-bottom:12px}
+  .brief .label{font:600 12px/1 ui-monospace,monospace;letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-bottom:8px}
+  .brief .pick{font-size:14px;line-height:1.5;color:var(--ink);border-left:2px solid var(--teal);padding-left:12px;margin-top:18px}
+  figure{margin:0}
+  figure img{display:block;width:320px;height:200px;border:1px solid var(--line);background:#fff;object-fit:cover;object-position:top left}
+  figcaption{margin-top:10px;font:400 13px/1.45 ui-monospace,monospace;color:var(--dim)}
+  figcaption b{display:block;font:600 15px/1.3 "Public Sans",sans-serif;color:var(--ink);margin-bottom:3px}
+  .foot{position:absolute;left:64px;right:64px;bottom:40px;display:flex;justify-content:space-between;
+    font:400 12.5px/1.4 ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1>Sleep study — three directions</h1>
+    <div class="meta">DEAL · recruitment page, ui-web<br>1440 × 900 first screens · built before the page</div>
+  </div>
+
+  <div class="grid">
+    <div class="brief">
+      <div class="label">The brief</div>
+      <p>A university sleep centre recruits tired adults aged 40–65. An ethics board requires that time commitment, compensation and the right to withdraw carry exactly the same visual weight as the benefits — and the page must not read like a drug advertisement.</p>
+      <p>The question the deal answers: where should the consent facts sit — <em>beside</em> the promise, <em>under</em> the night chart, or <em>behind</em> a screening form?</p>
+      <div class="pick"><b>Chosen: A · Consent ledger.</b> The five ethics facts become one ruled band of five equal cells at the fold — equal weight is the layout idea itself. B's dark ground flirts with gadget gloss; C makes facts a footnote under an intake gate.</div>
+    </div>
+
+    <figure>
+      <img src="direction-1-consent-ledger-1440x900.png" alt="Direction A: serif headline over a ruled five-cell band of study facts">
+      <figcaption><b>A · Consent ledger</b>Warm Newsreader headline, five equal fact cells. Withdrawal sits as a peer of €600.<br>Chosen.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="direction-2-night-chart-1440x900.png" alt="Direction B: dark navy page with an 84-night bar strip and amber visit ticks">
+      <figcaption><b>B · Night chart</b>Dark ground, 84 nightly blocks, four amber visit ticks.<br>Rejected: reads as a sleep-gadget ad; large dead band.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="direction-3-screener-1440x900.png" alt="Direction C: centered single column with a five-question eligibility panel first">
+      <figcaption><b>C · The screener</b>Form-first column, five yes/no rows in a tinted panel.<br>Rejected: facts shrink to a footnote under an intake gate.</figcaption>
+    </figure>
+  </div>
+
+  <div class="foot">
+    <span>design-garden · examples/sleep-study/deal/</span>
+    <span>Direction A promoted; final page builds the ledger into the recruitment page.</span>
+  </div>
+</body>
+</html>

@@ -43,6 +43,7 @@ updated: 2026-11-16
 - No font below 400 weight at small sizes (thin strokes break on low-DPI); body ≥16px web, ≥14px absolute floor with justification, ≥24px projected.
 - Faux styles are failures: `font-synthesis: none` when the family lacks the weight; never fake italic CJK (use weight, 楷体, or `text-emphasis`).
 - Fonts-as-art: on posters and art canvases, typography may come ONTO the canvas as image (cropped, outlined, textured) — thin weights 200–300 for art labels, but never below 400 for reading text.
+- Punctuation is typeset, not typed: real ellipsis "…", curly quotes, and a no-break space between a number and its unit (`5 kg`, `20 %`, `€600`).
 
 ## CJK specifics (Chinese/Japanese/Korean)
 

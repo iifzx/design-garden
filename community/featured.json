@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "note": "Curated project outputs. These are real examples produced by design-garden's own workflow; they are gallery exhibits, not community submissions and not votes.",
   "items": [
     {
@@ -121,6 +121,51 @@
       "credit": "Doubao",
       "note": "10 镜正好 30.0 秒，单一 match cut on light，附 9:16 静帧兜底。",
       "noteEn": "Ten shots totalling 30.0s, one match-cut grammar, with a 9:16 reduced-motion still."
+    },
+    {
+      "id": "sleep-study",
+      "title": "睡眠研究招募页",
+      "titleEn": "Sleep-study recruitment page",
+      "type": "网页",
+      "typeEn": "Web page",
+      "tags": ["consent", "forms", "accessibility"],
+      "image": "examples/images/sleep-study-hero.png",
+      "width": 1440,
+      "height": 900,
+      "source": "examples/sleep-study/index.html",
+      "credit": "Doubao",
+      "note": "五格等权的知情事实带；不合格不是判决，错误摘要接管焦点。",
+      "noteEn": "Five equal-weight consent facts at the fold; an ineligible result explains itself without judging, and the error summary takes focus."
+    },
+    {
+      "id": "run-the-river",
+      "title": "Run the River 马拉松三尺寸横幅",
+      "titleEn": "Run the River — three-ratio banner set",
+      "type": "横幅",
+      "typeEn": "Banner set",
+      "tags": ["banner", "300×250", "160×600", "1920×700"],
+      "image": "examples/images/run-the-river-hero.png",
+      "width": 1920,
+      "height": 700,
+      "source": "examples/run-the-river/index.html",
+      "credit": "Doubao",
+      "note": "一条河道按比例重弯三次；300×250 文字占比实测 17.4%。",
+      "noteEn": "One river ribbon re-bent for three ratios; 300×250 text coverage measured at 17.4%."
+    },
+    {
+      "id": "ledgerline-icons",
+      "title": "Ledgerline 仪表盘图标",
+      "titleEn": "Ledgerline dashboard icons",
+      "type": "图标",
+      "typeEn": "Icon set",
+      "tags": ["icon", "24px", "stroke", "16px"],
+      "image": "examples/images/ledgerline-icons-sheet.png",
+      "width": 1440,
+      "height": 900,
+      "source": "examples/ledgerline-icons/icon-sheet.html",
+      "credit": "Doubao",
+      "note": "六枚 1.5px 描边图标，齿轮按简报保留，附全部 15 组 16px 成对测试。",
+      "noteEn": "Six 1.5px outline glyphs, the cog kept as the brief names it, with all 15 pairs tested at 16px."
     }
   ]
 }

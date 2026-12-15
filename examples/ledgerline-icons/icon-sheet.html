@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledgerline icons — verification sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F5F6F4;--card:#FFFFFF;--ink:#121A19;--dim:#55625F;--line:#CBD2CF;--accent:#0B6B66}
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{background:var(--paper);color:var(--ink);font:400 14px/1.45 "Archivo",system-ui,sans-serif;padding:34px 48px 0}
+  .i{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:square;stroke-linejoin:miter;flex:none}
+  header{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  h1{font:700 27px/1.1 "Archivo",sans-serif;letter-spacing:-.01em}
+  h1 span{font-weight:500;color:var(--dim)}
+  .meta{font:500 12px/1.5 ui-monospace,monospace;color:var(--dim);text-align:right}
+  h2{font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+  .cols{display:grid;grid-template-columns:876px 1fr;gap:36px;margin-top:20px}
+  .big{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:14px 0 10px;display:flex;flex-direction:column;align-items:center;gap:8px}
+  .tile .i{width:88px;height:88px}
+  .tile b{font:600 12.5px/1 ui-monospace,monospace}
+  .mid{display:grid;grid-template-columns:1fr 372px;gap:26px;margin-top:30px}
+  .pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:0 18px}
+  .pair{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+  .pair .sw{display:flex;gap:3px;align-items:center;width:44px;justify-content:center}
+  .pair .i{width:16px;height:16px}
+  .pair span{font:500 11.5px/1.2 ui-monospace,monospace;color:var(--dim)}
+  .mock{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:12px 14px}
+  .mock h3{font:600 11px/1 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+  .side-row{display:flex;align-items:center;gap:10px;padding:5px 8px;border-radius:2px;font:500 14px/1 "Archivo",sans-serif}
+  .side-row .i{width:24px;height:24px}
+  .side-row.on{background:#E4EEEC;color:#0B4B47;font-weight:600}
+  .side-row:not(.on){color:#2B3533}
+  .tbl{margin-top:10px}
+  .tr{display:flex;align-items:center;gap:8px;padding:6px 2px;border-bottom:1px solid var(--line);font:500 12.5px/1.2 ui-monospace,monospace}
+  .tr .i{width:16px;height:16px;color:#2B3533}
+  .tr .grow{flex:1}
+  .tr b{font-weight:700}
+  .optics{font-size:12.5px;line-height:1.5;color:#2B3533}
+  .optics li{margin:0 0 4px 14px}
+  .keys{display:flex;gap:22px;align-items:flex-end;margin-top:26px;padding-top:16px;border-top:1px solid var(--line)}
+  .key{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .key svg{width:60px;height:60px;color:var(--ink)}
+  .key .kl{fill:none;stroke:#AEBAB6;stroke-width:.5}
+  .key .i{stroke-width:1}
+  .key span{font:500 10.5px/1.2 ui-monospace,monospace;color:var(--dim);text-align:center}
+  .keys .note{font-size:12px;line-height:1.5;color:var(--dim);max-width:300px;padding-bottom:2px}
+  .spec{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font:500 11.5px/1.4 ui-monospace,monospace;color:#2B3533;margin-bottom:18px}
+  .spec b{color:var(--dim);font-weight:500}
+  table{width:100%;border-collapse:collapse;font:500 12px/1.35 "Archivo",sans-serif}
+  th{font:600 10.5px/1 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--dim);text-align:left;padding:0 6px 5px 0;border-bottom:1px solid var(--ink)}
+  td{padding:6px 6px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  td:first-child{width:26px}
+  td .i{width:16px;height:16px;display:block;margin-top:1px}
+  td code{font:500 11.5px/1.3 ui-monospace,monospace}
+  footer{position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font:500 11.5px/1.4 ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);padding-top:9px}
+</style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="p-portfolio" viewBox="0 0 24 24"><path d="M20 12A8 8 0 1 1 12 4V12Z"/><path d="M14 10V2A8 8 0 0 1 22 10Z"/></symbol>
+    <symbol id="p-transactions" viewBox="0 0 24 24"><path d="M3 9H21"/><path d="M17 5L21 9L17 13"/><path d="M21 15H3"/><path d="M7 11L3 15L7 19"/></symbol>
+    <symbol id="p-invoices" viewBox="0 0 24 24"><path d="M4 3H13L19 9V21H4Z"/><path d="M13 3V9H19"/><path d="M8 13H15"/><path d="M8 17H12"/></symbol>
+    <symbol id="p-forecasts" viewBox="0 0 24 24"><path d="M3.5 17.5L9.5 11.5L13.5 15L20.5 8"/><path d="M15.5 8H20.5V13"/></symbol>
+    <symbol id="p-alerts" viewBox="0 0 24 24"><path d="M6 16V11A6 6 0 0 1 18 11V16L19.5 18.5H4.5Z"/><path d="M10 21.2A2.2 2.2 0 0 0 14 21.2"/></symbol>
+    <symbol id="p-settings" viewBox="0 0 24 24"><path d="M10.21 5.34L10.57 2.10L13.43 2.10L13.79 5.34L15.45 6.02L17.99 3.99L20.01 6.01L17.98 8.55L18.66 10.21L21.90 10.57L21.90 13.43L18.66 13.79L17.98 15.45L20.01 17.99L17.99 20.01L15.45 17.98L13.79 18.66L13.43 21.90L10.57 21.90L10.21 18.66L8.55 17.98L6.01 20.01L3.99 17.99L6.02 15.45L5.34 13.79L2.10 13.43L2.10 10.57L5.34 10.21L6.02 8.55L3.99 6.01L6.01 3.99L8.55 6.02Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </svg>
+
+  <header>
+    <h1>Ledgerline · dashboard icons <span>— six glyphs, one stroke, one grid</span></h1>
+    <div class="meta">icon-02 · 24px grid · 1.5px stroke · currentColor<br>Doubao · 2026-12-16 · design-garden</div>
+  </header>
+
+  <div class="cols">
+    <main>
+      <h2>At 88px — silhouette and interior detail</h2>
+      <div class="big">
+        <div class="tile"><svg class="i"><use href="#p-portfolio"/></svg><b>portfolio</b></div>
+        <div class="tile"><svg class="i"><use href="#p-transactions"/></svg><b>transactions</b></div>
+        <div class="tile"><svg class="i"><use href="#p-invoices"/></svg><b>invoices</b></div>
+        <div class="tile"><svg class="i"><use href="#p-forecasts"/></svg><b>forecasts</b></div>
+        <div class="tile"><svg class="i"><use href="#p-alerts"/></svg><b>alerts</b></div>
+        <div class="tile"><svg class="i"><use href="#p-settings"/></svg><b>settings</b></div>
+      </div>
+
+      <div class="mid">
+        <div>
+          <h2>16px pair test — all 15 pairs, unmagnified</h2>
+          <div class="pairs" id="pairs"></div>
+        </div>
+        <div>
+          <h2>Where they live</h2>
+          <div class="mock">
+            <h3>Sidebar · 24px, meaningful</h3>
+            <div class="side-row on"><svg class="i"><use href="#p-portfolio"/></svg>Portfolio</div>
+            <div class="side-row"><svg class="i"><use href="#p-transactions"/></svg>Transactions</div>
+            <div class="side-row"><svg class="i"><use href="#p-invoices"/></svg>Invoices</div>
+            <div class="side-row"><svg class="i"><use href="#p-forecasts"/></svg>Forecasts</div>
+            <div class="side-row"><svg class="i"><use href="#p-alerts"/></svg>Alerts</div>
+            <div class="side-row"><svg class="i"><use href="#p-settings"/></svg>Settings</div>
+          </div>
+          <div class="mock tbl">
+            <h3>Table rows · 16px, decorative next to text</h3>
+            <div class="tr"><svg class="i"><use href="#p-invoices"/></svg><span class="grow">INV-2041 · Northwind</span><b>€4,120</b></div>
+            <div class="tr"><svg class="i"><use href="#p-alerts"/></svg><span class="grow">Overdue 14 days</span><b>2</b></div>
+            <div class="tr"><svg class="i"><use href="#p-forecasts"/></svg><span class="grow">Q4 projected</span><b>€71,300</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="keys">
+        <div class="key">
+          <svg viewBox="0 0 24 24"><rect class="kl" x="2" y="2" width="20" height="20"/><svg class="i" x="0" y="0" width="24" height="24"><use href="#p-portfolio"/></svg></svg>
+          <span>square 20×20<br>portfolio</span>
+        </div>
+        <div class="key">
+          <svg viewBox="0 0 24 24"><circle class="kl" cx="12" cy="12" r="10"/><svg class="i" x="0" y="0" width="24" height="24"><use href="#p-settings"/></svg></svg>
+          <span>circle Ø20<br>settings</span>
+        </div>
+        <div class="key">
+          <svg viewBox="0 0 24 24"><rect class="kl" x="4" y="2" width="16" height="20"/><svg class="i" x="0" y="0" width="24" height="24"><use href="#p-invoices"/></svg></svg>
+          <span>portrait 16×20<br>invoices</span>
+        </div>
+        <div class="key">
+          <svg viewBox="0 0 24 24"><rect class="kl" x="2" y="4" width="20" height="16"/><svg class="i" x="0" y="0" width="24" height="24"><use href="#p-transactions"/></svg></svg>
+          <span>landscape 20×16<br>transactions</span>
+        </div>
+        <div class="key">
+          <svg viewBox="0 0 24 24"><rect class="kl" x="2" y="2" width="20" height="20"/><line class="kl" x1="12" y1="2" x2="12" y2="22"/><line class="kl" x1="2" y1="12" x2="22" y2="12"/><svg class="i" x="0" y="0" width="24" height="24"><use href="#p-forecasts"/></svg></svg>
+          <span>diagonal keyline<br>forecasts</span>
+        </div>
+        <p class="note">Every glyph is drawn inside the 20px live area (2–22). Keyline shapes here are guides only — none ships in the SVG files. Circle and diagonal forms (settings, forecasts) sit a hair outside the square's optical weight.</p>
+      </div>
+    </main>
+
+    <aside>
+      <h2>Specification</h2>
+      <div class="spec">
+        <span><b>viewBox</b> 0 0 24 24</span><span><b>files</b> svg/*.svg</span>
+        <span><b>live area</b> 2–22 (20px)</span><span><b>stroke</b> 1.5 (1px at 16)</span>
+        <span><b>caps / joins</b> square, miter</span><span><b>paint</b> currentColor</span>
+        <span><b>coords</b> ≤ 2 decimals</span><span><b>naming</b> by concept</span>
+      </div>
+
+      <h2>Accessible names</h2>
+      <table>
+        <thead><tr><th></th><th>Name</th><th>Decorative / meaningful</th></tr></thead>
+        <tbody>
+          <tr><td><svg class="i"><use href="#p-portfolio"/></svg></td><td><code>Portfolio</code></td><td>Meaningful as the nav item's icon when the label is visually hidden; <b>decorative</b> beside the visible “Portfolio” label.</td></tr>
+          <tr><td><svg class="i"><use href="#p-transactions"/></svg></td><td><code>Transactions</code></td><td>Decorative in the sidebar; <b>meaningful</b> as the leading icon of a table row only if the row also says “transactions” in text.</td></tr>
+          <tr><td><svg class="i"><use href="#p-invoices"/></svg></td><td><code>Invoices</code></td><td>Decorative in table rows (the invoice number carries the meaning); meaningful on an empty state with no text.</td></tr>
+          <tr><td><svg class="i"><use href="#p-forecasts"/></svg></td><td><code>Forecasts</code></td><td>Decorative beside “Q4 projected”; meaningful when it marks a projected column header with an <code>aria-label</code>.</td></tr>
+          <tr><td><svg class="i"><use href="#p-alerts"/></svg></td><td><code>Alerts</code></td><td>Meaningful on the alert count badge (pair with a count in text); decorative inside the Alerts nav row label.</td></tr>
+          <tr><td><svg class="i"><use href="#p-settings"/></svg></td><td><code>Settings</code></td><td>Meaningful for the icon-only settings button (<code>aria-label="Settings"</code>); decorative beside the visible label.</td></tr>
+        </tbody>
+      </table>
+
+      <h2 style="margin-top:22px">Optical notes</h2>
+      <ul class="optics">
+        <li><b>portfolio</b> — the top-right quarter is lifted 2px outward so the gap survives a 1px stroke at 16px; the wedge corner sits at (14,10), not on the arc centre.</li>
+        <li><b>transactions</b> — the two arrows are mirrored across y=12 and separated by 6px, so they never fuse at 16px.</li>
+        <li><b>alerts</b> — the clapper arc hangs 2.2px below the rim; the rim flares 1.5px wider than the body to read as a bell, not a dome.</li>
+        <li><b>settings</b> — 8 teeth, tip radius 10, root 6.9: the 15° gaps stay open at 16px where a 10-tooth cog closes up.</li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer>
+    <span>design-garden · examples/ledgerline-icons/ · svg/portfolio … svg/settings</span>
+    <span>Pairs render at exactly 16×16 CSS px — no scaling of the 24px grid by hand.</span>
+  </footer>
+
+<script>
+  const ids = ["portfolio","transactions","invoices","forecasts","alerts","settings"];
+  const host = document.getElementById("pairs");
+  let html = "";
+  for (let a = 0; a < ids.length; a++) for (let b = a + 1; b < ids.length; b++) {
+    html += `<div class="pair"><span class="sw"><svg class="i"><use href="#p-${ids[a]}"/></svg><svg class="i"><use href="#p-${ids[b]}"/></svg></span><span>${ids[a]} · ${ids[b]}</span></div>`;
+  }
+  host.innerHTML = html;
+</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ledgerline icons — deal C · gauge &amp; badge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F5F6F4;--card:#FFFFFF;--ink:#121A19;--dim:#55625F;--line:#CBD2CF;--accent:#0B6B66}
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{background:var(--paper);color:var(--ink);font:400 14px/1.45 "Archivo",system-ui,sans-serif;padding:40px 60px 0}
+  .i{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:square;stroke-linejoin:miter;flex:none}
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:12px}
+  h1{font:700 26px/1.1 "Archivo",sans-serif;letter-spacing:-.01em}
+  .meta{font:500 12px/1.5 ui-monospace,monospace;color:var(--dim);text-align:right}
+  .label{font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin:26px 0 10px}
+  .row{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:18px 0 12px;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .tile .i{width:72px;height:72px}
+  .tile b{font:600 12.5px/1 ui-monospace,monospace}
+  .bottom{display:grid;grid-template-columns:470px 1fr;gap:48px;margin-top:30px;align-items:start}
+  .huge{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .huge .tile{padding:26px 0 14px}
+  .huge .tile .i{width:150px;height:150px}
+  .why .k{font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+  .small{display:flex;gap:20px;align-items:center;margin-bottom:10px}
+  .small .i{width:18px;height:18px}
+  .small span{font:500 12px/1.35 ui-monospace,monospace;color:var(--dim);margin-left:30px;max-width:560px}
+  .band{position:absolute;left:60px;right:60px;bottom:34px;border-top:1px solid var(--line);padding-top:16px;display:flex;gap:40px;align-items:baseline}
+  .band b{font:700 17px/1.3 "Archivo",sans-serif;white-space:nowrap}
+  .band b em{font-style:normal;font-weight:600;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);background:#E1E5E2;padding:4px 7px;border-radius:2px;margin-left:8px;vertical-align:2px}
+  .band p{font-size:14px;line-height:1.55;color:#22302F;max-width:840px}
+</style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="p-portfolio" viewBox="0 0 24 24"><path d="M20 12A8 8 0 1 1 12 4V12Z"/><path d="M14 10V2A8 8 0 0 1 22 10Z"/></symbol>
+    <symbol id="p-transactions" viewBox="0 0 24 24"><path d="M3 9H21"/><path d="M17 5L21 9L17 13"/><path d="M21 15H3"/><path d="M7 11L3 15L7 19"/></symbol>
+    <symbol id="p-invoices" viewBox="0 0 24 24"><path d="M4 3H13L19 9V21H4Z"/><path d="M13 3V9H19"/><path d="M8 13H15"/><path d="M8 17H12"/></symbol>
+    <symbol id="p-forecasts-c" viewBox="0 0 24 24"><path d="M4 18A9 9 0 0 1 20 18"/><path d="M12 18L15.6 11.4"/><circle cx="12" cy="18" r="1.3"/></symbol>
+    <symbol id="p-alerts-c" viewBox="0 0 24 24"><circle cx="11" cy="13" r="7"/><circle cx="18.5" cy="6" r="3"/></symbol>
+    <symbol id="p-settings" viewBox="0 0 24 24"><path d="M10.21 5.34L10.57 2.10L13.43 2.10L13.79 5.34L15.45 6.02L17.99 3.99L20.01 6.01L17.98 8.55L18.66 10.21L21.90 10.57L21.90 13.43L18.66 13.79L17.98 15.45L20.01 17.99L17.99 20.01L15.45 17.98L13.79 18.66L13.43 21.90L10.57 21.90L10.21 18.66L8.55 17.98L6.01 20.01L3.99 17.99L6.02 15.45L5.34 13.79L2.10 13.43L2.10 10.57L5.34 10.21L6.02 8.55L3.99 6.01L6.01 3.99L8.55 6.02Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </svg>
+
+  <header>
+    <h1>Ledgerline icons — deal C: gauge &amp; badge</h1>
+    <div class="meta">DEAL · icon-02 · six glyphs, 24px grid, 1.5px stroke<br>1440 × 900 · the two contested glyphs drawn first</div>
+  </header>
+
+  <div class="label">The whole set at 72px — the two dealt glyphs sit among the four that were never in doubt</div>
+  <div class="row">
+    <div class="tile"><svg class="i"><use href="#p-portfolio"/></svg><b>portfolio</b></div>
+    <div class="tile"><svg class="i"><use href="#p-transactions"/></svg><b>transactions</b></div>
+    <div class="tile"><svg class="i"><use href="#p-invoices"/></svg><b>invoices</b></div>
+    <div class="tile"><svg class="i"><use href="#p-forecasts-c"/></svg><b>forecasts</b></div>
+    <div class="tile"><svg class="i"><use href="#p-alerts-c"/></svg><b>alerts</b></div>
+    <div class="tile"><svg class="i"><use href="#p-settings"/></svg><b>settings</b></div>
+  </div>
+
+  <div class="bottom">
+    <div>
+      <div class="label" style="margin-top:0">The two dealt glyphs at 150px</div>
+      <div class="huge">
+        <div class="tile"><svg class="i"><use href="#p-forecasts-c"/></svg><b>forecasts</b></div>
+        <div class="tile"><svg class="i"><use href="#p-alerts-c"/></svg><b>alerts</b></div>
+      </div>
+    </div>
+    <div class="why">
+      <div class="k">At 16px, beside their neighbours</div>
+      <div class="small">
+    <svg class="i"><use href="#p-transactions"/></svg><svg class="i"><use href="#p-forecasts-c"/></svg><span>transactions · forecasts — an arc with a needle is a speedometer, and a speedometer means “performance”, not “projection”</span>
+  </div>
+      <div class="small">
+    <svg class="i"><use href="#p-alerts-c"/></svg><svg class="i"><use href="#p-settings"/></svg><span>alerts · settings — a circle with a dot is a badge count, i.e. a state, not an alert concept</span>
+  </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <b>C · Gauge &amp; badge <em>rejected</em></b>
+    <p>Forecasts as a gauge arc with a needle; alerts as a round badge with a dot. The gauge implies a target or a limit the product does not have, and the badge is what you draw when there <i>is</i> an alert — it names the state, not the destination. Both also drift from the set's orthogonals, so they would be the only curved-heavy silhouettes in the sidebar.</p>
+  </div>
+</body>
+</html>

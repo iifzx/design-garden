@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleep study — direction A · Consent ledger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ground:#F2F4F1;
+    --surface:#FBFCFA;
+    --ink:#15211F;
+    --muted:#42534E;
+    --teal:#1B5E58;
+    --rule:#C9D2CC;
+    --warm:#8F5518;
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{background:var(--ground);color:var(--ink);font:400 17px/1.5 "Public Sans",system-ui,sans-serif}
+  .page{width:1440px;height:900px;padding:44px 72px 0;display:flex;flex-direction:column}
+
+  .mast{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:16px;border-bottom:1px solid var(--rule)}
+  .mast .org{font-weight:600;font-size:15px;letter-spacing:.01em}
+  .mast .org span{display:block;font-weight:400;color:var(--muted);font-size:14px;margin-top:2px}
+  .mast .status{font-size:14px;color:var(--muted);text-align:right}
+  .mast .status b{display:inline-block;color:var(--warm);font-weight:600}
+
+  .hero{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:start;padding-top:38px}
+  h1{font:500 72px/1.03 "Newsreader",Georgia,serif;letter-spacing:-.02em;max-width:860px}
+  .lead{margin-top:20px;font-size:20px;line-height:1.45;color:var(--muted);max-width:620px}
+  .cta{display:inline-flex;align-items:center;margin-top:26px;min-height:52px;padding:0 26px;border-radius:6px;
+    background:var(--teal);color:#fff;font-weight:600;font-size:17px;text-decoration:none}
+
+  .consent{background:var(--surface);border:1px solid var(--rule);border-radius:2px;padding:22px 24px}
+  .consent h2{font:600 14px/1.3 "Public Sans",sans-serif;color:var(--muted);margin-bottom:10px}
+  .consent p{font:500 23px/1.3 "Newsreader",Georgia,serif}
+  .consent .sig{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);font-size:14.5px;color:var(--muted)}
+
+  .ledger{display:grid;grid-template-columns:repeat(5,1fr);margin-top:44px;border-top:2px solid var(--ink)}
+  .ledger div{padding:18px 22px 4px 0;border-right:1px solid var(--rule)}
+  .ledger div:last-child{border-right:0;padding-right:0}
+  .ledger .k{font:600 15px/1.3 "Public Sans",sans-serif;color:var(--teal);margin-bottom:8px}
+  .ledger .v{font:500 34px/1.05 "Newsreader",Georgia,serif;letter-spacing:-.01em}
+  .ledger .d{margin-top:8px;font-size:14.5px;line-height:1.4;color:var(--muted)}
+  .ledger .last .k{color:var(--warm)}
+
+  .below{margin-top:auto;padding:20px 0 26px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;
+    font-size:14.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast">
+    <div class="org">University Sleep Research Centre<span>Research study · not a treatment service</span></div>
+    <div class="status"><b>Recruiting now</b> · closes [date]</div>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Adults 40–65 with mild sleep apnea</h1>
+      <p class="lead">A 12-week study of a new mandibular advancement device. Here is exactly what taking part asks of you — and how to stop if you change your mind.</p>
+      <a class="cta" href="#check">Check whether it may suit you</a>
+    </div>
+    <aside class="consent" aria-label="Consent summary">
+      <h2>Before you read on</h2>
+      <p>Taking part is voluntary. You can withdraw at any time, without giving a reason.</p>
+      <p class="sig">A full written information sheet is posted to you before Visit 1.</p>
+    </aside>
+  </div>
+
+  <div class="ledger" aria-label="The study at a glance">
+    <div><div class="k">Length</div><div class="v">12 weeks</div><div class="d">Device every night, plus a short sleep diary.</div></div>
+    <div><div class="k">Clinic visits</div><div class="v">4 visits</div><div class="d">Screening, fitting, week 6, week 12.</div></div>
+    <div><div class="k">Compensation</div><div class="v">Up to €600</div><div class="d">For your time and travel.</div></div>
+    <div><div class="k">Parking</div><div class="v">Free</div><div class="d">At every clinic visit.</div></div>
+    <div class="last"><div class="k">Withdrawal</div><div class="v">Any time</div><div class="d">Stop without giving a reason.</div></div>
+  </div>
+
+  <div class="below">
+    <span>What the study tests · Who it is for · Check your eligibility · Questions</span>
+    <span>Direction A · Consent ledger</span>
+  </div>
+</div>
+</body>
+</html>

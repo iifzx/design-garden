@@ -2,7 +2,7 @@
 id: icon
 kind: learning
 status: local
-updated: 2026-11-16
+updated: 2026-12-16
 ---
 
 # Learnings — icon
@@ -10,6 +10,12 @@ updated: 2026-11-16
 Field notes recorded while working on icon-set tasks. Newest first. See `learnings/_TEMPLATE.md` for the schema.
 
 ## Entries
+
+### 2026-12-16 | brief names the gear: make it legible instead of swapping to sliders
+- Situation: icon-02 says "gear for settings"; a cog outline generated with mid-root points ran 40 points / 393 chars and its 15° gaps close at 16px if the root radius dips
+- Move: dropped the mid-root points → 32 points, tip radius 10, root 6.9, 15° gaps; checked in the settings·alerts 16px pair; brief naming a metaphor overrides the 2026-11-16 sliders habit
+- Pitfall: an exploded pie slice hinged at the arc centre closes against the body at 16px — lift the wedge 2px out (corner at 14,10) so the gap survives a 1px stroke
+- Confidence: one-off
 
 ### 2026-11-16 | settings icon: gear vs sliders in a low-density set
 - Situation: classic gear glyph needs 2 circles + 8 tick marks (density 2) — beside a set of density-1/1.5 glyphs it became the loudest icon in the nav

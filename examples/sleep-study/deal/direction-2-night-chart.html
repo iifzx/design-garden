@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleep study — direction B · Night chart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0F1928;
+    --night-2:#18263B;
+    --mist:#E9EEF3;
+    --dim:#9FB0C1;
+    --dawn:#E6B36E;
+    --line:rgba(233,238,243,.18);
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1440px;height:900px;overflow:hidden}
+  body{background:var(--night);color:var(--mist);font:400 17px/1.5 "Instrument Sans",system-ui,sans-serif}
+  .page{width:1440px;height:900px;padding:44px 72px;display:flex;flex-direction:column}
+
+  .mast{display:flex;justify-content:space-between;align-items:baseline;font:500 14px/1.4 "IBM Plex Mono",monospace;color:var(--dim);
+    padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .mast b{color:var(--mist);font-weight:500}
+
+  .hero{padding-top:52px;max-width:1080px}
+  h1{font:600 86px/0.98 "Instrument Sans",sans-serif;letter-spacing:-.035em}
+  h1 em{font-style:normal;color:var(--dawn)}
+  .lead{margin-top:22px;font-size:21px;line-height:1.45;color:var(--dim);max-width:640px}
+
+  .band{margin-top:56px;position:relative;height:210px}
+  .band .cap{display:flex;justify-content:space-between;font:500 13px/1.4 "IBM Plex Mono",monospace;color:var(--dim);margin-bottom:10px}
+  .nights{display:flex;gap:4px;align-items:flex-end;height:88px}
+  .nights i{display:block;flex:1;background:var(--night-2);border-radius:3px 3px 0 0;height:30px}
+  .nights i.visit{background:var(--dawn);height:88px}
+  .nights i:nth-child(7n+1){height:42px}
+  .visits{position:relative;height:56px;margin-top:8px}
+  .visits span{position:absolute;top:0;font:500 13px/1.3 "IBM Plex Mono",monospace;color:var(--dim);transform:translateX(-2px)}
+  .visits span b{display:block;color:var(--mist);font-weight:500}
+
+  .facts{display:flex;gap:44px;margin-top:auto;padding:22px 0 8px;border-top:1px solid var(--line)}
+  .facts div{flex:1}
+  .facts .v{font:600 30px/1.1 "Instrument Sans",sans-serif;letter-spacing:-.02em}
+  .facts .d{margin-top:6px;font-size:14.5px;color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mast">
+    <span><b>University Sleep Research Centre</b> · study of a mandibular advancement device</span>
+    <span>Direction B · Night chart</span>
+  </div>
+
+  <div class="hero">
+    <h1>Twelve weeks <em>of nights</em>, paced by four visits.</h1>
+    <p class="lead">For adults 40–65 with mild sleep apnea. Each block below is one night with the device — 84 in total. You may withdraw at any time.</p>
+  </div>
+
+  <div class="band" aria-hidden="true">
+    <div class="cap"><span>84 nights · one block per night</span><span>amber = clinic visit</span></div>
+    <div class="nights">
+      <i class="visit"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i class="visit"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i class="visit"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i class="visit"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="visits">
+      <span style="left:0"><b>Visit 1</b>Screening · week 0</span>
+      <span style="left:16.4%"><b>Visit 2</b>Fitting · week 1</span>
+      <span style="left:51.4%"><b>Visit 3</b>Check-in · week 6</span>
+      <span style="left:87.2%"><b>Visit 4</b>Close-out · week 12</span>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div><div class="v">Up to €600</div><div class="d">Compensation for time and travel</div></div>
+    <div><div class="v">Free parking</div><div class="d">At every clinic visit</div></div>
+    <div><div class="v">Sleep diary</div><div class="d">A few lines each morning</div></div>
+    <div><div class="v">Withdraw anytime</div><div class="d">No reason needed</div></div>
+  </div>
+</div>
+</body>
+</html>

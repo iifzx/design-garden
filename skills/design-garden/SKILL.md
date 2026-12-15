@@ -88,7 +88,8 @@ Craft disciplines while building:
 - **One idea per screen.** Boldness in exactly one place (one element at 120%, the rest at 80%); remove one accessory before leaving the house.
 - **Structural elements encode relationships**: rules, numbers, and dividers must say something about the content, not decorate it.
 - **Imagery priority**: user's images → real screenshots captured from the actual product → the product rebuilt in a data slot → CC-licensed photos (credited) → generated stills (on request) → type at full scale. Deletion test: if removing a picture loses no fact, it was decoration.
-- **Copy**: buttons are verb + object ("Save changes", never "Submit" or "Learn more"); the main action reads identically everywhere and appears at most twice per screen; errors state the fix, never apologize; empty states invite; write in the user's language.
+- **Copy**: buttons are verb + object ("Save changes", never "Submit" or "Learn more"); the main action reads identically everywhere and appears at most twice per screen; errors state the fix, never apologize; empty states invite; write in the user's language; the first screen carries one falsifiable fact (a real number, date or time), not an adjective.
+- **Material budget**: match the effects ceiling to the page type — software, gaming and hardware may run a shader, loop or 3D scene; a café, shop, clinic or studio page runs on photography, flat colour, type and real icons, with one photo- or type-led moment. One object never carries the whole page; no caption under every image.
 - **Additions pass three questions**: does it come from this subject's world? does removing it make things clearer or muddier? is it the only star of this screen?
 
 ### 6 · GATE
@@ -102,6 +103,7 @@ Before delivery, run the **universal checklist** plus the **Critique checklist**
 - [ ] ≤2 typefaces, ≤3 weights, scale steps ≥1.25×, body measure 45–75ch
 - [ ] Touch targets ≥44px; focus visible instantly (2px ring + 2px offset)
 - [ ] Motion: transform/opacity only, UI <300ms, exits faster than enters, `prefers-reduced-motion` honored
+- [ ] Hover styling only behind `@media (hover: hover) and (pointer: fine)`; reduced motion drops movement but keeps explanatory fades; loops >5s have a pause control
 - [ ] Colors via tokens at 60–70% base / 20–30% secondary / 5–10% accent; text is never pure #000
 - [ ] No invented metrics, testimonials, or logo walls; every claim provable
 - [ ] Imagery passes the deletion test; no default AI aesthetics (see anti-slop)
@@ -176,6 +178,7 @@ These read as AI-generated on sight. The full catalog with fixes lives in `knowl
 14. Scroll-jacking, parallax on text, fade-up on every section, hover-only information.
 15. Fake testimonials, fake send buttons, fake product screenshots.
 16. One duration for every transition.
+17. A caption under every image explaining what it is; rows of identical stat blocks standing in for a fact.
 
 ## Working with your environment
 

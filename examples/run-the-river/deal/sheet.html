@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Run the River — DEAL sheet</title>
+<style>
+  :root{--paper:#F4F5F2;--ink:#0B1414;--dim:#4B5B59;--line:#C8D0CD;--teal:#0E7C7B;--orange:#F2542D}
+  *{box-sizing:border-box;margin:0}
+  body{width:1440px;height:900px;background:var(--paper);color:var(--ink);overflow:hidden;
+    font:400 15px/1.5 "Archivo",system-ui,sans-serif;padding:46px 60px}
+  .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px}
+  h1{font:800 36px/1.05 "Big Shoulders Display",Impact,sans-serif;letter-spacing:.01em}
+  .head .meta{font:500 13px/1.5 ui-monospace,monospace;color:var(--dim);text-align:right}
+  .main{display:grid;grid-template-columns:340px 1fr;gap:40px;margin-top:22px}
+  .brief .label{font:600 12px/1 ui-monospace,monospace;letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-bottom:8px}
+  .brief p{font-size:14.5px;line-height:1.55;margin-bottom:11px}
+  .brief .pick{font-size:14px;line-height:1.5;border-left:2px solid var(--teal);padding-left:12px;margin-top:14px}
+  .dir{display:grid;grid-template-columns:296px 1fr;gap:22px;align-items:start;padding:13px 0;border-bottom:1px solid var(--line)}
+  .dir:first-child{padding-top:0}
+  .dir:last-child{border-bottom:0}
+  .dir img{display:block;width:296px;height:185px;border:1px solid var(--line);background:#fff}
+  .dir h3{font:700 19px/1.25 "Archivo",sans-serif;margin-bottom:5px}
+  .dir h3 span{display:inline-block;margin-left:8px;vertical-align:2px;font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;padding:4px 7px;border-radius:2px}
+  .dir.ok h3 span{background:var(--teal);color:#fff}
+  .dir.no h3 span{background:#E1E5E2;color:var(--dim)}
+  .dir p{font-size:14px;line-height:1.5;color:#22302F;max-width:520px}
+  .dir p b{font-weight:600}
+  .foot{position:absolute;left:60px;right:60px;bottom:30px;display:flex;justify-content:space-between;
+    font:400 12.5px/1.4 ui-monospace,monospace;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+  <div class="head">
+    <h1>Run the River — three art directions</h1>
+    <div class="meta">DEAL · three-size banner set, poster-banner<br>1440 × 900 · one art direction, re-composed per ratio</div>
+  </div>
+
+  <div class="main">
+    <div class="brief">
+      <div class="label">The brief</div>
+      <p>City marathon, early-bird registration closing May 31. Three sizes: 300×250 (lead asset), 160×600 skyscraper, 1920×700 web hero. Approved copy only: “Run the River” / “26.2 miles. One morning.” / “Register now”, plus one extra sentence on the hero. Teal #0E7C7B and orange #F2542D on white.</p>
+      <p>The deal: what carries the picture when there is no runner photograph and no statistic we are allowed to print — a shape, the type, or a chart?</p>
+      <div class="pick"><b>Chosen: A · River ribbon.</b> One ribbon can re-bend into a corner (300×250), an S (160×600) or a sweep (1920×700) and stay owned. B is type-only and cannot shrink into 300×250 inside the text budget; C would have to invent the course.</div>
+    </div>
+
+    <div>
+      <div class="dir ok">
+        <img src="direction-1-river-ribbon-1440x900.png" alt="Direction A: teal river ribbon with an orange course line sweeping up the right of a white page under a condensed headline">
+        <div>
+          <h3>A · River ribbon <span>chosen</span></h3>
+          <p>A teal ribbon, a sunrise disc and a thin orange course line. Type sits in the white flow; the ribbon is the only large shape. <b>Why it wins:</b> a ribbon is parametric — it can be redrawn as a corner, an S or an arc per ratio without redrawing the idea, and it needs no photo, no runner and no number we were not given.</p>
+        </div>
+      </div>
+      <div class="dir no">
+        <img src="direction-2-start-line-type-1440x900.png" alt="Direction B: three stacked lines of very large condensed type over an orange start-line bar holding 26.2 and the CTA">
+        <div>
+          <h3>B · Start-line type <span>rejected</span></h3>
+          <p>Type as the whole picture: “Run / the / River” stacked at display scale over an orange start-line bar. <b>Why not:</b> at 300×250 the headline alone eats the 20% text budget, and the bar wants a start time and a distance line — facts the brief never gave us to print.</p>
+        </div>
+      </div>
+      <div class="dir no">
+        <img src="direction-3-elevation-profile-1440x900.png" alt="Direction C: headline above a single teal elevation profile line with kilometre ticks">
+        <div>
+          <h3>C · Elevation profile <span>rejected</span></h3>
+          <p>The race course as an elevation line with kilometre ticks and a finish dot. <b>Why not:</b> every bump and tick is route data we do not have — the direction only works if we invent the course — and at 160px wide the profile flattens into noise.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>design-garden · examples/run-the-river/deal/</span>
+    <span>Direction A promoted; the ribbon's stroke and bend are redrawn per ratio in the three final banners.</span>
+  </div>
+</body>
+</html>

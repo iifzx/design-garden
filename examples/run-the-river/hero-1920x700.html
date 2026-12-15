@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run the River — 1920×700 web hero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Archivo:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --white:#FFFFFF;
+    --teal:#0E7C7B;
+    --teal-ink:#0A3B3A;
+    --orange:#F2542D;
+    --ink:#0B1414;
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1920px;height:700px;overflow:hidden}
+  body{background:var(--white);color:var(--teal-ink);font:500 24px/1.3 "Archivo",system-ui,sans-serif;position:relative}
+  .scene,.scene svg{position:absolute;inset:0;width:1920px;height:700px}
+  .copy{position:absolute;left:96px;top:0;height:700px;width:1060px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  h1{font:800 182px/0.86 "Big Shoulders Display",Impact,"Arial Narrow",sans-serif;color:var(--teal);letter-spacing:.004em;white-space:nowrap}
+  .sub{margin-top:14px;font:600 42px/1.15 "Archivo",sans-serif;color:var(--teal-ink);letter-spacing:-.012em}
+  .extra{margin-top:14px;font:600 23px/1.3 "Archivo",sans-serif;color:#2C5553}
+  .cta{margin-top:34px;display:inline-flex;align-items:center;justify-content:center;height:66px;padding:0 38px;
+    background:var(--orange);color:var(--ink);font:700 25px/1 "Archivo",sans-serif;letter-spacing:-.005em;border-radius:4px;text-decoration:none}
+</style>
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1920 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="1672" cy="186" r="112" fill="#F2542D"/>
+      <path d="M 2000 322 C 1760 300 1560 392 1508 760" stroke="#0E7C7B" stroke-width="176" stroke-linecap="butt"/>
+      <path d="M 2000 360 C 1776 338 1584 430 1532 760" stroke="#F2542D" stroke-width="6" stroke-linecap="butt"/>
+      <path d="M 1838 238 L 1812 410" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="copy">
+    <h1>Run the River</h1>
+    <p class="sub">26.2 miles. One morning.</p>
+    <p class="extra">Early-bird entries close May 31.</p>
+    <a class="cta" href="#register">Register now</a>
+  </div>
+</body>
+</html>

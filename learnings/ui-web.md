@@ -2,7 +2,7 @@
 id: ui-web
 kind: learning
 status: local
-updated: 2026-11-16
+updated: 2026-12-16
 ---
 
 # Learnings — ui-web
@@ -10,6 +10,12 @@ updated: 2026-11-16
 Field notes recorded while working on web UI tasks. Newest first. See `learnings/_TEMPLATE.md` for the schema.
 
 ## Entries
+
+### 2026-12-16 | consent facts weigh the same as the promise: a five-cell ledger band at the fold
+- Situation: sleep-study recruitment page; ethics board demands time commitment, compensation and the right to withdraw carry the same visual weight as benefits, without reading like a drug ad
+- Move: five facts as one ruled band of five equal cells directly under the hero — withdrawal in the same size and position as "Up to €600"; rejected the dark night-chart (gadget gloss) and the form-first screener (facts become a footnote)
+- Pitfall: styling the invalid fieldset with a left border made every question jump 16px on submit — recolour the legend and choice borders instead, change no geometry
+- Confidence: one-off
 
 ### 2026-11-20 | 用户两次判丑，飛天游戏撤出作品集（保留可玩）
 - Situation: user said "太丑了，我要的是动漫古风"（首版壁画抽象人物）；v2 全程序化 donghua 重绘（眼白/虹膜/步摇/动态发链/襦裙广袖）后仍被判 "太丑了"，要求从作品集去掉

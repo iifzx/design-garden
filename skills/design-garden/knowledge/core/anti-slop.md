@@ -34,6 +34,7 @@ Three independent design skills converged on the same list of AI tells. This fil
 | 17 | Scroll-reveal on everything; parallax on text; scroll-jacking | One orchestrated load moment; user-triggered motion that shows change |
 | 18 | Fake black `#0B0B0B`/`#111` pretending to be brand ink | Real token ladder, tinted |
 | 19 | "80 words of actual content" pages with 400 words of decoration | ~80 words per screen; cut decoration copy |
+| 20 | A caption under every image explaining what it is | Let the image speak; put the explanation in body copy; collapse credits into one footer line |
 
 ## Copy tells → fixes
 
@@ -46,6 +47,7 @@ Three independent design skills converged on the same list of AI tells. This fil
   - Three tests per line: can the reader picture it? could it be proven false? could only this business say it?
   - Subhead ≤12 words; headline ≤7 words; ~450 visible words per marketing page.
   - Errors state the fix, never apologize vaguely; empty states invite.
+  - The first screen carries one falsifiable fact from the brief — a real number, date or time — never an adjective ("quietly powerful").
 - **Over-correction guard**: banning one tell breeds another (banning em-dashes breeds comma splices; banning "not X but Y" breeds "rather than"). The fix is stating the positive fact plainly, not swapping in the banned-adjacent construction.
 
 ## The default-cast tells (characters & invented facts)

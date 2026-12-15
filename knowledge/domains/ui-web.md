@@ -3,8 +3,8 @@ id: ui-web
 kind: domain
 applies: [ui-web]
 status: core
-source: "distilled: design-taste-frontend, emil-design-eng, apple-design, ui-ux-pro-max, design-system, frontend-design"
-updated: 2026-11-16
+source: "distilled: design-taste-frontend, emil-design-eng, apple-design, ui-ux-pro-max, design-system, frontend-design, web-design-guidelines (Vercel)"
+updated: 2026-12-16
 ---
 
 # Web & app UI craft
@@ -97,6 +97,27 @@ updated: 2026-11-16
 ## Imagery
 - Priority: user's images → real product screenshots captured in-build → product rebuilt in a data slot → CC-licensed photos (credited) → generated stills (on request only) → type at full scale.
 - Deletion test: if removing a picture loses no fact, it was decoration — cut it.
+- No caption under every image: let the picture speak, put the explanation in body copy, and fold credits into one footer line.
+
+## Material budget by page type
+- The subject sets the effects ceiling. Software, gaming and hardware pages may run a shader, an autoplay loop or a 3D scene; a café, shop, clinic or studio page gets photography, flat colour, type, real icons and at most one photo- or type-led moment.
+- One object never carries the whole page: the hero object appears in the hero plus at most 2 sections, and each section gets its own image.
+- A palette option must change the product image, not just a swatch — a colour picker that only recolours a dot is decoration.
+
+## Interaction compliance
+- Semantics first: `<button>` for actions, `<a>` for navigation; icon-only controls carry `aria-label`; decorative SVG is `aria-hidden`; toasts and validation messages sit in an `aria-live` region.
+- Every input has a `<label>`, `name`, `autocomplete` and the right `type`/`inputmode`; paste is never blocked; `spellcheck="false"` on email and code fields.
+- Errors sit beside the field; a failed submit moves focus to an error summary; the submit button stays enabled until the request starts, then shows a spinner.
+- Placeholder text is an example that ends with "…" — it never replaces the label.
+- A sticky header needs `scroll-padding-top` (or `scroll-margin-top` on targets) so focused fields never hide beneath it.
+- View state that matters lives in the URL — filters, active tab, open panel — so it can be linked and reloaded.
+- Destructive actions ask first or offer undo.
+- Declare `color-scheme` and match `<meta name="theme-color">` to the page ground.
+- Dates and numbers go through `Intl.DateTimeFormat` / `Intl.NumberFormat`, never string concatenation.
+- Long strings get `min-width: 0` on their flex child plus `line-clamp` where they must clip.
+- `<img>` carries explicit `width`/`height`; above-the-fold loads eager, the rest `loading="lazy"`.
+- `touch-action: manipulation` on tap targets; `overscroll-behavior: contain` on dialogs and sheets; set `-webkit-tap-highlight-color` explicitly.
+- Type detail: real ellipsis "…", curly quotes, and a no-break space between a number and its unit (5 kg, 20 %).
 
 ## Critique checklist
 - [ ] Body ≥16px at 4.5:1 contrast; large text and UI parts at 3:1
@@ -115,4 +136,8 @@ updated: 2026-11-16
 - [ ] Enter ease-out, exits 60–75% of enter, stagger 30–80ms, `scale(0.97)` on `:active`
 - [ ] `prefers-reduced-motion` honored; content visible without JS
 - [ ] Buttons are verb + object; error summary takes focus; paste never blocked
+- [ ] Hover styling gated to fine pointers; reduced motion drops movement but keeps explanatory fades
+- [ ] Material budget fits the page type — no shader/loop/scene on a café, clinic or shop page; hero object capped at 3 sections
+- [ ] Inputs carry label + name + autocomplete + type; errors beside fields; sticky header respects `scroll-padding-top`; view state in the URL
+- [ ] Hero states one falsifiable fact; no caption under every image; `<img>` sized, below-fold lazy; `Intl` for dates and numbers
 - [ ] Verified at 1440 and 375; every image passes the deletion test
