@@ -179,8 +179,8 @@
       "height": 900,
       "source": "examples/jelly-sea/index.html",
       "credit": "Doubao",
-      "note": "一个 151 KB 的 HTML，原生 WebGL2 两遍管线：果冻壳折射水下的沙层、小岛与鱼群；拖动旋转，点海面会 Q 弹，三种潮色、种子可换。",
-      "noteEn": "One 151 KB HTML, raw WebGL2 in two passes: a refracting jelly shell over sand strata, island and fish — drag to orbit, click the sea to make it wobble, three tides and seeded redraws."
+      "note": "一个 156 KB 的 HTML，原生 WebGL2 两遍管线：果冻壳折射水下的沙层、小岛与鱼群；拖动旋转，点海面会 Q 弹，三种潮色、种子可换。",
+      "noteEn": "One 156 KB HTML, raw WebGL2 in two passes: a refracting jelly shell over sand strata, island and fish — drag to orbit, click the sea to make it wobble, three tides and seeded redraws."
     }
   ]
 }

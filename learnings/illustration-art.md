@@ -21,7 +21,8 @@ Field notes recorded by design-garden while working on `illustration-art` tasks.
 - Situation: the trending jelly-diorama brief as a baseline test — one self-contained HTML, no three.js/textures, paper studio stage, seeded island + lighthouse + boat, three tides, spring wobble on click
 - Move: two passes — interior scene into an FBO, blit, then a jelly shell with screen-space refraction + Fresnel + foam ring; clear depth and redraw above-water props so they sit cleanly over the surface
 - Pitfall: a `lookAt` written row-major but uploaded column-major flips the sign of the y term in `w` — the sand block's top face loses the depth test to its own bottom face and the scene reads from a mirrored orbit; transpose the rotation block and every "missing" element returns at once
-- Confidence: one-off
+- Move (round 2, after the user said "小岛太简陋"): on a dome that rises out of water, only the top slice of the parametric surface is visible — here `u > (WATER_Y - base) / height ≈ 0.80`. Dress the island in that slice: noisy grass edge at `u ≈ 0.86` with a sand skirt and earth seam beneath it, smooth normals from grid tangents, and place every prop through one `islAt(a, u)` helper kept above `u = 0.82`; props placed at "mid-slope" parameters silently drown
+- Confidence: user-confirmed
 
 ### 2026-12-14 | seeded series, judged at thumbnail size
 - Situation: three 1080×1350 generative plates + a seed wall for a mathematics symposium; thin 0.9px passes on mineral paper

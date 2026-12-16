@@ -203,7 +203,7 @@ const TOK = {
   sandLight: C('#F0E2BE'), sandMid: C('#DEC796'), sandDeep: C('#C3A56E'), sandBase: C('#A98C5D'), sandTop: C('#F4E8C8'), sandWet: C('#C6B086'),
   leafA: C('#2E7A57'), leafB: C('#63AB78'), trunk: C('#8A5A3C'), wood: C('#B98D62'), woodD: C('#9C744D'),
   fishCoral: C('#EF6E4B'), fishGold: C('#F0B03A'), fishCream: C('#F4E9CB'), fishInk: C('#1F5560'),
-  kelpA: C('#2C7454'), kelpB: C('#6DB281'),
+  kelpA: C('#2C7454'), kelpB: C('#6DB281'), earth: C('#B99465'), grassA: C('#3F8E5F'), grassB: C('#7BBF76'), grassHi: C('#A9D98F'), lamp: C('#FFEDB0'), stoneD: C('#A79F8A'),
   sand1: C('#F0E2BE'), sand2: C('#E3CD9C'), sand3: C('#CBAD78'), sand4: C('#B2935F'), caustic: C('#BDF3E6'),
 };
 const TIDES = {
@@ -443,7 +443,7 @@ void main(){
   vec3 inner = texture(uScene, uv).rgb;
 
   float depthT = clamp((p.y - uBaseY) / uBlockH, 0.0, 1.0);
-  vec3 tint = mix(uMid, uLight, depthT * depthT * 0.92 + 0.04);
+  vec3 tint = mix(uMid, uLight, depthT * depthT * 0.68 + 0.04);
   vec3 col = inner * mix(vec3(1.0), tint * 1.42, 0.60);
   col = mix(col, tint, 0.09 + 0.11 * (1.0 - depthT));
 
@@ -786,7 +786,7 @@ function applySeed(seed) {
   W.phase = [rng() * 6.28, rng() * 6.28, rng() * 6.28];
   W.band = rng() < 0.5 ? 1 : 2;
   W.palmN = rng() < 0.42 ? 2 : 1;
-  W.palmAng = rng() * 6.28;
+  W.palmAng = 2.42 + (rng() - 0.5) * 1.0;
   W.sailBand = rng() < 0.5 ? TOK.coral : TOK.ink;
 
   // boat candidates
@@ -862,98 +862,187 @@ function applySeed(seed) {
   const coralG = new Geo();    // coral + kelp (kelp sway)
   const boatG = new Geo();
 
-  /* island mound */
-  const rings = 15, seg = 40;
+/* island mound — wet sand skirt, thin earth edge, grass cap, smooth normals */
+  const rings = 22, seg = 52;
   const grid = [];
+  const grassEdge = (a) => 0.862 + 0.016 * Math.sin(a * 4 + W.phase[1]) + 0.010 * Math.sin(a * 2 + W.phase[2]);
+  const islNoise = (a, u) => 1 + 0.085 * Math.sin(a * 3 + W.phase[0]) + 0.055 * Math.sin(a * 5 + W.phase[1]) * (0.4 + 0.6 * u) + 0.06 * Math.sin(a * 2 + W.phase[2]) * (0.3 + 0.7 * u);
   for (let i = 0; i <= rings; i++) {
-    const u = i / rings, y = BASE_Y + W.Hi * u, rr = W.R0 * islandProfile(u);
+    const u = i / rings;
+    const prof = islandProfile(u);
     const row = [];
     for (let k = 0; k < seg; k++) {
       const a = k / seg * Math.PI * 2;
-      const nz = 1 + 0.055 * Math.sin(a * 3 + W.phase[0]) + 0.035 * Math.sin(a * 5 + W.phase[1]) * (0.4 + 0.6 * u);
-      const R = rr * nz;
-      row.push([W.ix + Math.cos(a) * R, y, W.iz + Math.sin(a) * R, a, u]);
+      const R = W.R0 * prof * islNoise(a, u);
+      const w = smooth(clamp((u - grassEdge(a)) / 0.03, 0, 1));
+      row.push({ p: [W.ix + Math.cos(a) * R, BASE_Y + W.Hi * u, W.iz + Math.sin(a) * R], a, u, w, n: [0, 1, 0] });
     }
     grid.push(row);
   }
-  const colAt = (u, y) => {
-    let c = lerp3(TOK.sandLight, TOK.sandTop, smooth(u));
-    const wet = Math.exp(-Math.pow((y - WATER_Y) / 0.075, 2));
-    c = lerp3(c, TOK.sandWet, wet * 0.75);
+  const gP = (i, k) => grid[clamp(i, 0, rings)][((k % seg) + seg) % seg].p;
+  for (let i = 0; i <= rings; i++) for (let k = 0; k < seg; k++) {
+    const V = grid[i][k];
+    const A = gP(i, k + 1), B = gP(i, k - 1);
+    const Cc = gP(i + 1, k), D = gP(i - 1, k);
+    const dA = [A[0] - B[0], A[1] - B[1], A[2] - B[2]];
+    const dU = i === 0 ? [Cc[0] - V.p[0], Cc[1] - V.p[1], Cc[2] - V.p[2]] : i === rings ? [V.p[0] - D[0], V.p[1] - D[1], V.p[2] - D[2]] : [Cc[0] - D[0], Cc[1] - D[1], Cc[2] - D[2]];
+    let n = vnorm(vcross(dU, dA));
+    if (i === 0) { if (n[0] * Math.cos(V.a) + n[2] * Math.sin(V.a) < 0) n = [-n[0], -n[1], -n[2]]; }
+    else if (n[1] < 0) n = [-n[0], -n[1], -n[2]];
+    V.n = n;
+  }
+  const islandCol = (V) => {
+    let c = lerp3(TOK.sandLight, TOK.sandTop, smooth(V.u));
+    const wet = Math.exp(-Math.pow((V.p[1] - WATER_Y) / 0.06, 2));
+    c = lerp3(c, TOK.sandWet, wet * 0.85);
+    if (V.w > 0) {
+      const mott = 0.5 + 0.5 * Math.sin(V.a * 7 + V.u * 9 + W.phase[0]) * Math.cos(V.a * 3 - V.u * 11 + W.phase[1]);
+      const mott2 = 0.5 + 0.5 * Math.sin(V.a * 13 + W.phase[2]);
+      let gc = lerp3(TOK.grassA, TOK.grassB, smooth(clamp(mott * 0.75 + mott2 * 0.25, 0, 1)));
+      gc = lerp3(gc, TOK.grassHi, smooth(clamp((V.u - 0.93) / 0.07, 0, 1)) * 0.45);
+      c = lerp3(c, TOK.earth, 4 * V.w * (1 - V.w) * 0.5);
+      c = lerp3(c, gc, smooth(V.w));
+    }
     return c;
   };
   for (let i = 0; i < rings; i++) for (let k = 0; k < seg; k++) {
-    const a = grid[i][k], b = grid[i][(k + 1) % seg], c = grid[i + 1][(k + 1) % seg], d = grid[i + 1][k];
-    const nA = vnorm(vcross(vsub(c, a), vsub(d, b))); const n = nA[1] < 0 ? [-nA[0], -nA[1], -nA[2]] : nA;
-    const col = colAt((a[4] + c[4]) / 2, (a[1] + c[1]) / 2);
-    for (const p of [a, b, c, a, c, d]) matte.vert(p[0], p[1], p[2], n[0], n[1], n[2], col, 0, 0);
+    const A = grid[i][k], B = grid[i][(k + 1) % seg], Cc = grid[i + 1][(k + 1) % seg], D = grid[i + 1][k];
+    for (const V of [A, B, Cc, A, Cc, D]) {
+      const c = islandCol(V);
+      matte.vert(V.p[0], V.p[1], V.p[2], V.n[0], V.n[1], V.n[2], c, 0, 0);
+    }
   }
   // plateau cap
   {
-    const topRow = grid[rings], pc = [W.ix, W.topY + 0.015, W.iz], colT = TOK.sandTop;
+    const topRow = grid[rings], pc = [W.ix, W.topY + 0.008, W.iz], colT = lerp3(TOK.grassB, TOK.grassHi, 0.5);
     for (let k = 0; k < seg; k++) {
       const p0 = topRow[k], p1 = topRow[(k + 1) % seg];
-      matte.tri(pc, p0, p1, colT, [0, 1, 0]);
+      matte.vert(pc[0], pc[1], pc[2], 0, 1, 0, colT, 0, 0);
+      matte.vert(p0.p[0], p0.p[1], p0.p[2], p0.n[0], p0.n[1], p0.n[2], islandCol(p0), 0, 0);
+      matte.vert(p1.p[0], p1.p[1], p1.p[2], p1.n[0], p1.n[1], p1.n[2], islandCol(p1), 0, 0);
     }
   }
+  const islAt = (a, u, lift) => {
+    const R = W.R0 * islandProfile(u) * islNoise(a, u) * (lift || 1);
+    return [W.ix + Math.cos(a) * R, BASE_Y + W.Hi * u, W.iz + Math.sin(a) * R];
+  };
 
-  /* lighthouse */
+  /* lighthouse — plinth, banded taper, lit windows, gallery, lantern with mullions, pennant */
   {
-    const lx = W.ix + 0.02 * Math.cos(W.phase[0]), lz = W.iz + 0.02 * Math.sin(W.phase[0]), ly = W.topY + 0.012;
-    const th = 0.40 + (W.band === 2 ? 0.03 : 0);
-    cylinder(matte, lx, ly, lz, 0.108, 0.070, th, 20, TOK.white, TOK.white);
-    const bandYs = W.band === 1 ? [0.16] : [0.12, 0.27];
-    for (const by of bandYs) cylinder(matte, lx, ly + by, lz, 0.108 - (0.038 * by / th) + 0.004, 0.108 - (0.038 * (by + 0.058) / th) + 0.004, 0.058, 20, TOK.coral, TOK.coral);
-    cylinder(matte, lx, ly + th, lz, 0.098, 0.098, 0.022, 18, TOK.cream, TOK.cream);
-    cylinder(matte, lx, ly + th + 0.022, lz, 0.050, 0.050, 0.075, 14, C('#FFE7A6'), C('#FFE7A6'), 1);
-    cone(matte, lx, ly + th + 0.097, lz, 0.078, 0.085, 18, TOK.roof);
-    sphere(matte, lx, ly + th + 0.188, lz, 0.016, 0.016, 0.016, 8, TOK.ink);
-    // door facing default camera quadrant
+    const lx = W.ix + 0.015 * Math.cos(W.phase[0]), lz = W.iz + 0.015 * Math.sin(W.phase[0]), ly = W.topY + 0.004;
+    const th = 0.44 + (W.band === 2 ? 0.03 : 0);
+    const rAt = (yy) => 0.100 + (0.066 - 0.100) * (yy / th);
+    cylinder(matte, lx, ly, lz, 0.130, 0.122, 0.040, 20, TOK.stone, TOK.stone);
+    cylinder(matte, lx, ly + 0.032, lz, 0.100, 0.066, th, 22, TOK.white, TOK.white);
+    const bands = W.band === 1 ? [0.155] : [0.110, 0.250];
+    for (const by of bands) {
+      const h = 0.060;
+      cylinder(matte, lx, ly + 0.032 + by, lz, rAt(by) + 0.0045, rAt(by + h) + 0.0045, h, 22, TOK.coral, TOK.coral);
+    }
     const da = 0.62;
-    boxRot(matte, lx + Math.sin(da) * 0.101, ly + 0.05, lz + Math.cos(da) * 0.101, 0.05, 0.10, 0.024, da, C('#1E3B40'));
-    boxRot(matte, lx + Math.sin(da) * 0.086, ly + 0.25, lz + Math.cos(da) * 0.086, 0.032, 0.05, 0.02, da, C('#22474C'));
+    boxRot(matte, lx + Math.sin(da) * 0.099, ly + 0.090, lz + Math.cos(da) * 0.099, 0.050, 0.094, 0.022, da, C('#1E3B40'));
+    boxRot(matte, lx + Math.sin(da) * 0.094, ly + 0.218, lz + Math.cos(da) * 0.094, 0.020, 0.034, 0.016, da, TOK.lamp, 1);
+    boxRot(matte, lx + Math.sin(da) * 0.086, ly + 0.335, lz + Math.cos(da) * 0.086, 0.020, 0.034, 0.016, da, TOK.lamp, 1);
+    const dy = ly + 0.032 + th;
+    cylinder(matte, lx, dy, lz, 0.088, 0.088, 0.018, 20, TOK.cream, TOK.cream);
+    cylinder(matte, lx, dy + 0.018, lz, 0.092, 0.092, 0.010, 20, TOK.white, TOK.white);
+    const gl0 = dy + 0.028;
+    cylinder(matte, lx, gl0, lz, 0.047, 0.047, 0.080, 16, TOK.lamp, TOK.lamp, 1);
+    for (let m = 0; m < 4; m++) {
+      const ma = da + m * Math.PI / 2, ry = Math.PI / 2 - ma;
+      boxRot(matte, lx + Math.cos(ma) * 0.048, gl0 + 0.040, lz + Math.sin(ma) * 0.048, 0.007, 0.080, 0.008, ry, C('#22474C'));
+    }
+    cone(matte, lx, gl0 + 0.080, lz, 0.073, 0.086, 18, TOK.roof);
+    sphere(matte, lx, gl0 + 0.080 + 0.086 + 0.011, lz, 0.013, 0.013, 0.013, 8, TOK.ink);
+    boxRot(matte, lx + 0.021, gl0 + 0.080 + 0.086 + 0.020, lz, 0.040, 0.020, 0.005, 0.4, TOK.coral);
   }
 
-  /* bushes + rocks on island */
-  for (let i = 0; i < 4; i++) {
-    const a = W.phase[i % 3] + i * 1.7, rr = 0.20 + 0.12 * ((i * 37) % 5) / 5;
-    const bx = W.ix + Math.cos(a) * rr * W.R0 / 0.5, bz = W.iz + Math.sin(a) * rr * W.R0 / 0.5;
-    const bs = 0.044 + ((i * 13) % 7) * 0.004;
-    sphere(matte, bx, W.topY + 0.012 + bs * 0.3, bz, bs * 1.25, bs * 0.82, bs * 1.1, 9, i % 2 ? TOK.leafA : TOK.leafB);
+  /* bushes, flowers, grass tufts, rocks — all above the waterline (u > 0.82) */
+  for (let i = 0; i < 10; i++) {
+    const a = W.phase[i % 3] + i * 0.66 + (i % 2) * 0.28;
+    const u = 0.865 + (i % 3) * 0.045;
+    const p = islAt(a, u, 1.0);
+    const bs = 0.032 + (i % 4) * 0.0075;
+    const col = [TOK.leafA, TOK.leafB, C('#2E7F58'), TOK.leafB, TOK.grassA][i % 5];
+    sphere(matte, p[0], p[1] + bs * 0.45, p[2], bs * 1.3, bs * 0.85, bs * 1.15, 9, col);
+    if (i % 3 === 0) sphere(matte, p[0] + 0.030, p[1] + bs * 0.32, p[2] + 0.018, bs * 0.8, bs * 0.6, bs * 0.8, 8, TOK.leafB);
   }
-  for (let i = 0; i < 3; i++) {
-    const a = W.phase[1] + 2.1 + i * 1.9, rr = (0.62 + i * 0.14) * W.R0;
-    const rx = W.ix + Math.cos(a) * rr, rz = W.iz + Math.sin(a) * rr;
-    const ry = BASE_Y + W.Hi * 0.5;
-    sphere(matte, rx, ry, rz, 0.045, 0.03, 0.038, 7, TOK.stone);
+  const flCols = [TOK.coral, TOK.cream, C('#F0B03A'), TOK.peach];
+  for (let i = 0; i < 14; i++) {
+    const a = W.phase[2] + 0.4 + i * 0.55, u = 0.885 + (i % 4) * 0.03;
+    const p = islAt(a, u, 1.0);
+    const fs = 0.011 + (i % 3) * 0.003;
+    sphere(matte, p[0], p[1] + 0.018, p[2], fs, fs, fs, 6, flCols[i % 4]);
+  }
+  for (let i = 0; i < 16; i++) {
+    const a = W.phase[0] + 1.1 + i * 0.42, u = 0.855 + (i % 4) * 0.04;
+    const p = islAt(a, u, 1.0);
+    for (let bl = 0; bl < 3; bl++) {
+      const ox = (bl - 1) * 0.012, oz = ((bl + i) % 3 - 1) * 0.010;
+      cone(matte, p[0] + ox, p[1] - 0.006, p[2] + oz, 0.0085, 0.030 + bl * 0.008, 4, bl % 2 ? TOK.grassHi : TOK.grassB);
+    }
+  }
+  for (let i = 0; i < 7; i++) {
+    const a = W.phase[1] + 0.9 + i * 0.95;
+    const u = i < 3 ? 0.868 + (i % 2) * 0.03 : 0.818;
+    const p = islAt(a, u, 0.995);
+    const rs = 0.026 + (i % 3) * 0.010;
+    sphere(matte, p[0], p[1] + rs * 0.30, p[2], rs * 1.35, rs * 0.78, rs * 1.05, 7, i % 2 ? TOK.stone : TOK.stoneD);
+  }
+  for (let i = 0; i < 2; i++) {
+    const a = W.phase[2] + 2.0 + i * 2.6, rr = W.waterR + 0.075 + i * 0.05;
+    const bx = W.ix + Math.cos(a) * rr, bz = W.iz + Math.sin(a) * rr;
+    if (Math.abs(bx) < 1.25 && Math.abs(bz) < 1.25) sphere(matte, bx, BASE_Y + 0.050, bz, 0.048 + i * 0.012, 0.048, 0.042, 8, TOK.stoneD);
+  }
+
+  /* stepping stones from the pier up to the lighthouse door */
+  {
+    const dirx = -W.ix, dirz = -W.iz, dl = Math.hypot(dirx, dirz) || 1;
+    const ux = dirx / dl, uz = dirz / dl;
+    for (let i = 0; i < 5; i++) {
+      const u = 0.835 + i * 0.033;
+      const p = islAt(Math.atan2(uz, ux), u, 1.0);
+      cylinder(matte, p[0], p[1] + 0.004, p[2], 0.026 - i * 0.002, 0.023 - i * 0.002, 0.012, 8, TOK.cream, TOK.sandTop);
+    }
   }
 
   /* pier */
   {
     const dirx = -W.ix, dirz = -W.iz; const dl = Math.hypot(dirx, dirz) || 1;
     const ux = dirx / dl, uz = dirz / dl, ang = Math.atan2(ux, uz);
-    const sx = W.ix + ux * (W.waterR + 0.03), sz = W.iz + uz * (W.waterR + 0.03);
-    const mx = sx + ux * 0.17, mz = sz + uz * 0.17;
-    boxRot(matte, mx, 1.082, mz, 0.095, 0.016, 0.36, ang, TOK.wood);
-    boxRot(matte, mx, 1.086, mz, 0.103, 0.008, 0.045, ang, TOK.woodD);
-    boxRot(matte, mx, 1.086, mz - 0.06 * (Math.cos(ang)) + 0, 0.103, 0.008, 0.02, ang, TOK.woodD);
-    for (const t of [-0.155, 0.155]) for (const s of [-0.048, 0.048]) {
-      const px = mx + ux * t - uz * s, pz = mz + uz * t + ux * s;
-      cylinder(matte, px, 0.84, pz, 0.011, 0.011, 0.26, 7, TOK.woodD, TOK.wood);
+    const sx = W.ix + ux * (W.waterR + 0.015), sz = W.iz + uz * (W.waterR + 0.015);
+    for (let i = 0; i < 5; i++) {
+      const t = 0.030 + i * 0.056;
+      boxRot(matte, sx + ux * t, 1.080, sz + uz * t, 0.115 - (i % 2) * 0.014, 0.014, 0.046, ang, i % 2 ? TOK.wood : TOK.woodD);
     }
+    for (const t of [0.045, 0.285]) for (const s of [-0.048, 0.048]) {
+      const px = sx + ux * t - uz * s, pz = sz + uz * t + ux * s;
+      cylinder(matte, px, 0.845, pz, 0.010, 0.010, 0.242, 7, TOK.woodD, TOK.wood);
+    }
+    cylinder(matte, sx + ux * 0.315 + uz * 0.045, 1.040, sz + uz * 0.315 - ux * 0.045, 0.016, 0.014, 0.060, 8, TOK.woodD, TOK.wood);
   }
 
-  /* palm(s) */
+/* palm(s) */
   const buildPalm = (px, py, pz, leanA, lean, H, fronds, scale) => {
-    const N = 7, pts = [], rad = [];
+    const N = 8, pts = [], rad = [];
     const dx = Math.cos(leanA), dz = Math.sin(leanA);
     for (let i = 0; i <= N; i++) {
       const t = i / N;
       pts.push([px + dx * lean * t * t, py + H * t, pz + dz * lean * t * t]);
-      rad.push(0.026 * (1 - 0.45 * t) * scale);
+      rad.push(0.027 * (1 - 0.42 * t) * scale);
     }
-    tube(palmG, pts, rad, 7, TOK.trunk, C('#A9764E'), 0.05, 0.9);
+    tube(palmG, pts, rad, 8, TOK.trunk, C('#B07E52'), 0.05, 0.9);
     const crown = pts[N];
+    // coconuts under the crown
+    for (let c = 0; c < 2; c++) {
+      const ca = leanA + 0.9 + c * 2.3;
+      sphere(palmG, crown[0] + Math.cos(ca) * 0.024 * scale, crown[1] - 0.022 * scale, crown[2] + Math.sin(ca) * 0.024 * scale, 0.019 * scale, 0.019 * scale, 0.019 * scale, 7, C('#6B452B'), 0.9);
+    }
+    // young spear leaf
+    {
+      const spts = [[crown[0], crown[1], crown[2]], [crown[0] + dx * 0.014 * scale, crown[1] + 0.055 * scale, crown[2] + dz * 0.014 * scale], [crown[0] + dx * 0.036 * scale, crown[1] + 0.105 * scale, crown[2] + dz * 0.036 * scale]];
+      tube(palmG, spts, [0.015 * scale, 0.010 * scale, 0.002 * scale], 5, TOK.leafB, TOK.leafA, 0.4, 0.9);
+    }
     for (let f = 0; f < fronds; f++) {
       const a = f / fronds * Math.PI * 2 + leanA * 0.7, L = (0.30 + (f % 3) * 0.035) * scale;
       const up0 = 0.42 + (f % 2) * 0.16, droop = 1.15 + (f % 3) * 0.14;
@@ -984,10 +1073,10 @@ function applySeed(seed) {
     const pa = W.palmAng;
     const pr = 0.30 * W.R0 / 0.5;
     const p1 = [W.ix + Math.cos(pa) * pr * 0.62, W.iz + Math.sin(pa) * pr * 0.62];
-    buildPalm(p1[0], W.topY - 0.02, p1[1], pa + 0.6, 0.12 + rng() * 0.07, 0.46 + rng() * 0.10, 6, 1.0);
+    buildPalm(p1[0], W.topY - 0.02, p1[1], pa + 0.6, 0.12 + rng() * 0.07, 0.46 + rng() * 0.10, 7, 1.0);
     if (W.palmN === 2) {
       const pa2 = pa + 2.4;
-      buildPalm(W.ix + Math.cos(pa2) * 0.10, W.topY - 0.03, W.iz + Math.sin(pa2) * 0.10, pa2, 0.08, 0.36, 5, 0.82);
+      buildPalm(W.ix + Math.cos(pa2) * 0.10, W.topY - 0.03, W.iz + Math.sin(pa2) * 0.10, pa2, 0.08, 0.36, 6, 0.82);
     }
   }
 

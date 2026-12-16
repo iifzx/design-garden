@@ -1,6 +1,6 @@
 # 果冻海 · Jelly Tide — a single-file WebGL2 jelly diorama
 
-**Domain:** `illustration-art` · **Model:** **Doubao**, 2026-12-16 · **Size:** one 1440×900 first screen (+ 375×812) · **File:** one self-contained HTML, 151 KB
+**Domain:** `illustration-art` · **Model:** **Doubao**, 2026-12-16 · **Size:** one 1440×900 first screen (+ 375×812) · **File:** one self-contained HTML, 156 KB
 
 The brief came from the community: the trending "果冻海" (jelly sea) — a translucent jelly block on a paper studio stage, cut open to show sand strata and water, wobbling when touched, with a tiny island, lighthouse and boat inside. This one is built as a baseline craft test: **no three.js, no textures, no model files, no generated image** — [`index.html`](index.html) draws the whole thing with raw WebGL2 in two passes and embeds its own subsetted fonts.
 
@@ -23,7 +23,7 @@ Evidence: [`deal/directions.png`](deal/directions.png) + the three 1440×900 fir
 - **Interaction** — drag to orbit; click the sea for a spring wobble + ripple; three tides (琉璃 / 薄荷 / 晚霞); 光位 slider; 弹性 slider (沉静 ↔ Q 弹); 颤一下; seed stepper ‹ › + 随机 («同一种子，重画同一片海»).
 - **URL state** — `?seed=&tide=&sun=&spring=&t=` reproduces any specimen exactly; `prefers-reduced-motion` freezes the breathing and disables pointer wobble.
 - **Degrades** — no WebGL2 → an inline SVG fallback of the same specimen card.
-- **Seeded world** — FNV-1a → mulberry32: island corner, radius and height, palm count, boat heading, sail band, fish school, buoy and bubbles all re-roll from the seed; `Math.random` is used only by 随机.
+- **Seeded world** — FNV-1a → mulberry32: island corner, radius and height, grass edge, lighthouse band count, palm side and count, boat heading, sail band, fish school, buoy and bubbles all re-roll from the seed; `Math.random` is used only by 随机.
 
 ## The pipeline — two passes, no library
 
@@ -42,6 +42,12 @@ Evidence: [`deal/directions.png`](deal/directions.png) + the three 1440×900 fir
 - The island mound swallowed the pier and half the water — radius 0.47–0.56 → 0.41–0.49, height 0.94–1.06 → 0.84–0.94.
 - The 晚霞 palette read as pale cream — sky, light and deep were re-cut for an apricot sunset.
 - DEAL comps: direction B's note collided with the glass tile; direction C's callout leader was a filled black triangle (`fill="none"` missing).
+
+Round 2 — a critique pass after the first delivery ("the island is too plain"):
+
+- The island had no beach: the mound only shows above `WATER_Y`, i.e. vertex parameter `u > ≈ 0.80`. Anything placed below that is underwater. The grass cap edge now sits at `u ≈ 0.86` with a wet sand skirt, a thin earth seam, smooth per-vertex normals, and every prop (10 bush clumps, 14 flowers, 16 grass tufts, 7 rocks, 2 water boulders, 5 stepping stones) is anchored through `islAt(a, u)` strictly above `u = 0.82`.
+- Lighthouse rebuilt: stone plinth, tapered tower, proud coral bands, lit door-side windows, gallery deck + rail, lantern room with 4 mullions, dome roof, ink finial and a coral pennant.
+- Palm gets coconuts and a short spear leaf; the palm angle is biased to `2.4 rad` so its crown clears the tower on screen-left instead of hiding behind it. The pier is now 5 slats + 2 post pairs + a bollard; the water's top tint leans further toward `uMid` so the surface stops reading as flat pale aqua.
 
 ## Run it
 
