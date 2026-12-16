@@ -1,33 +1,317 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="design-garden — the design skill that grows">
-  <!-- garden palette: deep ink-green ground, cream type, leaf-green accent -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="dg-title dg-desc">
+  <title id="dg-title">design-garden — the design skill that grows</title>
+  <desc id="dg-desc">A young sprout rises in front of a dawn sun, framed by botanical branches and garden hills on a deep pine-green ground.</desc>
+
   <defs>
-    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1C3628"/>
-      <stop offset="1" stop-color="#12241A"/>
+    <clipPath id="dg-round"><rect width="1200" height="280" rx="16"/></clipPath>
+
+    <!-- ground, dawn light, vignette -->
+    <linearGradient id="dg-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#183F2D"/>
+      <stop offset=".55" stop-color="#102F21"/>
+      <stop offset="1" stop-color="#0A2016"/>
     </linearGradient>
+    <radialGradient id="dg-dawn" cx=".5" cy="0" r=".9">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity=".30"/>
+      <stop offset=".42" stop-color="#C9DD9E" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#0A2016" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dg-vignette" cx=".5" cy=".42" r=".78">
+      <stop offset=".55" stop-color="#05130D" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05130D" stop-opacity=".55"/>
+    </radialGradient>
+
+    <!-- foliage gradients (run base to tip along each leaf's own x axis) -->
+    <linearGradient id="dg-leaf-hi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3F7350"/>
+      <stop offset=".55" stop-color="#7FB063"/>
+      <stop offset="1" stop-color="#CFE9A0"/>
+    </linearGradient>
+    <linearGradient id="dg-leaf-mid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F5A45"/>
+      <stop offset=".55" stop-color="#5E9159"/>
+      <stop offset="1" stop-color="#A3CD7C"/>
+    </linearGradient>
+    <linearGradient id="dg-leaf-deep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#214233"/>
+      <stop offset=".6" stop-color="#3F6E4F"/>
+      <stop offset="1" stop-color="#6D9E64"/>
+    </linearGradient>
+
+    <!-- hills -->
+    <linearGradient id="dg-hill-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B4533"/>
+      <stop offset="1" stop-color="#0E291C"/>
+    </linearGradient>
+    <linearGradient id="dg-hill-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0C281C"/>
+      <stop offset="1" stop-color="#071710"/>
+    </linearGradient>
+
+    <!-- dawn sun & sprout -->
+    <radialGradient id="dg-halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#F8E7B4" stop-opacity=".42"/>
+      <stop offset=".6" stop-color="#F8E7B4" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#F8E7B4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dg-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDF3D4"/>
+      <stop offset="1" stop-color="#EED083"/>
+    </linearGradient>
+    <linearGradient id="dg-soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8E6E48"/>
+      <stop offset="1" stop-color="#4C3524"/>
+    </linearGradient>
+    <linearGradient id="dg-stem" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#4E8255"/>
+      <stop offset="1" stop-color="#7DB068"/>
+    </linearGradient>
+    <linearGradient id="dg-sprout-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C4E394"/>
+      <stop offset=".55" stop-color="#89BC6B"/>
+      <stop offset="1" stop-color="#5B9160"/>
+    </linearGradient>
+    <linearGradient id="dg-sprout-r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9F0AA"/>
+      <stop offset=".55" stop-color="#9FCE7A"/>
+      <stop offset="1" stop-color="#62985F"/>
+    </linearGradient>
+
+    <!-- type & chips -->
+    <linearGradient id="dg-word" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDF9EE"/>
+      <stop offset="1" stop-color="#E9DEC0"/>
+    </linearGradient>
+    <linearGradient id="dg-pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".03"/>
+    </linearGradient>
+
+    <!-- foliage fade masks so branches dissolve before the centre lockup -->
+    <linearGradient id="dg-fade-l" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="370" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".7" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="dg-fade-r" gradientUnits="userSpaceOnUse" x1="1200" y1="0" x2="830" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".7" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="dg-mask-l" maskUnits="userSpaceOnUse" x="0" y="0" width="380" height="280">
+      <rect x="0" y="0" width="380" height="280" fill="url(#dg-fade-l)"/>
+    </mask>
+    <mask id="dg-mask-r" maskUnits="userSpaceOnUse" x="820" y="0" width="380" height="280">
+      <rect x="820" y="0" width="380" height="280" fill="url(#dg-fade-r)"/>
+    </mask>
+
+    <filter id="dg-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0"/>
+    </filter>
+    <filter id="dg-shadow" x="-10%" y="-25%" width="120%" height="170%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#04120B" flood-opacity=".5"/>
+    </filter>
   </defs>
-  <rect width="1200" height="280" fill="url(#ground)"/>
 
-  <!-- sprout mark: stem + two leaves -->
-  <g transform="translate(600,74)" fill="none" stroke="#8FBF6B" stroke-width="7" stroke-linecap="round">
-    <path d="M 0 42 C 0 24 0 12 0 0"/>
-    <path d="M 0 12 C -10 6 -24 6 -34 14 C -24 26 -10 26 0 12 Z" fill="#8FBF6B" stroke="none"/>
-    <path d="M 0 0 C 10 -8 24 -8 34 0 C 24 12 10 12 0 0 Z" fill="#A5CE7E" stroke="none"/>
-  </g>
+  <g clip-path="url(#dg-round)">
+    <!-- ground -->
+    <rect width="1200" height="280" fill="url(#dg-bg)"/>
+    <rect width="1200" height="280" fill="url(#dg-dawn)"/>
 
-  <text x="600" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold" fill="#F1EDE2">design-garden</text>
-
-  <text x="600" y="212" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="20" fill="#C9D8C0">the design skill that grows · 会成长的设计技能</text>
-
-  <!-- stat pills -->
-  <g font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="15" text-anchor="middle">
-    <g transform="translate(600,246)">
-      <rect x="-345" y="-17" width="220" height="34" rx="17" fill="none" stroke="#3D5A48"/>
-      <text x="-235" y="5" fill="#A9C4B0">9 domains</text>
-      <rect x="-95" y="-17" width="190" height="34" rx="17" fill="none" stroke="#3D5A48"/>
-      <text x="0" y="5" fill="#A9C4B0">18 style recipes</text>
-      <rect x="125" y="-17" width="220" height="34" rx="17" fill="none" stroke="#3D5A48"/>
-      <text x="235" y="5" fill="#A9C4B0">learns every task</text>
+    <!-- growth rings: years of the garden, pulsing out from the sun -->
+    <g fill="none" stroke="#B7D9A0">
+      <circle cx="600" cy="58" r="96" stroke-opacity=".075" stroke-width="1"/>
+      <circle cx="600" cy="58" r="168" stroke-opacity=".062" stroke-width="1"/>
+      <circle cx="600" cy="58" r="256" stroke-opacity=".05" stroke-width="1"/>
+      <circle cx="600" cy="58" r="362" stroke-opacity=".042" stroke-width="1"/>
+      <circle cx="600" cy="58" r="486" stroke-opacity=".034" stroke-width="1"/>
+      <circle cx="600" cy="58" r="630" stroke-opacity=".028" stroke-width="1"/>
+      <circle cx="600" cy="58" r="795" stroke-opacity=".022" stroke-width="1"/>
     </g>
+
+    <!-- ===== left botanical cluster ===== -->
+    <g mask="url(#dg-mask-l)">
+      <!-- deep backdrop leaves -->
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(26 292) rotate(-78) scale(3.6)" fill="#2A5741" opacity=".55"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(100 294) rotate(-45) scale(2.6)" fill="#234B38" opacity=".5"/>
+      <!-- grass blades -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M 22 282 C 14 238 32 202 64 178" stroke="#35624A" stroke-width="3.2"/>
+        <path d="M 40 282 C 36 246 50 216 78 198" stroke="#417355" stroke-width="2.4" opacity=".9"/>
+        <path d="M 10 282 C 4 250 14 224 34 206" stroke="#2C5942" stroke-width="2.6"/>
+        <path d="M 64 282 C 62 252 76 230 100 216" stroke="#4A7D5A" stroke-width="2" opacity=".85"/>
+      </g>
+      <!-- top-left sprig -->
+      <g>
+        <path d="M -6 14 C 30 18 54 34 74 58" fill="none" stroke="#6FA062" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(24 20) rotate(38) scale(.62)" fill="url(#dg-leaf-mid)"/>
+        <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(50 36) rotate(30) scale(.56)" fill="url(#dg-leaf-hi)"/>
+        <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(72 57) rotate(46) scale(.5)" fill="url(#dg-leaf-hi)"/>
+      </g>
+      <!-- main rising fern branch -->
+      <path d="M -12 262 C 70 236 132 190 186 132 C 210 106 232 88 262 76" fill="none" stroke="#7FAE6E" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(28 247) rotate(-78) scale(.95)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(58 233) rotate(28) scale(.9)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(90 213) rotate(-88) scale(.88)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(120 192) rotate(22) scale(.82)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(148 168) rotate(-94) scale(.78)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(177 142) rotate(12) scale(.72)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(207 114) rotate(-88) scale(.66)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(236 92) rotate(15) scale(.6)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(262 76) rotate(-26) scale(.54)" fill="url(#dg-leaf-hi)"/>
+      <!-- low sprig along the hill -->
+      <path d="M 196 282 C 212 262 234 250 262 244" fill="none" stroke="#6FA062" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(214 263) rotate(-68) scale(.55)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(238 251) rotate(-12) scale(.48)" fill="url(#dg-leaf-deep)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(260 244) rotate(-18) scale(.44)" fill="url(#dg-leaf-hi)"/>
+      <!-- flower -->
+      <path d="M 136 282 C 132 246 142 214 146 180" fill="none" stroke="#6FA062" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(140 238) rotate(-155) scale(.6)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(142 212) rotate(-35) scale(.55)" fill="url(#dg-leaf-hi)"/>
+      <g transform="translate(146 168)">
+        <g fill="#F8ECCB" opacity=".96">
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(72)"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(144)"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(216)"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(288)"/>
+        </g>
+        <circle r="4.6" fill="#E8B85C"/>
+        <circle r="1.9" fill="#B9863B"/>
+      </g>
+    </g>
+
+    <!-- ===== right botanical cluster ===== -->
+    <g mask="url(#dg-mask-r)">
+      <!-- deep backdrop leaves -->
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1174 292) rotate(-102) scale(3.4)" fill="#2A5741" opacity=".55"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1100 294) rotate(-135) scale(2.5)" fill="#234B38" opacity=".5"/>
+      <!-- grass blades -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M 1178 282 C 1184 240 1170 206 1142 182" stroke="#35624A" stroke-width="3.2"/>
+        <path d="M 1160 282 C 1164 248 1150 218 1124 200" stroke="#417355" stroke-width="2.4" opacity=".9"/>
+        <path d="M 1190 282 C 1196 252 1186 226 1166 208" stroke="#2C5942" stroke-width="2.6"/>
+        <path d="M 1136 282 C 1138 252 1124 232 1102 218" stroke="#4A7D5A" stroke-width="2" opacity=".85"/>
+      </g>
+      <!-- hanging vine from the top-right corner -->
+      <path d="M 1212 6 C 1170 18 1132 44 1108 82 C 1104 88 1101 93 1100 100" fill="none" stroke="#7FAE6E" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1176 21) rotate(97) scale(.68)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1152 34) rotate(207) scale(.6)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1130 58) rotate(100) scale(.58)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1106 86) rotate(104) scale(.5)" fill="url(#dg-leaf-mid)"/>
+      <!-- main descending branch -->
+      <path d="M 1212 246 C 1150 228 1092 198 1040 152 C 1020 132 1004 112 992 88" fill="none" stroke="#7FAE6E" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1178 235) rotate(146) scale(.95)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1148 220) rotate(-104) scale(.9)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1116 200) rotate(145) scale(.86)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1084 178) rotate(-100) scale(.8)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1056 158) rotate(155) scale(.75)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1030 134) rotate(-90) scale(.68)" fill="url(#dg-leaf-hi)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1010 110) rotate(158) scale(.62)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(992 88) rotate(-117) scale(.55)" fill="url(#dg-leaf-hi)"/>
+      <!-- flower -->
+      <path d="M 1124 282 C 1128 250 1120 222 1112 200" fill="none" stroke="#6FA062" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1120 242) rotate(-150) scale(.5)" fill="url(#dg-leaf-mid)"/>
+      <path d="M 0 0 C 13 -14 33 -15 48 0 C 33 14 13 14 0 0 Z" transform="translate(1118 220) rotate(-30) scale(.48)" fill="url(#dg-leaf-hi)"/>
+      <g transform="translate(1112 190) scale(.82)">
+        <g fill="#F8ECCB" opacity=".96">
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(72)"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(144)"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(216)"/>
+          <ellipse cx="0" cy="-11" rx="6.8" ry="11.3" transform="rotate(288)"/>
+        </g>
+        <circle r="4.6" fill="#E8B85C"/>
+        <circle r="1.9" fill="#B9863B"/>
+      </g>
+    </g>
+
+    <!-- hills -->
+    <path d="M 0 280 L 0 261 C 110 251 230 266 360 261 C 470 257 545 250 640 254 C 760 259 860 266 980 258 C 1080 252 1150 258 1200 256 L 1200 280 Z" fill="url(#dg-hill-far)"/>
+    <path d="M 0 280 L 0 270 C 140 263 260 276 420 271 C 560 267 660 262 780 268 C 900 274 1020 266 1200 270 L 1200 280 Z" fill="url(#dg-hill-near)"/>
+    <!-- tiny sprouts on the hills -->
+    <g>
+      <g transform="translate(300 268) scale(1.1)">
+        <path d="M 0 0 C 0 -4 0 -8 0 -12" fill="none" stroke="#5E9668" stroke-width="2" stroke-linecap="round"/>
+        <path d="M 0 -6 C -4 -9 -8 -9 -11 -7 C -8 -4 -4 -4 0 -6 Z" fill="#6EA471"/>
+        <path d="M 0 -8 C 4 -12 8 -12 11 -10 C 8 -7 4 -7 0 -8 Z" fill="#8FBE83"/>
+      </g>
+      <g transform="translate(906 266) scale(1)">
+        <path d="M 0 0 C 0 -4 0 -8 0 -12" fill="none" stroke="#5E9668" stroke-width="2" stroke-linecap="round"/>
+        <path d="M 0 -6 C -4 -9 -8 -9 -11 -7 C -8 -4 -4 -4 0 -6 Z" fill="#6EA471"/>
+        <path d="M 0 -8 C 4 -12 8 -12 11 -10 C 8 -7 4 -7 0 -8 Z" fill="#8FBE83"/>
+      </g>
+      <g transform="translate(266 274) scale(.85)">
+        <path d="M 0 0 C 0 -4 0 -8 0 -12" fill="none" stroke="#5E9668" stroke-width="2" stroke-linecap="round"/>
+        <path d="M 0 -6 C -4 -9 -8 -9 -11 -7 C -8 -4 -4 -4 0 -6 Z" fill="#6EA471"/>
+        <path d="M 0 -8 C 4 -12 8 -12 11 -10 C 8 -7 4 -7 0 -8 Z" fill="#8FBE83"/>
+      </g>
+    </g>
+
+    <!-- drifting spores -->
+    <g>
+      <circle cx="70" cy="72" r="1.5" fill="#F3E4B0" opacity=".7"/>
+      <circle cx="122" cy="112" r="1" fill="#BFE39B" opacity=".55"/>
+      <circle cx="186" cy="60" r="1.8" fill="#F3E4B0" opacity=".55"/>
+      <circle cx="252" cy="122" r="1.2" fill="#BFE39B" opacity=".6"/>
+      <circle cx="312" cy="52" r="1.4" fill="#F3E4B0" opacity=".75"/>
+      <circle cx="332" cy="212" r="1" fill="#BFE39B" opacity=".55"/>
+      <circle cx="54" cy="152" r="1.1" fill="#F3E4B0" opacity=".5"/>
+      <circle cx="420" cy="82" r="1.2" fill="#F3E4B0" opacity=".65"/>
+      <circle cx="470" cy="204" r="1" fill="#BFE39B" opacity=".5"/>
+      <circle cx="540" cy="34" r="1.3" fill="#F3E4B0" opacity=".8"/>
+      <circle cx="660" cy="30" r="1.1" fill="#F3E4B0" opacity=".7"/>
+      <circle cx="730" cy="206" r="1" fill="#BFE39B" opacity=".5"/>
+      <circle cx="780" cy="84" r="1.2" fill="#F3E4B0" opacity=".65"/>
+      <circle cx="868" cy="212" r="1" fill="#BFE39B" opacity=".55"/>
+      <circle cx="890" cy="58" r="1.4" fill="#F3E4B0" opacity=".72"/>
+      <circle cx="948" cy="136" r="1.2" fill="#BFE39B" opacity=".58"/>
+      <circle cx="1012" cy="74" r="1.8" fill="#F3E4B0" opacity=".55"/>
+      <circle cx="1080" cy="120" r="1" fill="#BFE39B" opacity=".55"/>
+      <circle cx="1132" cy="64" r="1.6" fill="#F3E4B0" opacity=".72"/>
+      <circle cx="1150" cy="152" r="1.1" fill="#F3E4B0" opacity=".5"/>
+    </g>
+
+    <!-- ===== centre emblem: dawn sun + sprout ===== -->
+    <circle cx="600" cy="54" r="70" fill="url(#dg-halo)"/>
+    <circle cx="600" cy="54" r="36" fill="none" stroke="#F3E3B3" stroke-opacity=".34" stroke-width="1.2"/>
+    <circle cx="600" cy="54" r="29" fill="url(#dg-sun)"/>
+    <!-- soil mound -->
+    <path d="M 578 73 C 588 63 612 63 622 73 C 611 79 589 79 578 73 Z" fill="url(#dg-soil)"/>
+    <path d="M 586 70 C 592 66 606 66 613 70" fill="none" stroke="#A9845A" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- stem + leaves -->
+    <path d="M 600 67 C 600 57 598.5 49 600.5 39" fill="none" stroke="url(#dg-stem)" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M 599 46 C 589 41 574 35 558 36 C 562 48 582 54 599 46 Z" fill="url(#dg-sprout-l)"/>
+    <path d="M 596 46 C 584 44 572 40 561 37" fill="none" stroke="#2E5C40" stroke-opacity=".45" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 601 45 C 612 35 630 26 648 24 C 646 41 626 53 601 45 Z" fill="url(#dg-sprout-r)"/>
+    <path d="M 604 44 C 618 37 632 30 645 26" fill="none" stroke="#2E5C40" stroke-opacity=".4" stroke-width="1.3" stroke-linecap="round"/>
+    <circle cx="633" cy="31" r="1.8" fill="#FFFDF2" opacity=".85"/>
+
+    <!-- ===== type lockup ===== -->
+    <g filter="url(#dg-shadow)">
+      <text x="600" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="63" font-weight="700" letter-spacing="0.5" fill="url(#dg-word)">design-garden</text>
+    </g>
+
+    <text x="600" y="187" text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17.5" letter-spacing=".3">
+      <tspan fill="#CFE2CE">the design skill that grows</tspan><tspan dx="10" fill="#7FA88A">·</tspan><tspan dx="10" fill="#B4D2B8">会成长的设计技能</tspan>
+    </text>
+
+    <!-- stat chips -->
+    <g font-family="'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" text-anchor="middle">
+      <g transform="translate(600 228)">
+        <rect x="-278" y="-17" width="156" height="34" rx="17" fill="url(#dg-pill)" stroke="#B9D9AE" stroke-opacity=".3"/>
+        <text x="-200" y="5" fill="#D7E7D5"><tspan font-weight="700" fill="#BFE296">11</tspan><tspan dx="5">domains</tspan></text>
+        <rect x="-108" y="-17" width="186" height="34" rx="17" fill="url(#dg-pill)" stroke="#B9D9AE" stroke-opacity=".3"/>
+        <text x="-15" y="5" fill="#D7E7D5"><tspan font-weight="700" fill="#BFE296">20</tspan><tspan dx="5">style recipes</tspan></text>
+        <rect x="92" y="-17" width="186" height="34" rx="17" fill="url(#dg-pill)" stroke="#B9D9AE" stroke-opacity=".3"/>
+        <text x="185" y="5" fill="#D7E7D5">learns every task</text>
+      </g>
+    </g>
+
+    <!-- film grain, then vignette and a top sheen -->
+    <rect width="1200" height="280" filter="url(#dg-grain)" opacity=".045"/>
+    <rect width="1200" height="280" fill="url(#dg-vignette)"/>
+    <rect x="16" y="0" width="1168" height="1" fill="#FFFFFF" opacity=".08"/>
   </g>
 </svg>
