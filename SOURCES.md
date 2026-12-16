@@ -22,6 +22,9 @@ design-garden v0.1 was seeded by distilling knowledge from existing design skill
 | theme-factory | Theme file schema (palette roles + pairing + best-for), interactive selection pattern |
 | brand-guidelines (Anthropic) | Brand token set pattern, accent cycling, fallback chains |
 | skill-creator (Anthropic) | Skill-authoring doctrine: progressive disclosure, pushy descriptions, <500-line router, evaluation loop |
+| HarmonyOS Design guides (Huawei Developer, official) | 鸿蒙美学 style recipe: 宇宙蓝/雪域灰 colour tokens and 90/60/40/20 ink ladder, HarmonyOS Sans type ladder, 4/8vp spacing tokens and per-device margins, column grid + breakpoints, radius ladder, 沉浸光感 immersive-light materials, gravity spring motion |
+| HarmonyOS-Design (dososo, GitHub, Apache-2.0) | 鸿蒙美学 style recipe: vp/fp unit split, semantic token discipline, interruptible springs with release-velocity handoff, truthful async feedback, "immersive light as a scarce resource" restraint |
+| HarmonyOS Sans (huawei-fonts, GitHub) | Typeface reference for the 鸿蒙美学 recipe |
 
 Plus the shared craft canon of the design field itself (typographic practice, Gestalt principles, WCAG, Material/HIG conventions), which belongs to everyone.
 

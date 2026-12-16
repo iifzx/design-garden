@@ -51,9 +51,9 @@
 ### 同一份 brief，十八种风格——风格样张馆
 
 <p align="center">
-  <img src="examples/styles/overview.png" width="100%" alt="同一份蕨类落地页 brief 的 20 张风格样张——同一副骨架，20 种皮肤">
+  <img src="examples/styles/overview.png" width="100%" alt="同一份蕨类落地页 brief 的 21 张风格样张——同一副骨架，21 种皮肤">
 </p>
-<p align="center"><sub>▲ <b>同一份 brief 的 20 张风格样张</b>——同一份文案、同一副排版骨架，20 种不同皮肤。本 README 里的每一张图都是 skill 自己做的。<a href="examples/styles/">逛样张</a></sub></p>
+<p align="center"><sub>▲ <b>同一份 brief 的 21 张风格样张</b>——同一份文案、同一副排版骨架，21 种不同皮肤。本 README 里的每一张图都是 skill 自己做的。<a href="examples/styles/">逛样张</a></sub></p>
 
 静帧全部是真实产出——每一件都走完完整工作流（含评审门）。*跨模型生成——2026-11 评测批次用 **GLM-5.3-Flash**，2026-12 的两件用 **Doubao**；逐件署名与评审门抓到的问题清单见 [examples/README.md](examples/README.md)。欢迎用别的模型跑同一 brief 并提 PR 对比。*
 
@@ -86,7 +86,7 @@ knowledge/
   core/                   通用模块：原则 · 色彩 · 字体排印 · 版式 · 动效 · 评审 · 事实核查 · anti-slop 黑名单
   domains/                11 个领域（9 个核心 + 2 个实验性*）：ui-web · ui-mobile · 海报横幅 · 图标 · logo 品牌 ·
                           幻灯片 · 数据图表 · 视频动效 · 插画艺术 · 社交轮播* · 长图信息流*（各带评审清单）
-  styles/                 20 个风格配方（瑞士、包豪斯、新粗野、玻璃拟态、暗黑科技、
+  styles/                 21 个风格配方（瑞士、包豪斯、新粗野、玻璃拟态、暗黑科技、
                           Y2K、日式侘寂、孟菲斯……）——每个都是一个小文件
   case-studies/          改造前后对比 + 推理过程
 learnings/                skill 的田野笔记——有种子起步，随每个任务生长

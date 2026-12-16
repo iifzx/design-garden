@@ -43,6 +43,7 @@ The router's catalog. Load **≤7 files per task**, in the priority order given 
 | styles/high-contrast-editorial.md | proven | Extreme type scale jumps, stark crops, newsroom clarity | Style match: bold-editorial |
 | styles/risograph.md | experimental | Two or three spot inks, halftone screens, deliberate misregistration | Style match: risograph/print |
 | styles/bento.md | experimental | Unequal self-contained tiles, one hero, one accent | Style match: bento/modular |
+| styles/harmonyos-design.md | experimental | 鸿蒙美学: universe blue + snow grey tokens, HarmonyOS Sans phone ladder (Display 56/48/38 Light → Caption), 4–24vp radius ladder, 8vp grid + 320/600/840/1440 breakpoints, floating capsule chrome, immersive light, gravity springs | Style match: harmonyos / 鸿蒙 / huawei / immersive light / 一多 |
 | case-studies/landing-page-defaults.md | proven | Derivation beats decoration — slop kit → designed page | Reference reading (outside the load cap): slop→designed |
 | case-studies/icon-set-optical.md | proven | Optics beat geometry in icon sets | Reference reading (outside the load cap): icon craft |
 | case-studies/poster-dealing.md | proven | How three-direction dealing produces systems | Reference reading (outside the load cap): DEAL study |

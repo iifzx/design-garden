@@ -2,6 +2,18 @@
 
 Each entry records what design-garden *learned* in that version, not just what changed. Growth is the product.
 
+## Unreleased — 鸿蒙美学 enters the garden (2026-12-17)
+
+**Learned — about a platform aesthetic that is mostly discipline, not decoration**
+- HarmonyOS looks the way it does because four numeric systems agree: the 90/60/40/20 ink ladder on `#F1F3F5` snow grey, the Light-display / Bold-title / Medium-label type ladder (56/48/38 → 12/10 vp on phone), the 4→24vp radius ladder, and the 8vp grid with 320/600/840/1440 breakpoints. Drop one and the "鸿蒙感" collapses into generic blue-and-white SaaS.
+- Immersive light (沉浸光感) is the accent, not the background: frosted material, touch-point halo and progressive blur belong on 1–2 chrome elements (title bar, floating capsule tab), never on a whole wall of cards. That restraint is the rule the ecosystem's own design skill (dososo/HarmonyOS-Design) leads with, and it doubles as the AI failure mode to name in the recipe.
+- Motion is a spring sentence, not a curve table: follow with a responsive spring, release into a spring that inherits velocity, redirect from the live value, let the spring own the duration (150/250/350ms tiers only for non-spring changes). A press only confirms "received" — success marks wait for the real result.
+- Sizing lives in vp, type in fp. A HarmonyOS screen verified on a 375px web canvas has not been verified at all; check phone 366×809vp and an unfolded foldable or tablet width, and keep content off the hinge.
+
+**Added**
+- `knowledge/styles/harmonyos-design.md` (experimental, 72 lines): palette, type ladder, spacing/grid/radius, signature moves, motion, do/don't, prompt handles — distilled from Huawei's official design guides and the GitHub HarmonyOS-Design skill.
+- `examples/styles/harmonyos-design.html` + `specimens.json` row (Mode 21) + re-rendered wall: 21 styles. `knowledge/INDEX.md` row, `SOURCES.md` credits, and the 20 → 21 style count carried through all 11 READMEs.
+
 ## Unreleased — three works, and knowledge fused from five sibling skills (2026-12-16)
 
 **Learned — about consent as a layout problem**

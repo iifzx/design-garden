@@ -298,5 +298,20 @@
     "type": "Sora · Inter",
     "tokens": "Unequal tiles · one hero · one accent",
     "producer": "Doubao · 2026-12-04"
+  },
+  {
+    "mode": 21,
+    "name": "HarmonyOS Design",
+    "file": "harmonyos-design",
+    "recipe": "harmonyos-design",
+    "palette": [
+      "#F1F3F5",
+      "#0A59F7",
+      "#FFFFFF",
+      "#191A1C"
+    ],
+    "type": "HarmonyOS Sans · Light display",
+    "tokens": "Snow grey · universe blue · pill chrome · 16vp cards",
+    "producer": "Doubao · 2026-12-17"
   }
 ]

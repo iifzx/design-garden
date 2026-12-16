@@ -51,9 +51,9 @@
 ### One brief, twenty styles — the style gallery
 
 <p align="center">
-  <img src="examples/styles/overview.png" width="100%" alt="20 style specimens of the same fern-landing brief — 20 different skins on one skeleton">
+  <img src="examples/styles/overview.png" width="100%" alt="21 style specimens of the same fern-landing brief — 21 different skins on one skeleton">
 </p>
-<p align="center"><sub>▲ <b>20 style specimens on one brief</b> — same copy, same layout skeleton, 20 different skins. Every image in this README was made by the skill itself. <a href="examples/styles/">Browse the specimens</a></sub></p>
+<p align="center"><sub>▲ <b>21 style specimens on one brief</b> — same copy, same layout skeleton, 21 different skins. Every image in this README was made by the skill itself. <a href="examples/styles/">Browse the specimens</a></sub></p>
 
 The stills are real outputs — every piece went through the full workflow, critique gate included. *Generated across models — **GLM-5.3-Flash** for the 2026-11 eval-set batch, **Doubao** for the 2026-12 pieces; per-example model attribution in [examples/README.md](examples/README.md). Run the same brief on another model and PR your result.*
 
@@ -65,7 +65,7 @@ Most agent "design skills" are frozen prompt packs: strong on day one, stale on 
 
 | | **design-garden** | Frozen prompt packs | Single-domain skills |
 |---|---|---|---|
-| Coverage | All 11 design domains (9 core + 2 experimental) + 20 styles (18 proven + 2 experimental) | Varies | One domain, deep |
+| Coverage | All 11 design domains (9 core + 2 experimental) + 21 styles (18 proven + 3 experimental) | Varies | One domain, deep |
 | Growth | Learns from every task + community PRs | Never changes | Manual forks |
 | Quality control | Eval-gated promotion + CI injection scan | None | Rarely |
 | Beginner paths | Designed-in (vote, report, translate) | None | None |
@@ -92,7 +92,7 @@ SKILL.md                  router + 8-step workflow (≤500 lines — the stable 
 knowledge/
   core/                   universal modules: principles · color · typography · layout · motion · critique · facts · anti-slop
   domains/                11 domains (9 core + 2 experimental*): ui-web · ui-mobile · poster-banner · icon · logo-brand · slides · data-viz · video-motion · illustration-art · social-carousel* · infographic-long*
-  styles/                 20 style recipes (swiss, bauhaus, neo-brutalism, glassmorphism, dark-tech, y2k, japandi, memphis…) — one small file each
+  styles/                 21 style recipes (swiss, bauhaus, neo-brutalism, glassmorphism, dark-tech, y2k, japandi, memphis…) — one small file each
   case-studies/           before/after with reasoning
 learnings/                the skill's field notes — starts seeded, grows with every task
 evals/                    benchmark briefs with deliberate traps + rubric + blind A/B harness
